@@ -14,6 +14,22 @@ PolicyWatcher's security model is based on separation of duties, source validati
 - Renderer requests validate initial URL, redirects and subresources.
 - Source retrieval errors are sanitized before being exposed.
 
+## Browser Extension Beta
+
+The Browser Evidence Companion uses a minimum-permission Manifest V3 boundary:
+
+- `activeTab` grants temporary access only after the user invokes the extension;
+- `scripting` runs the packaged scanner in the active tab;
+- the only permitted network host is `https://www.policywatcher.online/*`;
+- the service worker allowlists structured fields before the request;
+- raw page text is discarded inside the page execution context;
+- query parameters, fragments and credentials are removed from direct policy URLs;
+- opaque redirect and tokenized links are rejected instead of resolved or guessed.
+
+The extension has no inbox API, persistent content script, clipboard permission, browsing-history permission, cookie access, analytics, telemetry, advertising or remotely hosted executable code.
+
+Beta testers are warned not to use confidential, health, financial, employment or authentication communications. Beta status does not weaken the privacy controls or Limited Use commitments.
+
 ## External Quality Signals
 
 PolicyWatcher exposes operational quality signals such as:
@@ -52,4 +68,3 @@ PolicyWatcher should not use stealth browser masking or residential proxy rotati
 - Use HTTPS-only public endpoints.
 - Keep renderer and agent services behind bearer/HMAC authentication.
 - Rotate secrets after any accidental diagnostic exposure.
-

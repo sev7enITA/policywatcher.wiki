@@ -11,6 +11,6 @@
 - [[Deployment Guide]]
 - [[API Reference]]
 - [[Security Model]]
+- [[Browser Extension Beta]]
 - [[Roadmap]]
 - [[Release Notes]]
-

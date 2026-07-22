@@ -53,6 +53,16 @@ SMTP_PASS=
 SMTP_FROM=
 ```
 
+After each browser store has approved the Beta item, configure only its official URL:
+
+```bash
+NEXT_PUBLIC_CHROME_EXTENSION_URL=https://chromewebstore.google.com/...
+NEXT_PUBLIC_EDGE_EXTENSION_URL=https://microsoftedge.microsoft.com/addons/...
+NEXT_PUBLIC_SAFARI_EXTENSION_URL=https://apps.apple.com/...
+```
+
+Until a matching official HTTPS URL is configured, the public extension page deliberately shows “store publication in progress” and does not render a fake install action.
+
 Leave disabled in production:
 
 ```bash
@@ -79,6 +89,17 @@ node scripts/hostinger-seed-inventory.mjs
 
 Do not run `/api/seed` in production.
 
+## Extension packages
+
+Generate store-upload packages only from committed source:
+
+```bash
+npm run extension:validate
+npm run extension:package
+```
+
+The generated Chrome and Edge archives contain the same reviewed runtime. The Safari archive is source for Apple’s Web Extension packager and is not a signed, directly installable app. Publish compiled ZIPs as GitHub Release assets rather than committing generated archives to the source tree.
+
 ## First Production Scan
 
 Use the admin Cron Manager to scan in batches:
@@ -88,4 +109,3 @@ Use the admin Cron Manager to scan in batches:
 - remediate suspended sources;
 - repeat until verified baselines exist;
 - avoid publishing seeded data as public evidence.
-

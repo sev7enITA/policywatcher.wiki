@@ -5,6 +5,17 @@ PolicyWatcher follows a two-track release rhythm:
 - **Major Feature Drops** (`3.0`, `4.0`, `5.0`) expand what the platform can do.
 - **Confidence Releases** (`3.5`, `4.5`, `5.5`) harden how the platform works and how it explains itself.
 
+## Delivered in v3.7–v3.8
+
+- **Objective-based dashboard composer:** a guided start asks what the user wants to understand and applies an evidence-module workspace rather than a static template.
+- **Bulk source onboarding:** staged proposal, official-source review, first baseline, QA gate and publication decision.
+- **Notification-to-evidence workflow:** privacy-minimized paste, company/policy clues, portfolio-wide lookup and admin inquiry queue.
+- **Browser Evidence Companion Beta:** Chrome/Edge Manifest V3 packages and Safari-compatible source with temporary tab access, local clue extraction and structured confirmation.
+- **Extension-first explainability:** truthful distinction between DOM link extraction and plain-text copy limitations.
+- **Mobile and release reliability:** focused navigation, persistent onboarding preferences, schema readiness and explicit storage-failure receipts.
+
+The extension remains in Beta until store review, real-world compatibility testing and monitored error evidence support promotion to stable.
+
 ## v3.5 Confidence Track
 
 The 3.5 track focuses on:
@@ -36,6 +47,9 @@ Delivered or actively represented in the 3.5.1 codebase:
 
 ## Candidate Future Work
 
+- Chrome Web Store, Microsoft Edge Add-ons and Apple TestFlight/App Store publication.
+- Store-linked installation from `policywatcher.online/browser-extension` after official URLs are approved.
+- Beta feedback triage without collecting raw or confidential notification content.
 - richer arbitrary version comparison;
 - chunked long-document AI assessment with coverage map;
 - reviewer-assigned assessment queue;
@@ -55,4 +69,3 @@ PolicyWatcher should avoid:
 - stealth scraping claims;
 - unverified public rankings;
 - public exposure of seeded or partial evidence.
-

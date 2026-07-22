@@ -1,5 +1,49 @@
 # Release Notes
 
+## v3.8.3 Extension-First Evidence / Browser Extension Beta 1
+
+Release 3.8.3 replaces a link-dependent notification form with two truthful paths:
+
+- on desktop, the Browser Evidence Companion Beta can inspect the user-selected or visible notice and nearby DOM links locally after an explicit gesture;
+- on mobile or without the extension, plain-text paste identifies only the clues actually present in the copied text and never invents hidden URLs.
+
+### Product highlights
+
+- Objective-based workspace composition with evidence-depth selection and reversible browser-local personalization.
+- Staged bulk source onboarding: proposal, official-source review, first private baseline, QA gate and explicit publication decision.
+- Privacy-minimized policy inquiries with an administrator review queue and optional operational alert.
+- General-purpose organization signatures and policy-category extraction; real companies remain test fixtures, not hard-coded rules.
+- Portfolio-wide evidence lookup: notification categories prioritize results without excluding other monitored policies.
+- Browser extension landing page with truthful Chrome, Edge and Safari publication status.
+
+### Beta extension boundary
+
+- Manifest V3 with only `activeTab`, `scripting` and `https://www.policywatcher.online/*`.
+- No persistent content script, mailbox API, clipboard access, analytics, telemetry, advertising or remote executable code.
+- Raw message text, subject, addresses, attachments and fingerprints are not transmitted or stored.
+- Direct policy links are cleaned; opaque or tokenized redirect links fail closed.
+- A persistent Beta badge and first-use warning explain incomplete-result risk, safe-testing boundaries and that the tool is not legal advice.
+
+### Release artifacts
+
+The GitHub Beta release contains:
+
+- Chrome ZIP;
+- Microsoft Edge ZIP;
+- Safari Web Extension source ZIP (unsigned; Apple packaging and signing required);
+- English Store Submission Pack;
+- Hostinger 3.8.3 source deployment ZIP;
+- SHA-256 checksums and source-revision manifests.
+
+### Verification
+
+- 232 automated tests passed for the Beta-labelled build.
+- Extension validator, ESLint, TypeScript and production build passed.
+- `npm audit --audit-level=high` reported zero vulnerabilities.
+- Independent desktop/mobile visual evaluation passed.
+
+See [[Browser Extension Beta]] for installation, privacy, review and store-publication details.
+
 ## v3.5.1 Audit Operations
 
 Release 3.5.1 consolidates the 3.5 Confidence track into a more operational, auditable platform.
@@ -46,4 +90,3 @@ The public `main` branch was aligned after publication attention by:
 - removing the debug environment endpoint introduced in `ec2f699`;
 - pushing the 3.5.1 operational code and documentation alignment;
 - generating a Hostinger package that excludes DB files, local env files, test folders and unsafe deployment artifacts.
-
