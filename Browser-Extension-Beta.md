@@ -1,6 +1,6 @@
 # Browser Extension Beta
 
-PolicyWatcher Browser Evidence Companion 3.8.3 Beta helps a person move from an opened terms or privacy update notice to available PolicyWatcher evidence without uploading the raw message.
+PolicyWatcher Browser Evidence Companion 3.8.3 Beta 2 helps a person move from an opened terms or privacy update notice to available PolicyWatcher evidence without uploading the raw message.
 
 ## Beta status
 
@@ -54,7 +54,13 @@ No persistent all-sites or webmail access is requested.
 - **Microsoft Edge:** Beta ZIP prepared for Edge Add-ons review.
 - **Safari:** shared source prepared for Apple’s Safari Web Extension packager; signing and TestFlight/App Store packaging require the publisher’s Apple Developer account.
 
-The website shows publication-in-progress states until official store URLs have been reviewed and configured.
+The website shows “Beta package ready · store submission planned” until a submission is actually active. Official installation actions appear only after the corresponding reviewed store URL is configured.
+
+## Evidence cycle 01
+
+The first technical receipt is complete: Chromium loaded the real service worker and rendered the disclosure, Beta label, capture flow, review flow and privacy boundary. This automated smoke does not complete the real-user Beta cycle.
+
+Stable promotion remains blocked until the restricted pilot has run for at least seven days, includes at least five invited testers and twenty privacy-safe checks, has no open P0/P1 finding and satisfies the documented privacy/runtime exit criteria.
 
 ## Installation and feedback
 
@@ -66,8 +72,8 @@ Public links:
 - Plain-text fallback: https://www.policywatcher.online/what-changed#paste-notice
 - Privacy: https://www.policywatcher.online/privacy
 - Method and limitations: https://www.policywatcher.online/methodology/confidence
-- GitHub Beta release: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.1
+- GitHub Beta release: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.2
 
 Privacy/GDPR contact: `privacy@policywatcher.online`.
 
-Before inviting external testers, create and verify a dedicated Beta feedback mailbox. Feedback must not contain raw or confidential communication content.
+Before inviting external testers, create and verify a dedicated Beta feedback mailbox. Feedback must not contain raw or confidential communication content. Store/TestFlight activation still requires the authenticated publisher accounts and Apple signing assets.

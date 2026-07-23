@@ -14,7 +14,7 @@ PolicyWatcher follows a two-track release rhythm:
 - **Extension-first explainability:** truthful distinction between DOM link extraction and plain-text copy limitations.
 - **Mobile and release reliability:** focused navigation, persistent onboarding preferences, schema readiness and explicit storage-failure receipts.
 
-The extension remains in Beta until store review, real-world compatibility testing and monitored error evidence support promotion to stable.
+The extension remains in Beta until store review and evidence cycle 01 complete. Stable promotion requires at least seven days, five invited testers, twenty privacy-safe checks, no open P0/P1 finding and a documented privacy/runtime decision.
 
 ## v3.5 Confidence Track
 
@@ -47,7 +47,7 @@ Delivered or actively represented in the 3.5.1 codebase:
 
 ## Candidate Future Work
 
-- Chrome Web Store, Microsoft Edge Add-ons and Apple TestFlight/App Store publication.
+- Restricted Chrome Web Store, Microsoft Edge Add-ons and Apple TestFlight activation; Beta 2 packages are ready, but publisher submission/review is still pending.
 - Store-linked installation from `policywatcher.online/browser-extension` after official URLs are approved.
 - Beta feedback triage without collecting raw or confidential notification content.
 - richer arbitrary version comparison;

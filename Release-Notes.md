@@ -1,5 +1,21 @@
 # Release Notes
 
+## v3.8.3 Beta 2 — Security closure and real integration evidence
+
+Beta 2 keeps the extension-first workflow and closes every CodeQL finding reported against Beta 1.
+
+- Replaced incomplete sender-label sanitization and grouped the forwarded-header rejection expression explicitly.
+- Removed two template-syntax warnings from source-contract tests.
+- Updated Next.js to 16.2.11 after newly published high-severity advisories.
+- Added a real API integration test using the repository migrations, temporary SQLite, Prisma and the actual public handler.
+- Added a real Chromium smoke test that loads the Manifest V3 service worker and walks disclosure, capture and review states.
+- Replaced “store publication in progress” with the truthful “Beta package ready · store submission planned”.
+- Started evidence cycle 01 while keeping stable promotion blocked until the limited-tester exit criteria are met.
+
+Verification: 236 tests, extension validation, Chromium smoke, ESLint, TypeScript, production build, zero-vulnerability npm audit and all GitHub PR checks—including CodeQL—passed.
+
+Release and artifacts: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.2
+
 ## v3.8.3 Extension-First Evidence / Browser Extension Beta 1
 
 Release 3.8.3 replaces a link-dependent notification form with two truthful paths:
