@@ -1,6 +1,8 @@
 # Browser Extension Beta
 
-PolicyWatcher Browser Evidence Companion 3.8.3 Beta 2 helps a person move from an opened terms or privacy update notice to available PolicyWatcher evidence without uploading the raw message.
+PolicyWatcher Browser Evidence Companion 3.8.3 Beta 3 helps a person move from an opened terms or privacy update notice to available PolicyWatcher evidence without uploading the raw message.
+
+The installed name is `PolicyWatcher: What changed? BETA`; the Italian name is `PolicyWatcher: Cosa è cambiato? BETA`. Beta 3 replaces the earlier Beta 2 store package.
 
 ## Beta status
 
@@ -72,7 +74,7 @@ Public links:
 - Plain-text fallback: https://www.policywatcher.online/what-changed#paste-notice
 - Privacy: https://www.policywatcher.online/privacy
 - Method and limitations: https://www.policywatcher.online/methodology/confidence
-- GitHub Beta release: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.2
+- GitHub Beta release: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.3
 
 Privacy/GDPR contact: `privacy@policywatcher.online`.
 

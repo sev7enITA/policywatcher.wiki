@@ -22,7 +22,7 @@ The platform does **not** certify companies, does **not** provide legal advice, 
 
 ## Current Release
 
-The current release candidate is **PolicyWatcher v3.8.3 Extension-First Evidence**, with the **Browser Evidence Companion 3.8.3 Beta 2** distributed as a separate pre-release channel.
+The current release candidate is **PolicyWatcher v3.8.3 Extension-First Evidence**, with the **Browser Evidence Companion 3.8.3 Beta 3** distributed as a separate pre-release channel. Store and installed titles use colon punctuation and the tracked release contains no literal em dash characters.
 
 This release focuses on:
 
@@ -60,4 +60,4 @@ The extension is **Beta software**. Extraction and evidence may be incomplete or
 - Confidence Methodology: https://www.policywatcher.online/methodology/confidence
 - Browser Extension Beta: https://www.policywatcher.online/browser-extension
 - Notification fallback: https://www.policywatcher.online/what-changed#paste-notice
-- GitHub Beta release: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.2
+- GitHub Beta release: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.3

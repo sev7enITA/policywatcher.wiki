@@ -1,9 +1,12 @@
 # Release Notes
 
-## v3.8.3 Beta 2 — Security closure and real integration evidence
+## v3.8.3 Beta 3: Store typography correction and release evidence
 
-Beta 2 keeps the extension-first workflow and closes every CodeQL finding reported against Beta 1.
+Beta 3 replaces the Beta 2 store package, keeps the extension-first workflow and closes every CodeQL finding reported against Beta 1.
 
+- Removed every literal em dash from tracked application, extension, test, documentation and marketing text.
+- Replaced the store titles with `PolicyWatcher: What changed? BETA` and `PolicyWatcher: Cosa è cambiato? BETA`.
+- Added a regression that prevents the prohibited character from returning.
 - Replaced incomplete sender-label sanitization and grouped the forwarded-header rejection expression explicitly.
 - Removed two template-syntax warnings from source-contract tests.
 - Updated Next.js to 16.2.11 after newly published high-severity advisories.
@@ -12,9 +15,9 @@ Beta 2 keeps the extension-first workflow and closes every CodeQL finding report
 - Replaced “store publication in progress” with the truthful “Beta package ready · store submission planned”.
 - Started evidence cycle 01 while keeping stable promotion blocked until the limited-tester exit criteria are met.
 
-Verification: 236 tests, extension validation, Chromium smoke, ESLint, TypeScript, production build, zero-vulnerability npm audit and all GitHub PR checks—including CodeQL—passed.
+Verification: 237 tests, extension validation, Chromium smoke, ESLint, TypeScript, production build and a zero-vulnerability npm audit passed. Stable promotion remains blocked for the limited-Beta evidence cycle.
 
-Release and artifacts: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.2
+Release and artifacts: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.3
 
 ## v3.8.3 Extension-First Evidence / Browser Extension Beta 1
 
