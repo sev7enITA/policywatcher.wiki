@@ -49,4 +49,4 @@ PolicyWatcher maps evidence. It does not certify companies and does not determin
 
 ## Current development
 
-The public service is 5.2.0. Engine 6 introduces durable execution, source contracts, frozen comparison evidence and administrator scan channels. It is implemented locally; a separately hosted Preview is being prepared. See [[Engine 6 Preview]] for feature availability and [[Validation and Release Status]] for measured results.
+The public service remains 5.2.0. Engine 6.0.0-preview.1 is integrated into main through PR #37. It adds durable execution, source contracts, frozen comparison evidence and a guarded automatic worker for separate authenticated Preview/Compare runs. The [private staging Preview](https://staging.policywatcher.online/admin/engine) is online with administrator authentication, after 47 live checks and a completed private source comparison. See [[Engine 6 Preview]] for feature availability and [[Validation and Release Status]] for candidate-specific results.

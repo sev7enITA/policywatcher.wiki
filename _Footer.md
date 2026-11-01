@@ -1,3 +1,1 @@
-Documentation refreshed 1 November 2026. [Live stable service](https://policywatcher.online) · [Engine 6 notebook](https://policywatcher.online/engine-6-preview?lang=it) · [[Validation and Release Status]]
-
-PolicyWatcher supports evidence-led review. It is not legal advice, compliance certification or an independent security audit.
+Documentation checkpoint: 1 November 2026. Stable 5.2.0 online; Engine 6 source on main; [private Preview online](https://staging.policywatcher.online/admin/engine) with administrator authentication. [Stable service](https://policywatcher.online) · [Engine 6 notebook](https://policywatcher.online/engine-6-preview?lang=it) · [[Validation and Release Status]]

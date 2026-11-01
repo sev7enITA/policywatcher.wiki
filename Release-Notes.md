@@ -1,10 +1,20 @@
 # Release Notes
 
-## 1 November 2026: Engine 6 development and public notebook
+## 1 November 2026: 6.0.0-preview.1 private Preview online
 
-The public web service remains 5.2.0. Engine 6 is implemented on the [development branch](https://github.com/sev7enITA/policywatcher/tree/codex/engine-v6-local); the separate hosted Preview is being prepared. The notebook revision 03 is online and includes the Stable/Preview channel design, local verification, two real acquisition dates and unresolved qualification limits.
+[PR #37](https://github.com/sev7enITA/policywatcher/pull/37) integrated Engine 6 and the hosted private Preview into `main`, merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The public service remains **5.2.0**. The separate [private Preview](https://staging.policywatcher.online/admin/engine) reached Hostinger Completed / Current at 23:17 Europe/Rome and passed 47 live checks. Administrator authentication is required.
 
-Local evidence: 1,469 tests passed, 14 skipped; 14 channel tests; browser report/export verified. These are bounded execution results, not a completeness or production-accuracy claim. See [[Validation and Release Status]].
+The actual hosted comparison completed with a direct HTTP 200 Apple capture, 28,124 Preview characters versus 2,089 stable-extractor characters and `confirmation_pending`. Three other sources remained held for missing contracts. No AI analysis, official-state change or notification occurred. [Deployment receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-deployment-2026-11-01.md).
+
+The implementation provides an authenticated gateway, a fresh public-data-only catalogue, bounded source contracts, durable tasks and an automatically started worker. Hosted Preview and Compare are observation-only and silent, with at most 50 policies per request. Stable scans remain on the main public service.
+
+Candidate 3 passed **1,565 tests, 14 skipped**, an optimized build and **22 checks on the actual generated standalone server**. The first managed deployment failed before migrations because Hostinger wrapped the Next configuration; the correction accepts only the exact observed transformation without regenerating the integrity manifest. Candidate 2 separately passed **44 HTTP/worker checks**, including real Apple retrieval, same-capture comparison and process-crash recovery. Failures and original receipts remain preserved.
+
+The public notebook revision 03 remains online as a content-only release. The frozen daily cohort still has 12 sources, two accepted dates and a 20.7712-hour minimum span; the hosted smoke corpus does not supply an extra daily observation. Source completeness, multiple-day operation and realistic 500-source capacity remain open. See [[Validation and Release Status]].
+
+## Earlier 1 November checkpoint: channels and public notebook
+
+The earlier local checkpoint recorded 1,469 passing tests, 14 skipped, 14 channel tests and a browser-verified private report/export flow. Notebook revision 03 published the channel design, local verification and two real acquisition dates while preserving public runtime 5.2.0. These historical results remain valid within their original scope and are not a fresh execution of the current candidate.
 
 ## 26 October 2026: 5.2.0 Adaptive Acquisition Evidence
 

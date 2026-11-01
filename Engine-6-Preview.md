@@ -1,6 +1,6 @@
 # Engine 6 Preview
 
-Updated 1 November 2026. Stable web service: **5.2.0**. Engine 6: implemented and locally verified; separate hosted Preview is being prepared. Publication of the engineering diary does not deploy the experimental engine.
+Updated 1 November 2026. The public service remains **5.2.0**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
 
 ## What has been implemented
 
@@ -9,40 +9,60 @@ Updated 1 November 2026. Stable web service: **5.2.0**. Engine 6: implemented an
 - Source contracts covering document identity, scope, language, headings, anchors and terminal content.
 - Structural extraction and clause comparison, exact old/new quotations and separate analysis/verification.
 - Two-capture change confirmation; unresolved and high-impact cases remain held for review.
-- Stable / Preview selection for administrators, with optional comparison of two extractors on the same decoded capture.
-- Persistent private comparison reports and JSON export. Reading a report does not repeat retrieval or inference.
+- Private Preview and same-capture extraction comparison, with persistent reports and JSON export. Reading a report does not repeat retrieval or inference.
+- Authenticated hosted gateway, dedicated database and automatic Node worker with durable leadership, implementation-identity checks and recovery after actual lease expiry.
 
-## Scan channels
+## Stable and experimental destinations
 
-| Channel | Result | Baselines and notifications |
+| Destination | Channel and result | Baselines and notifications |
 | --- | --- | --- |
-| Stable | Existing scanner and evidence gates | May update baseline/history; manual channel sends no notifications |
-| Preview | Private observation, tasks and evidence | No official baseline/history updates; no notifications |
-| Compare extraction | Preview acquisition with both extractors applied to the same capture | Private differences only |
+| [Main public site](https://policywatcher.online) | Stable 5.2.0 scanner and evidence gates | Existing stable rules apply |
+| [Private staging Preview](https://staging.policywatcher.online/admin/engine), online with administrator authentication | Preview: private observation, tasks and evidence | No official baseline/history updates; silent |
+| Same separate staging environment | Compare extraction: two extractors applied to the same Preview capture | Private differences only; silent |
 
-The comparison is not two independent Internet retrievals and is not a comparison of AI models. Identical text does not establish complete source coverage. Pending, unavailable, not-requested and identical-but-unqualified outcomes remain distinct.
+The hosted Preview accepts only Preview or Compare, in `observe` mode, with silent notifications and a maximum batch of 50 policies. Stable scans and scheduler entrypoints are unavailable there. The broader local channel selector was tested separately and must not be mistaken for a Stable scan option on the hosted trial.
+
+Comparison is not two independent Internet retrievals and is not a comparison of AI models. Identical text does not establish complete source coverage. Pending, unavailable, not-requested and identical-but-unqualified outcomes remain distinct.
 
 ```mermaid
 flowchart TD
-  A[Authenticated administrator] --> B{Choose channel}
-  B -->|Stable| C[Existing scanner and evidence gates]
-  B -->|Preview| D[Durable observe run]
-  D --> E[Acquire and freeze evidence]
-  E --> F[Check source contract and document]
-  F --> G[Private result or held review]
-  E --> H{Compare extraction requested?}
-  H -->|Yes| I[Two extractors on the same capture]
-  I --> J[Frozen comparison and JSON report]
+  A[Administrator] --> B{Choose environment}
+  B -->|Main site, online| C[Stable 5.2.0]
+  C --> D[(Production database and existing evidence gates)]
+  B -->|Separate staging, online and private| E[Authenticated 6.0 Preview]
+  E --> F{Preview or Compare, at most 50 policies}
+  F --> G[(Dedicated private queue)]
+  H[Node instrumentation starts one leased worker] --> G
+  G --> I[Acquire and freeze source evidence]
+  I --> J[Source contract and extraction checks]
+  J --> K[Private outcome or review hold]
+  I --> L{Compare requested?}
+  L -->|Yes| M[Two extractors on the same capture]
+  M --> N[Private frozen report and JSON export]
 ```
 
-## What is usable today
+## Implementation and local verification
 
-The implementation checkpoint is in the [development branch](https://github.com/sev7enITA/policywatcher/tree/codex/engine-v6-local). Local setup and boundaries are documented in the [channel report](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/reports/engine-v6-channels-2026-11-01.md). The administrator selector currently requires an isolated SQLite workspace; the hosted 6.0 Preview requested by the owner is the next delivery step. Do not point this development setup at the production database or describe a queued run as complete.
+The source is on [main](https://github.com/sev7enITA/policywatcher/tree/main). The [hosted operating boundary](https://github.com/sev7enITA/policywatcher/blob/main/docs/architecture/engine-v6-hosted-preview.md) specifies the production-mode guard, allowed staging origin and dedicated database. Pages, APIs, feeds, RSC and prefetch responses require administrator authentication. The immutable preview identity retains private access even when the execution opt-in flag is missing.
 
-The local configuration uses `POLICYWATCHER_ENGINE_CHANNELS=1`, `POLICYWATCHER_ENGINE_V6=1`, `POLICYWATCHER_ENGINE_PUBLICATION=0` and `POLICYWATCHER_ENGINE_NOTIFICATIONS=0`. A separate worker is required. Credentials are configured privately and are never part of documentation or exported reports.
+Next.js Node instrumentation starts the hosted worker automatically after its guard passes; a separate legacy CLI worker must not be started for this environment. The worker is excluded during build, uses the same bundled implementation identity as HTTP, processes at most one hosted task at a time and does not deliver the notification outbox. Credentials remain private.
 
-## Qualification still open
+Candidate 3 passed 1,565 automated tests with 14 skipped and 22 checks against the actual generated standalone server. Candidate 2 separately passed 44 HTTP/worker checks, including real Apple retrieval, same-capture comparison and recovery after a process crash. The first Hostinger deployment failed integrity preflight before migrations because the provider wrapped `next.config.ts`. The reviewed correction recognizes only that exact transformation. The second deployment reached Completed / Current at 23:17 Europe/Rome, and 47 live checks subsequently passed on the hosted runtime.
 
-Source-by-source completeness, the actual elapsed multi-day window, realistic 500-source capacity and operation on the intended infrastructure remain separate criteria. The current evidence does not establish improved legal interpretation, universal source completeness or production readiness.
+## Hosted execution
 
-See [[Validation and Release Status]], the [source-review runbook](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/architecture/engine-source-review-runbook.md) and the [major-engine design](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/architecture/engine-major-design-2026-10-31.md).
+The [private administrator console](https://staging.policywatcher.online/admin/engine) is online. Actual hosted run `4e9eef90-0bbb-42ee-b945-922ac76ffffc` completed in observation/silent mode. Apple returned HTTP 200 over direct retrieval and produced 28,124 Preview characters versus 2,089 from the stable extractor on the same response, with `confirmation_pending` and no AI analysis or publication. Three other selected sources remained held for `source_contract_missing`. Full-row digests showed no change to official policy, baseline/history/log, source-contract, subscriber or outbox state.
+
+Administrator login and the hydrated channel selector were separately verified in the browser. The 47 HTTP checks do not by themselves prove the complete report-view/export interaction. An earlier initial GET timed out after 30 seconds and is retained; a subsequent GET returned the expected 307 in 576 ms. This was one successful 47-check suite, not two complete suites. [Hosted deployment receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-deployment-2026-11-01.md).
+
+Staging may be temporarily used to validate a content-only public notebook update. The private Preview must be restored and verified after that promotion; the main site's runtime remains 5.2.0.
+
+## Source catalogue and qualification
+
+The dedicated database was bootstrapped from an explicit public-data allowlist: 18 companies, 113 configured policies, 110 prior public baseline texts and one bounded Codex-assisted source contract. Subscriber, session, private communication, access-log, notification and historical run data were not copied. A copied public baseline is not a newly verified Engine 6 baseline.
+
+The Apple HTML retrieval override belongs only to the hosted smoke corpus. Both the separately recorded local capture and the new hosted capture produced 28,124 characters versus 2,089 from the stable extractor on each same response. Its outcome was `confirmation_pending`, without AI analysis or publication. This is extraction divergence, not a policy-change claim or universal completeness proof. [Source review](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-preview-source-review-2026-11-01.md).
+
+The frozen daily cohort remains unchanged: 12 sources, two accepted dates and a minimum actual span of 20.7712 hours. Source-by-source completeness, at least three dates and 48 elapsed hours, capacity for 500 distinct daily sources, managed-process survival and storage behaviour remain open qualifications.
+
+See [[Validation and Release Status]], the [source-review runbook](https://github.com/sev7enITA/policywatcher/blob/main/docs/architecture/engine-source-review-runbook.md) and the [major-engine design](https://github.com/sev7enITA/policywatcher/blob/main/docs/architecture/engine-major-design-2026-10-31.md).

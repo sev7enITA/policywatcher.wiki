@@ -1,37 +1,66 @@
 # Validation and Release Status
 
-Evidence checkpoint: **1 November 2026, 21:29 Europe/Rome**. Future runs are not counted in advance.
+Evidence checkpoint: **1 November 2026, hosted Preview verified at 23:20 Europe/Rome**. PR #37 is integrated into `main` at [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). Future runs and remaining qualification checks are not counted in advance.
 
 | Surface or check | Observed result | What it does not establish |
 | --- | --- | --- |
-| Public service | 5.2.0, Hostinger Completed / Current | Engine 6 is not activated there |
+| Public service | Stable 5.2.0, previously verified Hostinger Completed / Current | Engine 6 is not activated there |
 | Public notebook | Revision 03, Italian and English, six diagrams | A notebook is not an interactive preview |
-| Engine 6 local suite | 1,469 passed, 14 skipped | Live retrieval quality or complete coverage |
-| Channel tests | 14 passed; 12 concurrent-start iterations | Universal concurrency or VPS capacity |
-| Browser flow | Selector, private report, differences and JSON download verified | Tested with two synthetic policies |
+| Source integration | PR #37 merged to main | Online runtime availability |
+| Candidate 3 automated suite | 1,565 passed, 14 skipped | Live retrieval quality or complete coverage |
+| Candidate 3 generated standalone | 22 checks passed on the actual generated server; fresh isolated database | Successful managed-host deployment |
+| Candidate 2 HTTP/worker rehearsal | 44 checks passed; real Apple capture, private comparison and process-crash recovery | Candidate 3 rerun of those 44 checks, or interrupted-network-request recovery |
+| Earlier candidate 2 stripped-source rehearsal | 18 checks passed without src/scripts | The later generated-standalone test is a separate execution |
+| Original channel tests | 14 passed; 12 concurrent-start iterations | Universal concurrency or VPS capacity |
+| Original browser flow | Selector, private report, differences and JSON download verified with two synthetic policies | Real-source completeness |
+| Hosted deployment | Second upload Completed / Current at 23:17 Europe/Rome; [private console](https://staging.policywatcher.online/admin/engine) online | Long-lived managed-process availability |
+| Hosted runtime verification | 47 checks passed; real Apple comparison completed, three missing-contract holds, official-state digests unchanged | Complete source coverage or 500-source capacity |
+| Hosted browser verification | Administrator login and hydrated Preview/Compare selector verified | Full report-view/export interaction requires separate verification |
 | Live daily cohort | 12 sources, 2 accepted dates, minimum span 20.7712 hours | At least 3 dates and 48 hours are still required |
-| Latest text comparison | All 12 extracted hashes unchanged; 10 payloads differ | Equivalence of legal meaning or complete extraction |
+| Latest daily text comparison | All 12 extracted hashes unchanged; 10 payloads differ | Equivalence of legal meaning or complete extraction |
 | Real catalogue probe | 113 configured policies, 104 distinct HTTP addresses, 107 attempts | 500 distinct live sources |
 | Synthetic capacity | 500 records tested with persistence/recovery work | Real Internet or production-infrastructure throughput |
-| Source completeness | Unresolved source, structural and PDF-language cases remain held | No automatic source-contract approval |
-| Operational public check | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
+| Source completeness | One bounded Codex-assisted hosted smoke contract; other source, structural and PDF-language cases remain held | Human-certified or universal completeness |
+| Earlier operational public check | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
+
+## Hosted evidence and retained failures
+
+The actual Hostinger run `4e9eef90-0bbb-42ee-b945-922ac76ffffc` completed across four selected policies. Apple was acquired directly with HTTP 200 at 23:20:48 Europe/Rome, yielding 28,124 Preview characters and 2,089 stable-extractor characters on the same response. Outcome: `confirmation_pending`; no AI analysis or publication. Three sources were held for missing contracts. Official policy, history, check-log, source-contract, baseline, subscriber and outbox row digests remained unchanged.
+
+The hosted HTTP process and worker reported implementation hash `d9d5dde4f1c8d22c03c80ae200bc3e44734ef6a430c7e7bd037719ee30614e88`. Archive SHA-256: `c887cd49959f38ab4137c235349c1f2e5785fed97848a4a42daf4410ef24bf26`; source: `34c188c0d54ec24d61469ca1683dec8988252c6f`; Hostinger deployment: `01a1992e-99e7-712f-bbfc-3bf04cb30890`.
+
+One earlier initial GET timed out after 30 seconds and remains retained. A follow-up GET returned the expected 307 in 576 ms. The subsequent complete hosted suite passed 47/47; it was not repeated or counted twice. Hosted restart recovery was not tested by restarting the service. Browser login and hydrated channel selection have separate evidence; report-view/export interaction is not inferred from HTTP responses.
+
+
+Candidate 2 retrieved the official Apple HTML response and applied two extractors to that same capture: 28,124 versus 2,089 characters. The outcome was `confirmation_pending`, with no AI analysis or public policy update. This is extractor divergence, not a detected provider change. Process-crash recovery occurred after that capture completed and waited for actual leadership expiry. Full-row invariants preserved official baseline/history/log and notification/subscriber state.
+
+Candidate 3 corrected a real Hostinger build failure: the provider's `next.config.ts` wrapper changed the implementation hash. The approved normalizer accepts only the exact observed wrapper and manifest-matching base, then restores approved bytes before preflight. The first failed deployment and failed harness attempts remain recorded. The successful 22-check generated-standalone run preserved the actual Next payload, including nine legitimately traced adaptive-acquisition auxiliary files, and confirmed that engine implementation sources were absent.
+
+The current full-suite total supersedes earlier local checkpoints of 1,469 and 1,536 passing tests; those historical receipts are retained. Test totals are not added together to imply independent coverage. Three local-tool filesystem races were repaired and tested; seven medium CodeQL data-flow findings have [separate triage](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-codeql-triage-2026-11-01.md). This checkpoint does not assert a fresh passing remote security gate.
 
 ## Temporal protocol
 
 The corpus and acquisition implementation identity are frozen. Count only completed live captures on distinct Europe/Rome dates, with at least 20 elapsed hours per source between accepted windows and at least 48 hours from first to last. Retries, replay and HTTP 304 do not supply additional days. The next invocation may legitimately leave the count unchanged.
 
-The first two windows are 31 October at about 23:42 and 1 November at about 20:28 Europe/Rome. The PDF language check for AWS remains unverified. Two days of unchanged text are a bounded observation, not a completeness certificate.
+The first two windows are 31 October at about 23:42 and 1 November at about 20:28 Europe/Rome. The PDF language check for AWS remains unverified. Two days of unchanged text are a bounded observation, not a completeness certificate. Hosted smoke captures belong to a separate corpus and do not alter or advance this frozen daily cohort.
 
 ## Reviews versus execution
 
-Gemini and GLM supplied reviews recorded in the reports. Their opinions are not execution receipts. Locally verified corrections include preservation of Policy timestamps, isolated report reads, worker preflight and terminal-run recovery. An interrupted or quota-switched model response is documented as such.
+Gemini and GLM supplied reviews recorded in the reports. Their opinions are not execution receipts. The hosted Gemini session displayed Argon Alta; it must not be presented as a verified Gemini 4 model identity. GLM-5.3 Max reviewed frozen candidates in ZCode Plan mode without executing tests. Its candidate 3 review found no concrete integrity bypass or runtime mismatch and retained the managed-host deployment requirement.
+
+Locally verified corrections include preservation of Policy timestamps, isolated report reads, worker preflight, immutable privacy identity, lease renewal and terminal-run recovery. An interrupted or quota-switched model response is documented as such.
 
 ## Reproducible records
 
-- [Channel implementation and tests](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/reports/engine-v6-channels-2026-11-01.md)
-- [Daily campaign and capacity report](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/reports/engine-v6-campaign-2026-10-31.md)
-- [Source review ledger](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/reports/engine-v6-source-review-ledger-2026-10-31.json)
-- [Public diary deployment receipt](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/reports/engine-v6-diary-publication-2026-11-01.json)
-- [Qualification protocol](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/architecture/engine-v6-qualification-campaign.md)
+- [Actual hosted deployment and 47-check receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-deployment-2026-11-01.md)
+- [Hosted candidate 3 remediation and receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-build-remediation-2026-11-01.md)
+- [Hosted candidate 2 qualification](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-preview-2026-11-01.md)
+- [Hosted operating boundary](https://github.com/sev7enITA/policywatcher/blob/main/docs/architecture/engine-v6-hosted-preview.md)
+- [Sanitized bootstrap and bounded source review](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-preview-source-review-2026-11-01.md)
+- [Original channel implementation and tests](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-channels-2026-11-01.md)
+- [Daily campaign and capacity report](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-campaign-2026-10-31.md)
+- [Source review ledger](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-source-review-ledger-2026-10-31.json)
+- [Public diary deployment receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-diary-publication-2026-11-01.json)
+- [Qualification protocol](https://github.com/sev7enITA/policywatcher/blob/main/docs/architecture/engine-v6-qualification-campaign.md)
 
-The diary ZIP SHA-256 is `1ca49fa81461399f79c349b9404fd816f261050249d62ff25562453c48c8129c`, source revision `5e2cb71324e795d418eef1b6122cfc384fb5b899`. Staging passed 11 operational and 10 page checks; production passed 11 page checks. The deployed package changes the diary and release manifest only. Raw captures, private configuration and databases are excluded from Git; committed manifests record artifact hashes.
+The revision 03 diary ZIP SHA-256 is `1ca49fa81461399f79c349b9404fd816f261050249d62ff25562453c48c8129c`, source revision `5e2cb71324e795d418eef1b6122cfc384fb5b899`. Staging passed 11 operational and 10 page checks; production passed 11 page checks. That deployed package changed the diary and release manifest only, retaining runtime 5.2.0. Raw captures, private configuration and databases are excluded from Git; committed manifests record artifact hashes.

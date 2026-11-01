@@ -1,6 +1,6 @@
 # System Architecture
 
-Updated 1 November 2026. Stable web service: **5.2.0**. Engine 6: implemented and locally verified; separate hosted Preview is being prepared. Publication of the engineering diary does not deploy the experimental engine.
+Updated 1 November 2026. The public service remains **5.2.0**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
 
 ## Stable service
 
@@ -17,23 +17,28 @@ flowchart LR
   G --> U
 ```
 
-The web application owns its database. SQLite is not opened over a network mount by a remote worker. Hostinger hosts the web runtime; the renderer and operations agent are distinct services with their own request boundaries. Current public schema verification reports 35 application tables and 19 migrations.
+The web application owns its database. SQLite is not opened over a network mount by a remote worker. Hostinger hosts the web runtime; the renderer and operations agent are distinct services with their own request boundaries. The earlier stable-service schema verification reported 35 application tables and 19 migrations; those counts do not describe the separate Engine 6 preview database.
 
-## Engine 6 experimental runtime
+## Engine 6 private runtime
 
-The engine adds durable tasks, source contracts, artifacts, reviews, cache/origin state and an outbox. A worker runs beside the database owner. `observe` and `publish` state are separate; the hosted Preview must have an independent database and publication/notification flags disabled.
+The source on main adds durable tasks, source contracts, artifacts, reviews, cache/origin state and an outbox. The hosted trial does not deliver that outbox. Node instrumentation starts one leased worker beside a dedicated SQLite database after the staging guard passes. The worker is excluded during build. HTTP and worker use the same immutable implementation identity, including in the generated standalone runtime.
 
 ```mermaid
-flowchart TD
-  Q[Run request with immutable scope] --> T[Durable task queue]
-  T --> W[Worker with lease and fencing token]
-  W --> E[Acquisition evidence and extraction]
-  E --> V[Source checks, comparison and claim validation]
-  V --> H[Held review or private observation]
-  V --> P{Publication permitted and evidence complete?}
-  P -->|Only in qualified publish mode| C[Atomic public change commit]
-  C --> O[Separate notification outbox]
+flowchart LR
+  U[Administrator] --> S[Stable main site, 5.2.0 online]
+  S --> P[(Production SQLite)]
+  U -->|Online, private staging| A[Authenticated staging Preview]
+  A --> Q[Preview or Compare, observe and silent, maximum 50]
+  Q --> D[(Dedicated preview SQLite)]
+  N[Node instrumentation] --> W[One worker with durable leadership]
+  W --> D
+  W --> E[Source acquisition and frozen artifacts]
+  E --> V[Contract, extraction and evidence checks]
+  V --> H[Private observation or held review]
+  H --> R[Authenticated report and JSON export]
 ```
+
+The 90-second leadership lease is renewed every ten seconds; claims and commits are fenced by task and worker tokens. Lost leadership or a changed implementation identity stops execution. This is logical isolation within the existing hosting account. Shared resources and managed-process survival still need live operational evidence. Candidate 3 passed 22 checks against the actual generated standalone server. The managed deployment subsequently passed 47 live checks, including a completed private capture/comparison and matching HTTP/worker identity.
 
 ## Entity relationships
 
@@ -49,4 +54,4 @@ erDiagram
 
 `EngineAttempt`, `EngineArtifact`, `EngineReview`, per-mode `EnginePolicyState`, source contracts and outbox records carry logical references described in the [full entity diagram](https://policywatcher.online/engine-6-preview/entities-en.svg). The diagram is conceptual and its dashed references are explicitly distinguished from foreign keys.
 
-See [[Policy Ingestion Pipeline]], [[Security Model]] and the [source design](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/architecture/engine-major-design-2026-10-31.md).
+See [[Policy Ingestion Pipeline]], [[Security Model]] and the [source design](https://github.com/sev7enITA/policywatcher/blob/main/docs/architecture/engine-major-design-2026-10-31.md).

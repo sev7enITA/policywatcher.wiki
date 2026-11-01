@@ -29,7 +29,9 @@ flowchart TD
 
 A candidate requires matching fresh captures in distinct runs separated by at least one hour and no more than seven days. This change-confirmation interval differs from the daily qualification protocol, which requires at least 20 hours between counted daily windows and 48 hours overall.
 
-The Preview channel records private observations. Manual comparison applies two extractors to the same decoded capture, freezes the result and never turns an extraction difference into a provider-change alert. Missing source contracts and unresolved structural content remain explicit holds.
+The hosted Preview implementation records private observations in a separate staging database. Its automatically started worker accepts only observation/silent Preview or Compare runs with at most 50 policies per request. Stable scanning remains on the main public site. The separate hosted runtime is online and passed 47 live checks, including an actual private comparison. Local and hosted executions remain distinct receipts.
+
+Manual comparison applies two extractors to the same decoded capture, freezes the result and never turns an extraction difference into a provider-change alert. Missing source contracts and unresolved structural content remain explicit holds. The conceptual publication branch in the diagram is unavailable in the hosted Preview, where publication and notifications remain disabled.
 
 ## Scope and document limitations
 

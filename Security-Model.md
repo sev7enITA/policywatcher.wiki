@@ -71,6 +71,10 @@ PolicyWatcher should not use stealth browser masking or residential proxy rotati
 
 ## Engine 6 Preview
 
-The hosted Preview must use its own database and authenticated administrative surface. Preview runs preserve official policy rows and send no subscriber notifications. Missing contracts, changed process identity, scope mismatches and stale leases are explicit failures or holds. An experimental label does not weaken URL validation, request limits or source-evidence requirements.
+The hosted Preview implementation uses a dedicated allowlist-bootstrapped database and authenticated pages, APIs, feeds, RSC and prefetch requests. Its immutable preview identity keeps access private if the opt-in flag is missing, while execution stops. The guard validates staging origin, production mode, explicit flags and canonical single-link database identity. No production subscriber, session, private communication or access-log data is imported.
+
+The automatic worker uses durable leadership and task fencing, permits observation/silent Preview or Compare with batches of at most 50, and imports no outbox delivery. Local tests preserved official policy rows and notification state. Missing contracts, changed process identity, scope mismatches and lost leases are failures or holds. The actual hosted runtime passed 47 checks, including private access, denied mutation paths and unchanged official-state invariants. Local missing-opt-in and restart tests remain separate evidence; the hosted service was not restarted for this verification. Shared hosting remains logical isolation, not an independent infrastructure boundary.
+
+Three local diagnostic/bootstrap filesystem races were fixed with descriptor-bound reads and exclusive initialization. Seven medium CodeQL data flows have [documented triage and residual limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-codeql-triage-2026-11-01.md), including the renderer client response-size limitation. A passing local test or model review is not a passing remote security gate. An experimental label does not weaken URL validation, request limits or source-evidence requirements.
 
 The 1 November operational check reports 9 passed checks and one external item: an independent dynamic security test. The application does not self-attest that audit. See [[Validation and Release Status]].

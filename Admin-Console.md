@@ -1,8 +1,8 @@
 # Admin Console
 
-Updated 1 November 2026. Existing operational controls are on the stable service. Engine 6 controls are implemented in the development branch and are being prepared for a separate hosted Preview.
+Updated 1 November 2026. The public service remains **5.2.0**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
 
-## Stable operations
+## Stable operations on the main site
 
 | Area | Purpose |
 | --- | --- |
@@ -15,18 +15,18 @@ Updated 1 November 2026. Existing operational controls are on the stable service
 
 Source intake starts with configured records. Public visibility depends on source-backed evidence; adding a URL is not publication approval.
 
-## Engine 6 controls
+## Private Engine 6 controls
 
-`/admin/engine` exposes runs, task outcomes, review holds, source contracts and evidence. The scan manager adds Stable, Preview and optional same-capture extraction comparison when the isolated-channel guard permits them.
+The implementation for the separate staging Preview exposes `/admin/engine` for runs, task outcomes, review holds, source contracts, evidence and worker status. Its scan manager permits **Preview** or **Compare extraction**, with at most **50 policies**, observation mode and silent notifications. Stable scans remain on the main site. [Open the private Preview](https://staging.policywatcher.online/admin/engine) with administrator authentication.
 
-1. Choose the intended channel and a bounded policy scope.
-2. Submit once. The request key makes a retry idempotent.
-3. Inspect queued/running/completed state and per-policy outcomes.
-4. Open the frozen comparison and missing-evidence reasons.
-5. Export the private JSON report if needed.
+1. Authenticate in the separate Preview environment and inspect worker status.
+2. Choose Preview or Compare and a bounded policy scope.
+3. Submit once. The request key makes a retry idempotent.
+4. Inspect queued/running/completed state and per-policy outcomes.
+5. Open the frozen comparison and missing-evidence reasons; export the private JSON report if needed.
 
-A worker must be active for queued work to progress. Accepted means queued, not completed. Completed means the run reached its recorded outcomes, not that every source was complete or suitable for publication.
+The hosted worker starts automatically through Node instrumentation when the deployment guard passes. It owns a durable leadership lease and processes one hosted task at a time. Check its heartbeat, implementation identity and oldest queued work. Accepted means queued, not completed. Completed means recorded outcomes exist, not that every source is complete or suitable for publication.
 
-Stable can update baseline/history through its existing gates. Preview cannot update official baseline/history or send notifications. Conflicting Stable/Preview runs are rejected. Expired Stable leases do not prove that the old process stopped: verify the process state before recovery.
+Preview cannot update official policy baselines/history or send notifications. Missing contracts remain holds. Invalid deployment context, lost leadership or a changed implementation identity stop execution. Do not start the legacy CLI worker alongside the hosted worker or infer that a stale lease proves a process has stopped.
 
-See [[Engine 6 Preview]] for availability and [[Validation and Release Status]] for executed tests. Production credentials must never be copied into reports or review prompts.
+The hosted runtime passed 47 live checks and completed a private comparison. Administrator login and the hydrated channel selector were verified separately in the browser; full report-view/export interaction is a separate check. The earlier production-mode and generated-standalone tests remain recorded independently. See [[Engine 6 Preview]] for availability and [[Validation and Release Status]] for candidate-specific evidence. Production credentials must never be copied into reports or review prompts.

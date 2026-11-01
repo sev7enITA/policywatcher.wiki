@@ -1,19 +1,19 @@
 # Deployment Guide
 
-Updated 1 November 2026. The public service is 5.2.0. The owner has requested a separate hosted 6.0 Preview; it is not activated merely by publishing source, a tag or the notebook.
+Updated 1 November 2026. The public service remains **5.2.0**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
 
-## Release sequence
+## Stable-site release sequence
 
-1. Freeze committed source and generate an immutable package with `scripts/package-release.sh`.
+1. Freeze committed source for the stable release and generate an immutable package with `scripts/package-release.sh`.
 2. Confirm that databases, private environment files, captures and local artifacts are excluded.
 3. Create and verify an online SQLite backup using the database backup API.
-4. Upload to staging and wait for Hostinger **Completed / Current**.
+4. Upload the stable package to staging and wait for Hostinger **Completed / Current**.
 5. Run the staging operational checks and feature-specific browser/HTTP checks.
-6. Promote the exact verified SHA-256, with the owner's release authorization.
+6. Promote the exact verified SHA-256 with the owner's release authorization.
 7. Wait for production **Completed / Current**, then verify runtime, schema, public pages and the actual changed feature.
-8. Preserve receipts, hashes and rollback information in the repository.
+8. Preserve receipts, hashes and rollback information. If staging hosted the private trial, explicitly restore and verify it after stable-site validation.
 
-See the canonical [staging/promotion runbook](https://github.com/sev7enITA/policywatcher/blob/main/docs/hostinger-staging-promotion.md). A passing build is not deployment; a deployed notebook is not an enabled engine.
+See the canonical [staging/promotion runbook](https://github.com/sev7enITA/policywatcher/blob/main/docs/hostinger-staging-promotion.md). **Never promote the 6.0 Preview archive to the main public domain.** Source on `main` is not the version currently deployed on that domain.
 
 ## Runtime configuration
 
@@ -21,16 +21,30 @@ Use the current committed `.env.example`, never copy historical variable names b
 
 The database is stored outside extracted application files. Trusted proxy identity and explicit application origin must match the deployment. Secrets are configured privately. Do not run a seed endpoint against production or enable public seeded data.
 
-## Hosted Preview boundary
+## Hosted Preview boundary and worker
 
-A hosted Preview needs an independent database, a worker beside that database, an explicit preview identity and authenticated access. Source copies must exclude subscribers, private communications, access logs and credentials. Publication and notifications remain disabled. The main production database and stable runtime are not the test target.
+The target is the existing `https://staging.policywatcher.online`, with an independent, allowlist-bootstrapped SQLite database and authenticated access. This is logical separation within the existing hosting account, not separate infrastructure. Public production and its database are not test targets.
 
-The local implementation's database-path and process-identity checks must not be bypassed by setting `NODE_ENV=development` on an Internet-facing development server. A hosted production build requires an explicit, tested deployment guard and worker packaging.
+The hosted guard requires production mode, the staging deployment target, exact matching staging origins, the canonical dedicated database path, an existing regular file with a single filesystem link, and the explicit hosted/Engine 6/channel flags. Publication and notifications must both be `0`. Missing execution opt-in disables the worker while immutable preview identity keeps the surface private. See the [exact guard and operating runbook](https://github.com/sev7enITA/policywatcher/blob/main/docs/architecture/engine-v6-hosted-preview.md).
 
-## Current deployment receipt
+Node instrumentation starts the worker automatically beside the database after validation. Builds do not consume queued work. Do not launch the legacy CLI worker for hosted execution. The worker accepts only observation/silent Preview or Compare runs, at most 50 policies per request, with one active task and fenced leadership. No outbox delivery is imported.
 
-The 1 November notebook package is content-only: page and manifest changed, schema and runtime remained 5.2.0. Its source revision, artifact hash, staging checks and production checks are listed in [[Validation and Release Status]].
+Generate the immutable implementation manifest before packaging and check it during managed preflight. HTTP and worker use the same bundled identity even when engine source files are absent from the standalone runtime. Do not regenerate the manifest during a managed build.
+
+## Current deployment checkpoint
+
+The first Preview upload failed before migrations when Hostinger added a wrapper around `next.config.ts`; the previous staging build was retained. Candidate 3 declares standalone output explicitly and accepts only the observed byte-exact wrapper with an unchanged manifest-verified base. Unknown transformations and linked files fail closed. The second upload reached **Completed / Current at 23:17 Europe/Rome**. Subsequent authenticated hosted verification passed **47 checks**, including a real private run and unchanged official-state digests.
+
+The remediation passed 1,565 automated tests with 14 skipped, an optimized build and 22 checks against the actual generated standalone server with a fresh isolated database. The earlier 44 HTTP/worker checks belong to candidate 2. [Remediation report and receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-build-remediation-2026-11-01.md).
+
+The [private Preview](https://staging.policywatcher.online/admin/engine) is online with verified anonymous isolation, authenticated login, matching HTTP/worker identity and a completed private comparison. The deployed archive SHA-256 is `c887cd49959f38ab4137c235349c1f2e5785fed97848a4a42daf4410ef24bf26`, source revision `34c188c0d54ec24d61469ca1683dec8988252c6f`, implementation hash `d9d5dde4f1c8d22c03c80ae200bc3e44734ef6a430c7e7bd037719ee30614e88`. Hostinger deployment: `01a1992e-99e7-712f-bbfc-3bf04cb30890`. [Deployment receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-deployment-2026-11-01.md).
+
+A prior initial GET timed out after 30 seconds; the subsequent GET returned the expected 307 in 576 ms. The timeout remains recorded. Only one complete 47-check hosted suite is counted. Browser login and hydrated selector verification are separate from HTTP checks; the full report/export interaction is not inferred from them.
+
+A temporary content-only public diary promotion may use staging. Restore this private Preview and verify its identity and private access afterwards. Public production remains 5.2.0.
+
+The public notebook revision 03 remains a separate content-only release retaining runtime 5.2.0. Its source revision, artifact hash, staging checks and production checks are recorded in [[Validation and Release Status]].
 
 ## Rollback
 
-Keep the last known-good artifact and database backup. Stop new experimental assignments before changing worker/runtime identity; preserve attempts and artifacts. Additive schema changes and public delivery effects require their own recovery assessment. A backup integrity check is not a completed operational restore drill.
+Keep the last known-good staging artifact, configuration and database backup. Pause new experimental assignments before changing worker/runtime identity. Preserve the dedicated preview database, failed attempts, held observations and artifacts outside extracted releases. Additive schema changes and public delivery effects require their own recovery assessment. A backup integrity check is not a completed operational restore drill.
