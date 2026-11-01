@@ -57,6 +57,12 @@ Administrator login, the hydrated channel selector and the saved completed repor
 
 Staging may be temporarily used to validate a content-only public notebook update. The private Preview must be restored and verified after that promotion; the main site's runtime remains 5.2.0.
 
+## CodeQL follow-up candidate
+
+[PR #39](https://github.com/sev7enITA/policywatcher/pull/39), commit [`c929618`](https://github.com/sev7enITA/policywatcher/commit/c929618589cdc88c9289d2494620f7b80a02cbe0), corrects literal backslash escaping in extracted table cells. The original PR #37 email concerns three filesystem race instances already marked fixed and six intentional evidence-file writes dismissed with documented reasons. A subsequent main-branch analysis raised a separate incomplete-escaping alert, 91. The encoding defect was reproduced; an injection exploit was not established in the inspected text-only consumers.
+
+The candidate passed 177 focused tests, including four table regressions, plus TypeScript, scoped lint and extraction-profile checks. GitHub CI is evaluated separately on PR #39. The candidate is not deployed: the private hosted Preview still uses its recorded r2 artifact. Because the extraction profile changes, its live qualification must start a new cohort. The existing 12-source, two-date cohort and its failures remain preserved in the original checkout. [Detailed follow-up](https://github.com/sev7enITA/policywatcher/blob/c929618589cdc88c9289d2494620f7b80a02cbe0/docs/reports/engine-v6-codeql-triage-2026-11-01.md#follow-up-after-integration-alert-91).
+
 ## Source catalogue and qualification
 
 The dedicated database was bootstrapped from an explicit public-data allowlist: 18 companies, 113 configured policies, 110 prior public baseline texts and one bounded Codex-assisted source contract. Subscriber, session, private communication, access-log, notification and historical run data were not copied. A copied public baseline is not a newly verified Engine 6 baseline.
