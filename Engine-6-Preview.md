@@ -67,6 +67,8 @@ The candidate is not deployed: the private hosted Preview still uses its recorde
 
 All six GitHub checks subsequently passed on `050af19`, including CodeQL analysis `2073189355` with zero findings. PR #39 was integrated into main as [`9443be0`](https://github.com/sev7enITA/policywatcher/commit/9443be01c94385b1d26b6234d9b4acc52a7da797) at 22:48:06 UTC. This is source integration, not deployment. The new cohort `engine-daily-cohort-20261101-table-escaping` has manifest hash `395db5778b5fab8d15d2add676547547d27422fcedc5c991f26057beeacf0e38` and zero live windows at initialization. The existing daily automation now targets this candidate, with the next scheduled observation on 2 November at 21:00 Europe/Rome. Old captures are retained but cannot supply dates for the changed parser.
 
+Post-merge CodeQL analysis `2073199042` completed against `9443be0`, and GitHub now marks alert 91 **fixed**, not dismissed. The zero-result statement above refers to PR #39, not the entire repository's alert history: two earlier CodeQL alerts, 75 and 76 in `scripts/submit-indexnow.mjs`, remain open and were not reassessed in this Engine correction.
+
 ## Source catalogue and qualification
 
 The dedicated database was bootstrapped from an explicit public-data allowlist: 18 companies, 113 configured policies, 110 prior public baseline texts and one bounded Codex-assisted source contract. Subscriber, session, private communication, access-log, notification and historical run data were not copied. A copied public baseline is not a newly verified Engine 6 baseline.
