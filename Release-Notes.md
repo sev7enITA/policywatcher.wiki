@@ -1,5 +1,27 @@
 # Release Notes
 
+## 1 November 2026: Engine 6 development and public notebook
+
+The public web service remains 5.2.0. Engine 6 is implemented on the [development branch](https://github.com/sev7enITA/policywatcher/tree/codex/engine-v6-local); the separate hosted Preview is being prepared. The notebook revision 03 is online and includes the Stable/Preview channel design, local verification, two real acquisition dates and unresolved qualification limits.
+
+Local evidence: 1,469 tests passed, 14 skipped; 14 channel tests; browser report/export verified. These are bounded execution results, not a completeness or production-accuracy claim. See [[Validation and Release Status]].
+
+## 26 October 2026: 5.2.0 Adaptive Acquisition Evidence
+
+Optional shadow observation, immutable replay receipts, source-variant drift checks and the read-only Source Reliability surface. Automatic candidate promotion is not enabled. [Release record](https://github.com/sev7enITA/policywatcher/blob/main/docs/releases/policywatcher-5.2.0-github-release.md).
+
+## 15 October 2026: 5.1.0 Traceable Evidence
+
+Full extracted analysis inputs, replayable request manifests, recurring version occurrences and explicit fragment scope. [Release record](https://github.com/sev7enITA/policywatcher/blob/main/docs/releases/policywatcher-5.1.0-github-release.md).
+
+## 5.0.0: Your Services, Your Choices
+
+Bilingual citizen journey, evidence-linked guidance and local choices. [Release record](https://github.com/sev7enITA/policywatcher/blob/main/docs/releases/policywatcher-5.0.0-github-release.md).
+
+## Historical records
+
+The sections below describe their original releases and test dates. They are not the current web-service version or a fresh store/distribution audit.
+
 ## v3.8.3 Beta 3: Store typography correction and release evidence
 
 Beta 3 replaces the Beta 2 store package, keeps the extension-first workflow and closes every CodeQL finding reported against Beta 1.

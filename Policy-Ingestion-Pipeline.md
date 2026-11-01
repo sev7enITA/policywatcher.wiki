@@ -1,64 +1,36 @@
 # Policy Ingestion Pipeline
 
-The ingestion pipeline retrieves configured policy sources and decides whether the result is acceptable evidence.
+Updated 1 November 2026. The operational 5.2 scanner and Engine 6 Preview are separate execution paths.
 
-## Retrieval Cascade
+## Stable acquisition
 
-PolicyWatcher uses a five-strategy cascade:
+The existing scanner attempts bounded direct retrieval and configured fallbacks, including HTTP/2, authenticated rendering and archive sources where eligible. Strategy diagnostics retain HTTP status, final URL, source provenance and rejection reason. An archive is not a fresh origin observation and does not independently confirm a current change.
 
-1. **Direct HTTP/1.1 fetch**
-2. **Explicit HTTP/2 fetch**
-3. **VPS rendered fetch**
-4. **Wayback Machine fallback**
-5. **Common Crawl fallback**
+Source acceptance checks include public destination validation, document scope and language, bot-wall detection, response bounds, substantive content and extraction continuity. A successful HTTP response or document length alone does not prove completeness. A first verified text becomes a baseline without a fabricated historical change.
 
-Each strategy records:
-
-- status;
-- HTTP status where available;
-- rejection or failure reason;
-- escalation path;
-- final accepted source if any.
-
-## Cascade Logic
+## Engine 6 path
 
 ```mermaid
 flowchart TD
-    start["Configured policy URL"] --> direct["Direct fetch"]
-    direct -->|accepted| gate["Evidence validation"]
-    direct -->|failed/rejected| h2["HTTP/2 fetch"]
-    h2 -->|accepted| gate
-    h2 -->|failed/rejected| rendered["VPS rendered fetch"]
-    rendered -->|accepted| gate
-    rendered -->|failed/rejected| wayback["Wayback fallback"]
-    wayback -->|accepted with timestamp| gate
-    wayback -->|failed/stale| cc["Common Crawl fallback"]
-    cc -->|accepted with evidence| gate
-    cc -->|failed| suspended["Temporarily suspended source"]
-    gate --> baseline["Verified baseline or change detection"]
+  A[Source contract and immutable run context] --> B[Fresh acquisition and frozen artifact]
+  B --> C{Document and scope supported?}
+  C -->|No| H[Hold with reasons]
+  C -->|Yes| D{Comparable baseline?}
+  D -->|No| H
+  D -->|Yes| E[Structural comparison]
+  E --> F{Candidate change confirmed?}
+  F -->|No| H
+  F -->|Yes| G[Exact claims and independent verification step]
+  G --> I{All evidence complete?}
+  I -->|No| H
+  I -->|High impact| J[Human review]
+  I -->|Supported lower impact| K[Publish only when separately enabled]
 ```
 
-## Evidence Validation
+A candidate requires matching fresh captures in distinct runs separated by at least one hour and no more than seven days. This change-confirmation interval differs from the daily qualification protocol, which requires at least 20 hours between counted daily windows and 48 hours overall.
 
-Fetched content is accepted only when it satisfies source-quality checks such as:
+The Preview channel records private observations. Manual comparison applies two extractors to the same decoded capture, freezes the result and never turns an extraction difference into a provider-change alert. Missing source contracts and unresolved structural content remain explicit holds.
 
-- substantive policy-like text;
-- sufficient content length;
-- valid final URL;
-- no homepage/path drift;
-- no unsupported cross-host drift;
-- no bot-wall or placeholder text;
-- no over-cap partial capture treated as complete.
+## Scope and document limitations
 
-## Re-Baseline Rule
-
-If a policy is still seeded and receives its first verified source text, the platform stores it as the first verified baseline. It does not create a fake change from placeholder text to real text.
-
-## Suspended Sources
-
-When every retrieval strategy fails or returns insufficient evidence, the source is marked as unavailable or needing review. Public views should not expose the policy text, score, timeline event, KPI value or AI interpretation until the source is verified again.
-
-## WAF and Anti-Bot Policy
-
-PolicyWatcher should not use stealth masking or residential proxy rotation to bypass provider access controls. If a provider blocks automated access, that condition is recorded as an operational source issue rather than hidden.
-
+Interactive clauses, repeated anchors, document order and reviewed exclusions require specific evidence. PDF conversion is not universal structural recovery or OCR. Identical hashes, model agreement and successful requests cannot replace source-by-source review. See [[Engine 6 Preview]] and [[Validation and Release Status]].

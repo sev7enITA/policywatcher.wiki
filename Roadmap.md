@@ -1,71 +1,25 @@
 # Roadmap
 
-PolicyWatcher follows a two-track release rhythm:
+Updated 1 November 2026. Status is based on executed work, not version-number intent.
 
-- **Major Feature Drops** (`3.0`, `4.0`, `5.0`) expand what the platform can do.
-- **Confidence Releases** (`3.5`, `4.5`, `5.5`) harden how the platform works and how it explains itself.
+| Workstream | Current state | Next acceptance evidence |
+| --- | --- | --- |
+| Stable web service | 5.2.0 online | Continue operational and source-quality checks |
+| Engine 6 core | Implemented and locally tested | Hosted isolated runtime and worker checks |
+| Stable/Preview selector | Local admin flow verified | Usable authenticated hosted Preview |
+| Same-capture extractor comparison | Local browser and JSON export verified | Live hosted report and invariant checks |
+| Source completeness | Source review ledger; unresolved cases held | Adjudicated source contracts and exclusions |
+| Daily observation | 2 accepted dates / 12 sources / 20.77-hour minimum span | At least 3 dates, 20-hour spacing and 48-hour span |
+| Realistic capacity | Catalogue probe and separate synthetic 500-record tests | Measured distinct-source workload and infrastructure capacity |
+| Engine 6 public policy publication | Disabled | Explicit release decision after evidence gates |
+| Website/Git/wiki alignment | Documentation refresh in progress | Published links, visible source and accurate availability |
 
-## Delivered in v3.7–v3.8
+## Separate release tracks
 
-- **Objective-based dashboard composer:** a guided start asks what the user wants to understand and applies an evidence-module workspace rather than a static template.
-- **Bulk source onboarding:** staged proposal, official-source review, first baseline, QA gate and publication decision.
-- **Notification-to-evidence workflow:** privacy-minimized paste, company/policy clues, portfolio-wide lookup and admin inquiry queue.
-- **Browser Evidence Companion Beta:** Chrome/Edge Manifest V3 packages and Safari-compatible source with temporary tab access, local clue extraction and structured confirmation.
-- **Extension-first explainability:** truthful distinction between DOM link extraction and plain-text copy limitations.
-- **Mobile and release reliability:** focused navigation, persistent onboarding preferences, schema readiness and explicit storage-failure receipts.
+The browser extension, Android companion and web application have separate version and distribution histories. An extension Beta number must not be used as the current web version. A store package, submitted build and published store listing are different states.
 
-The extension remains in Beta until store review and evidence cycle 01 complete. Stable promotion requires at least seven days, five invited testers, twenty privacy-safe checks, no open P0/P1 finding and a documented privacy/runtime decision.
+## Qualification principles
 
-## v3.5 Confidence Track
+Do not count replay as another day, synthetic records as distinct live sources, or a model review as executed validation. High-impact or doubtful policy changes require review even when a faster engine is available. Missing evidence remains a hold.
 
-The 3.5 track focuses on:
-
-- source provenance;
-- Dataset QA;
-- retrieval diagnostics;
-- public evidence gates;
-- source suspension;
-- re-baseline protection;
-- admin review logs;
-- security and public quality evidence.
-
-## v3.5.1 Audit Operations
-
-Delivered or actively represented in the 3.5.1 codebase:
-
-- admin access logs;
-- Dataset QA issue decisions;
-- Policy Signals Board;
-- VPS Services admin page;
-- renderer and operations-agent packages;
-- source remediation scripts;
-- Hostinger database initialization helpers;
-- source-backed KPI extraction;
-- public KPI withholding for unassessed states;
-- scraper SSRF and drift controls;
-- operational alerting for source suspension.
-
-## Candidate Future Work
-
-- Restricted Chrome Web Store, Microsoft Edge Add-ons and Apple TestFlight activation; Beta 2 packages are ready, but publisher submission/review is still pending.
-- Store-linked installation from `policywatcher.online/browser-extension` after official URLs are approved.
-- Beta feedback triage without collecting raw or confidential notification content.
-- richer arbitrary version comparison;
-- chunked long-document AI assessment with coverage map;
-- reviewer-assigned assessment queue;
-- source confidence history per provider;
-- public change-impact explainability panels;
-- webhook integrations;
-- exportable audit bundles;
-- PostgreSQL production option;
-- stronger visual QA dashboards.
-
-## Intentionally Excluded
-
-PolicyWatcher should avoid:
-
-- claims of compliance certification;
-- legal verdict scoring;
-- stealth scraping claims;
-- unverified public rankings;
-- public exposure of seeded or partial evidence.
+See [[Validation and Release Status]] and [[Release Notes]] for dated receipts. The next hosted Preview will be recorded here only after its actual URL, authentication and run completion have been verified.

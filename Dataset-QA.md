@@ -1,5 +1,7 @@
 # Dataset QA
 
+Updated 1 November 2026. Stable operational documentation; Engine 6 availability and qualification are tracked separately in [[Engine 6 Preview]] and [[Validation and Release Status]].
+
 Dataset QA is the release-control process that determines whether records are ready for public exposure.
 
 ## What Dataset QA Checks

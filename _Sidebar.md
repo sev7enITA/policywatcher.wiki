@@ -1,14 +1,16 @@
-# PolicyWatcher Wiki
+# PolicyWatcher
 
 - [[Home]]
+- [[Engine 6 Preview]]
+- [[Validation and Release Status]]
 - [[Project Overview]]
-- [[Confidence Methodology]]
 - [[System Architecture]]
 - [[Policy Ingestion Pipeline]]
+- [[Confidence Methodology]]
 - [[Dataset QA]]
 - [[Admin Console]]
-- [[VPS Services]]
 - [[Deployment Guide]]
+- [[VPS Services]]
 - [[API Reference]]
 - [[Security Model]]
 - [[Browser Extension Beta]]

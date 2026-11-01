@@ -1,5 +1,7 @@
 # VPS Services
 
+Updated 1 November 2026. Stable operational documentation; Engine 6 availability and qualification are tracked separately in [[Engine 6 Preview]] and [[Validation and Release Status]].
+
 PolicyWatcher can use two companion services outside Hostinger:
 
 1. **Renderer VPS**

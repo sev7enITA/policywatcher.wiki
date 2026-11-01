@@ -50,7 +50,11 @@ The production service may process an IP address transiently for security loggin
 
 No persistent all-sites or webmail access is requested.
 
-## Browser distribution
+## Historical package and qualification record
+
+This page preserves the original Beta package and test-cycle description. The current application source labels Chrome and Edge as store-published and Safari as unavailable. Consult the [live extension page](https://policywatcher.online/browser-extension) for the actual installation links; the following historical preparation steps do not describe the current store state.
+
+## Original browser distribution plan
 
 - **Chrome:** Beta ZIP prepared for Chrome Web Store review.
 - **Microsoft Edge:** Beta ZIP prepared for Edge Add-ons review.

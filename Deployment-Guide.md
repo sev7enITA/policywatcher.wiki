@@ -1,111 +1,36 @@
 # Deployment Guide
 
-PolicyWatcher production deployment currently assumes:
+Updated 1 November 2026. The public service is 5.2.0. The owner has requested a separate hosted 6.0 Preview; it is not activated merely by publishing source, a tag or the notebook.
 
-- Hostinger for the Next.js application;
-- SQLite database stored outside the extracted application root;
-- optional VPS renderer;
-- optional VPS operations agent.
+## Release sequence
 
-## Hostinger Application Package
+1. Freeze committed source and generate an immutable package with `scripts/package-release.sh`.
+2. Confirm that databases, private environment files, captures and local artifacts are excluded.
+3. Create and verify an online SQLite backup using the database backup API.
+4. Upload to staging and wait for Hostinger **Completed / Current**.
+5. Run the staging operational checks and feature-specific browser/HTTP checks.
+6. Promote the exact verified SHA-256, with the owner's release authorization.
+7. Wait for production **Completed / Current**, then verify runtime, schema, public pages and the actual changed feature.
+8. Preserve receipts, hashes and rollback information in the repository.
 
-Use the packaging script:
+See the canonical [staging/promotion runbook](https://github.com/sev7enITA/policywatcher/blob/main/docs/hostinger-staging-promotion.md). A passing build is not deployment; a deployed notebook is not an enabled engine.
 
-```bash
-bash scripts/package-release.sh
-```
+## Runtime configuration
 
-The generated Hostinger package excludes:
+Use the current committed `.env.example`, never copy historical variable names blindly. Admin and investor sessions use separate `ADMIN_SESSION_HMAC_SECRET` and `INVESTOR_SESSION_HMAC_SECRET`, with `ADMIN_SESSION_VERSION` controlling administrative-session revocation. `API_SECRET` protects operational routes and must remain distinct.
 
-- database files;
-- local `.env` files;
-- test files;
-- archived deployment packages;
-- unsafe deployment quarantine folders.
+The database is stored outside extracted application files. Trusted proxy identity and explicit application origin must match the deployment. Secrets are configured privately. Do not run a seed endpoint against production or enable public seeded data.
 
-## Required Hostinger Variables
+## Hosted Preview boundary
 
-```bash
-GEMINI_API_KEY=
-API_SECRET=
-SESSION_HMAC_SECRET=
-DATABASE_URL=file:/home/USER/domains/policywatcher.online/policywatcher-data/production.db
-APP_URL=https://www.policywatcher.online
-NEXT_PUBLIC_APP_URL=https://www.policywatcher.online
-ADMIN_USER=
-ADMIN_PASSWORD=
-AUDITOR_USER=
-AUDITOR_PASSWORD=
-```
+A hosted Preview needs an independent database, a worker beside that database, an explicit preview identity and authenticated access. Source copies must exclude subscribers, private communications, access logs and credentials. Publication and notifications remain disabled. The main production database and stable runtime are not the test target.
 
-Recommended:
+The local implementation's database-path and process-identity checks must not be bypassed by setting `NODE_ENV=development` on an Internet-facing development server. A hosted production build requires an explicit, tested deployment guard and worker packaging.
 
-```bash
-RENDERER_URL=https://render.policywatcher.online
-RENDERER_SECRET=
-VPS_AGENT_URL=https://ops.policywatcher.online
-VPS_AGENT_SECRET=
-ADMIN_ALERT_EMAIL=
-SMTP_HOST=
-SMTP_PORT=
-SMTP_USER=
-SMTP_PASS=
-SMTP_FROM=
-```
+## Current deployment receipt
 
-After each browser store has approved the Beta item, configure only its official URL:
+The 1 November notebook package is content-only: page and manifest changed, schema and runtime remained 5.2.0. Its source revision, artifact hash, staging checks and production checks are listed in [[Validation and Release Status]].
 
-```bash
-NEXT_PUBLIC_CHROME_EXTENSION_URL=https://chromewebstore.google.com/...
-NEXT_PUBLIC_EDGE_EXTENSION_URL=https://microsoftedge.microsoft.com/addons/...
-NEXT_PUBLIC_SAFARI_EXTENSION_URL=https://apps.apple.com/...
-```
+## Rollback
 
-Until a matching official HTTPS URL is configured, the public extension page deliberately shows “store publication in progress” and does not render a fake install action.
-
-Leave disabled in production:
-
-```bash
-ALLOW_DATABASE_SEED_ENDPOINT=
-ALLOW_SEEDED_PUBLIC_DATA=
-```
-
-## Database Initialization
-
-On Hostinger SSH, Node may not be in the default shell path. Activate the Hostinger Node runtime first when needed.
-
-For production SQLite:
-
-```bash
-export DATABASE_URL="file:/home/USER/domains/policywatcher.online/policywatcher-data/production.db"
-bash scripts/hostinger-init-db.sh
-```
-
-Then initialize the monitored inventory:
-
-```bash
-node scripts/hostinger-seed-inventory.mjs
-```
-
-Do not run `/api/seed` in production.
-
-## Extension packages
-
-Generate store-upload packages only from committed source:
-
-```bash
-npm run extension:validate
-npm run extension:package
-```
-
-The generated Chrome and Edge archives contain the same reviewed runtime. The Safari archive is source for Apple’s Web Extension packager and is not a signed, directly installable app. Publish compiled ZIPs as GitHub Release assets rather than committing generated archives to the source tree.
-
-## First Production Scan
-
-Use the admin Cron Manager to scan in batches:
-
-- start with a small limit such as `5`;
-- inspect strategy evidence;
-- remediate suspended sources;
-- repeat until verified baselines exist;
-- avoid publishing seeded data as public evidence.
+Keep the last known-good artifact and database backup. Stop new experimental assignments before changing worker/runtime identity; preserve attempts and artifacts. Additive schema changes and public delivery effects require their own recovery assessment. A backup integrity check is not a completed operational restore drill.

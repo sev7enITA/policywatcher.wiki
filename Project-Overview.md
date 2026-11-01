@@ -24,9 +24,9 @@ PolicyWatcher addresses this by combining:
 - operational QA;
 - transparent documentation.
 
-## What Makes the Platform Different
+## Evidence approach
 
-PolicyWatcher is not only a scraper and not only an AI summarizer. The 3.5 Confidence track introduced a stricter evidence discipline:
+The stable 5.2 service builds on the historical evidence controls:
 
 - every public signal should trace back to source evidence;
 - uncertain sources are suspended instead of silently published;
@@ -46,3 +46,7 @@ PolicyWatcher is not only a scraper and not only an AI summarizer. The 3.5 Confi
 
 PolicyWatcher maps evidence. It does not certify companies and does not determine legal compliance. Automated outputs should be treated as structured signals that require human interpretation and source verification.
 
+
+## Current development
+
+The public service is 5.2.0. Engine 6 introduces durable execution, source contracts, frozen comparison evidence and administrator scan channels. It is implemented locally; a separately hosted Preview is being prepared. See [[Engine 6 Preview]] for feature availability and [[Validation and Release Status]] for measured results.

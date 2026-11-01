@@ -1,58 +1,52 @@
 # System Architecture
 
-PolicyWatcher is composed of a public application, an admin control plane, a persistent database and optional VPS companion services.
+Updated 1 November 2026. Stable web service: **5.2.0**. Engine 6: implemented and locally verified; separate hosted Preview is being prepared. Publication of the engineering diary does not deploy the experimental engine.
 
-## High-Level Architecture
+## Stable service
 
 ```mermaid
 flowchart LR
-    public["Public Workspace<br/>dashboard, timeline, reports"] --> app["Next.js App"]
-    admin["Admin Console<br/>QA, cron, review, VPS ops"] --> app
-    app --> db["SQLite / Prisma<br/>evidence store"]
-    app --> gemini["Gemini AI<br/>structured analysis"]
-    app --> renderer["VPS Renderer<br/>Playwright retrieval"]
-    app --> archive["Wayback / Common Crawl<br/>fallback evidence"]
-    renderer --> source["Provider Policy Sources"]
-    app --> source
+  U[Public readers] --> W[Next.js web application]
+  A[Authenticated administrators] --> W
+  W --> DB[Application-owned SQLite and Prisma]
+  W --> S[Configured public sources]
+  W --> R[Optional authenticated VPS renderer]
+  R --> S
+  W --> M[Configured analysis provider]
+  DB --> G[Public evidence gates]
+  G --> U
 ```
 
-## Runtime Zones
+The web application owns its database. SQLite is not opened over a network mount by a remote worker. Hostinger hosts the web runtime; the renderer and operations agent are distinct services with their own request boundaries. Current public schema verification reports 35 application tables and 19 migrations.
 
-| Zone | Purpose |
-|------|---------|
-| Hostinger application | Next.js app, public UI, admin UI and API routes |
-| Persistent database | SQLite file stored outside the extracted app source directory |
-| VPS renderer | Optional Playwright service for script-rendered policy pages |
-| VPS operations agent | Optional backup, smoke-check, update and rollback control plane |
-| External sources | Provider-owned policy URLs and archive fallbacks |
+## Engine 6 experimental runtime
 
-## Design Boundary
+The engine adds durable tasks, source contracts, artifacts, reviews, cache/origin state and an outbox. A worker runs beside the database owner. `observe` and `publish` state are separate; the hosted Preview must have an independent database and publication/notification flags disabled.
 
-Public inspection, admin authority and retrieval capability remain separate trust zones. Public users can inspect evidence-gated outputs; admins can run scans and manage QA; the VPS renderer performs controlled retrieval and does not expose arbitrary browser control to users.
+```mermaid
+flowchart TD
+  Q[Run request with immutable scope] --> T[Durable task queue]
+  T --> W[Worker with lease and fencing token]
+  W --> E[Acquisition evidence and extraction]
+  E --> V[Source checks, comparison and claim validation]
+  V --> H[Held review or private observation]
+  V --> P{Publication permitted and evidence complete?}
+  P -->|Only in qualified publish mode| C[Atomic public change commit]
+  C --> O[Separate notification outbox]
+```
 
-## Core Data Chain
+## Entity relationships
+
+The following are the core explicit parent-child relationships. Other references in Engine 6 checkpoints and evidence payloads are application-managed and must not be mistaken for database foreign keys.
 
 ```mermaid
 erDiagram
-    Company ||--o{ Policy : owns
-    Policy ||--o{ PolicySnapshot : versions
-    Policy ||--o{ PolicyCheckLog : checks
-    PolicySnapshot ||--o{ PolicyChange : oldSnapshot
-    PolicySnapshot ||--o{ PolicyChange : newSnapshot
-    PolicyChange ||--o{ RegionImpact : impacts
-    Policy ||--o{ DatasetQaIssueReview : qa_decisions
-    AdminAccessLog }o--|| AdminUser : records
+  Company ||--o{ Policy : owns
+  Policy ||--o{ PolicySnapshot : records
+  Policy ||--o{ PolicyChange : records
+  EngineRun ||--o{ EngineTask : schedules
 ```
 
-## Main Routes
+`EngineAttempt`, `EngineArtifact`, `EngineReview`, per-mode `EnginePolicyState`, source contracts and outbox records carry logical references described in the [full entity diagram](https://policywatcher.online/engine-6-preview/entities-en.svg). The diagram is conceptual and its dashed references are explicitly distinguished from foreign keys.
 
-- `/` public dashboard
-- `/timeline` policy movement timeline
-- `/leaderboard` Policy Signals Board
-- `/trust` quality evidence page
-- `/methodology/confidence` public methodology
-- `/admin` admin panel
-- `/admin/cron` scan manager
-- `/admin/dataset-quality` Dataset QA
-- `/admin/vps-services` VPS companion service monitoring
-
+See [[Policy Ingestion Pipeline]], [[Security Model]] and the [source design](https://github.com/sev7enITA/policywatcher/blob/codex/engine-v6-local/docs/architecture/engine-major-design-2026-10-31.md).

@@ -5,7 +5,7 @@ PolicyWatcher's security model is based on separation of duties, source validati
 ## Key Controls
 
 - `API_SECRET` protects cron/scrape operational endpoints.
-- `SESSION_HMAC_SECRET` signs admin sessions and must not reuse `API_SECRET`.
+- `ADMIN_SESSION_HMAC_SECRET` signs admin sessions; investor sessions use `INVESTOR_SESSION_HMAC_SECRET`. They must be separate from `API_SECRET`. `ADMIN_SESSION_VERSION` supports administrative-session revocation.
 - Admin and auditor roles are separated.
 - Seed/demo records are blocked from production public APIs.
 - Destructive admin actions require server-side confirmation payloads.
@@ -43,11 +43,11 @@ PolicyWatcher exposes operational quality signals such as:
 
 These are evidence signals, not certifications.
 
-## Debug Endpoint Incident
+## Historical Debug Endpoint Incident
 
 An unauthenticated environment diagnostic endpoint existed in commit `ec2f699` and was removed from `main` by commit `f453b4a`.
 
-If that commit was deployed to production, rotate:
+The incident guidance at that time was to rotate affected credentials if that historical commit had been deployed:
 
 - `ADMIN_PASSWORD`
 - `SESSION_HMAC_SECRET`
@@ -68,3 +68,9 @@ PolicyWatcher should not use stealth browser masking or residential proxy rotati
 - Use HTTPS-only public endpoints.
 - Keep renderer and agent services behind bearer/HMAC authentication.
 - Rotate secrets after any accidental diagnostic exposure.
+
+## Engine 6 Preview
+
+The hosted Preview must use its own database and authenticated administrative surface. Preview runs preserve official policy rows and send no subscriber notifications. Missing contracts, changed process identity, scope mismatches and stale leases are explicit failures or holds. An experimental label does not weaken URL validation, request limits or source-evidence requirements.
+
+The 1 November operational check reports 9 passed checks and one external item: an independent dynamic security test. The application does not self-attest that audit. See [[Validation and Release Status]].

@@ -1,63 +1,43 @@
-# PolicyWatcher Wiki
+# PolicyWatcher documentation
 
-Welcome to the public documentation wiki for **PolicyWatcher**, an open-source civic-tech platform for monitoring policy, privacy, terms-of-service and AI governance changes across major technology and financial platforms.
+Updated 1 November 2026. Stable web service: **5.2.0**. Engine 6: implemented and locally verified; separate hosted Preview is being prepared. Publication of the engineering diary does not deploy the experimental engine.
 
-PolicyWatcher is built around one operating principle:
+## Start here
 
-> Do not expose what cannot be explained.
+| What you need | Where to go | Current availability |
+| --- | --- | --- |
+| Use the public service | [PolicyWatcher](https://policywatcher.online) | Stable 5.2.0 |
+| Understand the new engine | [[Engine 6 Preview]] | Architecture, implementation and limits |
+| Find the actual new code | [Engine 6 development branch](https://github.com/sev7enITA/policywatcher/tree/codex/engine-v6-local) | Source available; not the production deployment |
+| Inspect measured progress | [[Validation and Release Status]] | Tests, live windows and publication receipts |
+| Run and review scans | [[Admin Console]] | Stable operations; Preview controls documented separately |
+| Operate or deploy | [[Deployment Guide]] | Exact artifact, staging verification, backup and rollback |
+| Follow implementation | [[Roadmap]] and [[Release Notes]] | Delivered, local and pending work distinguished |
 
-The platform does **not** certify companies, does **not** provide legal advice, and does **not** claim that automated analysis is absolute. Its purpose is to make policy changes easier to observe, inspect and discuss while keeping the evidence chain visible.
+The public [Engine 6 notebook](https://policywatcher.online/engine-6-preview?lang=it) contains architecture, decision-flow and entity diagrams in Italian and English. It was updated on 1 November at 21:29 Europe/Rome. It is documentation, not an interactive hosted preview.
 
-## What PolicyWatcher Does
+## What the product does
 
-- Monitors configured public policy sources for major technology and financial companies.
-- Records retrieval evidence, source status, final URLs, timestamps and hashes.
-- Detects source-backed text changes through SHA-256 comparison.
-- Uses AI-assisted analysis to produce structured summaries and policy-risk signals.
-- Applies public evidence gates so seeded, incomplete or uncertain records do not appear as verified public data.
-- Provides an admin console for Dataset QA, scan monitoring, source remediation, access logs and VPS service monitoring.
-- Offers an objective-based workspace that composes evidence modules around what the user wants to understand.
-- Supports staged bulk source onboarding from proposed source through official-source review, baseline, QA and publication decision.
-- Lets a person check a policy-update notification through a privacy-minimized paste workflow or the Browser Evidence Companion Beta.
+PolicyWatcher monitors configured public policy sources, preserves acquisition evidence and presents AI-assisted explanations linked to that evidence. Source coverage is finite and changes over time. A first verified baseline does not establish a historical change. Missing or uncertain evidence remains visible as a limitation.
 
-## Current Release
+The 5.x line added the citizen journey, evidence traceability and optional adaptive-acquisition observation. Engine 6 introduces durable tasks, resumable work, source contracts, frozen evidence, separate claim verification and private scan-channel comparisons. See [[Project Overview]] for the product surfaces and [[Policy Ingestion Pipeline]] for the distinction between the two paths.
 
-The current release candidate is **PolicyWatcher v3.8.3 Extension-First Evidence**, with the **Browser Evidence Companion 3.8.3 Beta 3** distributed as a separate pre-release channel. Store and installed titles use colon punctuation and the tracked release contains no literal em dash characters.
+PolicyWatcher does not provide legal advice, certify organisations or establish compliance. Model-assisted reviews are distinct from executed tests and independent audits.
 
-This release focuses on:
-
-- an extension-first desktop workflow that can inspect visible notification text and nearby policy links locally after an explicit user gesture;
-- a mobile-friendly plain-text fallback that never claims to reconstruct hidden links;
-- general-purpose organization and policy-category extraction rather than company-specific rules;
-- privacy-minimized inquiry tickets and an administrator review queue;
-- objective-based workspace composition and staged bulk source onboarding;
-- explicit Beta limitations, Limited Use disclosure and non-legal-advice boundaries;
-- clean, traceable Hostinger and Chrome/Edge/Safari-source release artifacts.
-
-The extension is **Beta software**. Extraction and evidence may be incomplete or unavailable. It should not be tested with confidential, health, financial, employment or authentication communications. Raw notification content remains local; only confirmed structured clues may reach PolicyWatcher.
-
-## Quick Navigation
+## Documentation map
 
 - [[Project Overview]]
-- [[Confidence Methodology]]
+- [[Engine 6 Preview]]
+- [[Validation and Release Status]]
 - [[System Architecture]]
 - [[Policy Ingestion Pipeline]]
+- [[Confidence Methodology]]
 - [[Dataset QA]]
 - [[Admin Console]]
-- [[VPS Services]]
 - [[Deployment Guide]]
+- [[VPS Services]]
 - [[API Reference]]
 - [[Security Model]]
 - [[Browser Extension Beta]]
 - [[Roadmap]]
 - [[Release Notes]]
-
-## Public Links
-
-- Website: https://www.policywatcher.online
-- Repository: https://github.com/sev7enITA/policywatcher
-- Trust & Quality Evidence: https://www.policywatcher.online/trust
-- Confidence Methodology: https://www.policywatcher.online/methodology/confidence
-- Browser Extension Beta: https://www.policywatcher.online/browser-extension
-- Notification fallback: https://www.policywatcher.online/what-changed#paste-notice
-- GitHub Beta release: https://github.com/sev7enITA/policywatcher/releases/tag/v3.8.3-beta.3

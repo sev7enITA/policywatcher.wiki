@@ -1,6 +1,6 @@
 # Confidence Methodology
 
-The 3.5 Confidence Release is the methodological backbone of PolicyWatcher.
+Updated 1 November 2026. Evidence controls introduced in the historical 3.5 track continue through the stable 5.2 service and inform the experimental Engine 6 design.
 
 Its purpose is to make the platform more inspectable, cautious and accountable. The key rule is simple:
 
@@ -61,3 +61,7 @@ AI analysis is used for structured policy interpretation, but it is not treated 
 
 When a source becomes suspended because of anomalies in the latest fetch/update cycle, the system can notify the administrator by email with metadata only: source, status, reason, strategy, HTTP status and Dataset QA link.
 
+
+## Engine 6 qualification
+
+Acquisition success, source completeness, confirmed text change and supported interpretation are separate claims. Exact quotations, source contracts and separate verification improve traceability; they do not justify a single invented confidence percentage. A model review is not execution evidence. See [[Engine 6 Preview]] and [[Validation and Release Status]].
