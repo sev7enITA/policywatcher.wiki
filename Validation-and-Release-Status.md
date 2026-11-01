@@ -15,7 +15,7 @@ Evidence checkpoint: **1 November 2026, hosted Preview verified at 23:20 Europe/
 | Original browser flow | Selector, private report, differences and JSON download verified with two synthetic policies | Real-source completeness |
 | Hosted deployment | Second upload Completed / Current at 23:17 Europe/Rome; [private console](https://staging.policywatcher.online/admin/engine) online | Long-lived managed-process availability |
 | Hosted runtime verification | 47 checks passed; real Apple comparison completed, three missing-contract holds, official-state digests unchanged | Complete source coverage or 500-source capacity |
-| Hosted browser verification | Administrator login and hydrated Preview/Compare selector verified | Full report-view/export interaction requires separate verification |
+| Hosted browser verification | Administrator login, hydrated selector and completed saved report verified; one different result and three unavailable comparisons | Browser JSON download unverified after timeout while Mac was locked; manual unlock required |
 | Live daily cohort | 12 sources, 2 accepted dates, minimum span 20.7712 hours | At least 3 dates and 48 hours are still required |
 | Latest daily text comparison | All 12 extracted hashes unchanged; 10 payloads differ | Equivalence of legal meaning or complete extraction |
 | Real catalogue probe | 113 configured policies, 104 distinct HTTP addresses, 107 attempts | 500 distinct live sources |
@@ -29,7 +29,7 @@ The actual Hostinger run `4e9eef90-0bbb-42ee-b945-922ac76ffffc` completed across
 
 The hosted HTTP process and worker reported implementation hash `d9d5dde4f1c8d22c03c80ae200bc3e44734ef6a430c7e7bd037719ee30614e88`. Archive SHA-256: `c887cd49959f38ab4137c235349c1f2e5785fed97848a4a42daf4410ef24bf26`; source: `34c188c0d54ec24d61469ca1683dec8988252c6f`; Hostinger deployment: `01a1992e-99e7-712f-bbfc-3bf04cb30890`.
 
-One earlier initial GET timed out after 30 seconds and remains retained. A follow-up GET returned the expected 307 in 576 ms. The subsequent complete hosted suite passed 47/47; it was not repeated or counted twice. Hosted restart recovery was not tested by restarting the service. Browser login and hydrated channel selection have separate evidence; report-view/export interaction is not inferred from HTTP responses.
+One earlier initial GET timed out after 30 seconds and remains retained. A follow-up GET returned the expected 307 in 576 ms. The subsequent complete hosted suite passed 47/47; it was not repeated or counted twice. Hosted restart recovery was not tested by restarting the service. Browser login, hydrated channel selection and the completed saved report have separate evidence. The report rendered one different result, three unavailable comparisons and 2,089 versus 28,124 Apple characters. The browser JSON download attempt timed out while the Mac was locked; no downloaded-file claim is made, and completion awaits manual unlock. The authenticated report API was verified independently.
 
 
 Candidate 2 retrieved the official Apple HTML response and applied two extractors to that same capture: 28,124 versus 2,089 characters. The outcome was `confirmation_pending`, with no AI analysis or public policy update. This is extractor divergence, not a detected provider change. Process-crash recovery occurred after that capture completed and waited for actual leadership expiry. Full-row invariants preserved official baseline/history/log and notification/subscriber state.

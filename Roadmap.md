@@ -7,7 +7,7 @@ Updated 1 November 2026. Status is based on executed work, not version-number in
 | Stable web service | 5.2.0 online | Continue operational and source-quality checks |
 | Engine 6 core and source visibility | Integrated into main at d2525bf; 1,565 tests passed, 14 skipped | Qualified live source outcomes and operational limits |
 | Hosted guard and automatic worker | Online; 47 hosted checks passed; identity and actual private run verified | Managed-process survival over multiple days and idle periods |
-| Private Preview/Compare controls | Hosted login and hydrated selector verified; live comparison completed | Full browser report/export flow and broader source qualification |
+| Private Preview/Compare controls | Hosted login, hydrated selector and completed saved report verified in browser | Verify JSON download after manual unlock; broaden source qualification |
 | Managed build compatibility | First deployment failed safely; second Completed / Current; live invariants passed | Preserve exact-wrapper guard for future provider changes |
 | Same-capture extractor comparison | Real Apple responses compared in separate local and hosted executions; reports preserved | Broader source coverage; no completeness inference |
 | Source completeness | Review ledger and one bounded hosted smoke contract; unresolved cases held | Adjudicated source contracts and exclusions |
