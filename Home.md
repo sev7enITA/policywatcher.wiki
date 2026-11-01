@@ -4,7 +4,7 @@ Updated 1 November 2026. The public service remains **5.2.0**. Engine **6.0.0-pr
 
 ## Start here
 
-Latest code follow-up: [PR #39](https://github.com/sev7enITA/policywatcher/pull/39) corrects table-cell escaping. Its corrected candidate passes 1,569 local tests with 14 skipped; offline replay preserves all 12 saved source text hashes. It is separate from the deployed Preview; see [[Engine 6 Preview]] for the initial CI failure, CodeQL assessment and new-cohort requirement.
+Latest code follow-up: [PR #39](https://github.com/sev7enITA/policywatcher/pull/39) is integrated into main and corrects table-cell escaping. All six GitHub checks passed, including CodeQL with zero findings. Its corrected candidate passes 1,569 local tests with 14 skipped; offline replay preserves all 12 saved source text hashes. It is separate from the deployed Preview; see [[Engine 6 Preview]] for the initial CI failure and new daily cohort, initialized with zero live observations.
 
 | What you need | Where to go | Current availability |
 | --- | --- | --- |

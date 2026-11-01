@@ -65,6 +65,8 @@ The first CI execution caught an omitted whole-engine manifest regeneration and 
 
 The candidate is not deployed: the private hosted Preview still uses its recorded r2 artifact. Because the extraction profile changes, its live qualification must start a new cohort. The existing 12-source, two-date cohort and its failures remain preserved in the original checkout. [Detailed follow-up](https://github.com/sev7enITA/policywatcher/blob/050af196bb48a26d86f3bfb0857365e88e238d8a/docs/reports/engine-v6-codeql-triage-2026-11-01.md#follow-up-after-integration-alert-91).
 
+All six GitHub checks subsequently passed on `050af19`, including CodeQL analysis `2073189355` with zero findings. PR #39 was integrated into main as [`9443be0`](https://github.com/sev7enITA/policywatcher/commit/9443be01c94385b1d26b6234d9b4acc52a7da797) at 22:48:06 UTC. This is source integration, not deployment. The new cohort `engine-daily-cohort-20261101-table-escaping` has manifest hash `395db5778b5fab8d15d2add676547547d27422fcedc5c991f26057beeacf0e38` and zero live windows at initialization. The existing daily automation now targets this candidate, with the next scheduled observation on 2 November at 21:00 Europe/Rome. Old captures are retained but cannot supply dates for the changed parser.
+
 ## Source catalogue and qualification
 
 The dedicated database was bootstrapped from an explicit public-data allowlist: 18 companies, 113 configured policies, 110 prior public baseline texts and one bounded Codex-assisted source contract. Subscriber, session, private communication, access-log, notification and historical run data were not copied. A copied public baseline is not a newly verified Engine 6 baseline.
