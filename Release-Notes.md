@@ -1,5 +1,11 @@
 # Release Notes
 
+## 2 November 2026: public Preview access and preserved private reports
+
+On 2 November the public homepage access banner and bilingual notebook were published through staging and an identical production archive, retaining runtime **5.2.0**. Staging passed 11 required checks plus 22 content checks; production passed 22 content checks and nine internal runtime checks. The independent security test remains external. The same private Preview was restored at 03:28 Europe/Rome: 12 restoration checks passed and full-row digests across 12 observed tables stayed unchanged. The existing report was exported in the browser: its 22,649-byte JSON file equals the saved API response. No new capture or daily window was counted. [Publication and restoration receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-public-access-rollout-2026-11-02.md).
+
+The new parser candidate from [PR #39](https://github.com/sev7enITA/policywatcher/pull/39) remains separate from the hosted Preview. Its 1,569-test local result, 14 skipped tests and new zero-window cohort are not attributed to the older hosted artifact.
+
 ## 1 November 2026: 6.0.0-preview.1 private Preview online
 
 [PR #37](https://github.com/sev7enITA/policywatcher/pull/37) integrated Engine 6 and the hosted private Preview into `main`, merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The public service remains **5.2.0**. The separate [private Preview](https://staging.policywatcher.online/admin/engine) reached Hostinger Completed / Current at 23:17 Europe/Rome and passed 47 live checks. Administrator authentication is required.

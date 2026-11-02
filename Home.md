@@ -1,6 +1,6 @@
 # PolicyWatcher documentation
 
-Updated 1 November 2026. The public service remains **5.2.0**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
+Updated 2 November 2026. The public service remains **5.2.0**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 2 November after the public content promotion.
 
 ## Start here
 
@@ -16,7 +16,9 @@ Latest code follow-up: [PR #39](https://github.com/sev7enITA/policywatcher/pull/
 | Run and review scans | [[Admin Console]] | Stable on the main site; private Preview/Compare on staging |
 | Follow implementation | [[Roadmap]] and [[Release Notes]] | Delivered, locally verified and pending work distinguished |
 
-The public [Engine 6 notebook](https://policywatcher.online/engine-6-preview?lang=it) contains architecture, decision-flow and entity diagrams in Italian and English. Its revision 03 was published on 1 November at 21:29 Europe/Rome. That content-only update retained the stable runtime and is distinct from the private interactive Preview deployment.
+The public [Engine 6 notebook](https://policywatcher.online/engine-6-preview?lang=it) contains architecture, decision-flow and entity diagrams in Italian and English. The current homepage banner and diary update were published on 2 November at 03:24 Europe/Rome. This content-only update retained the stable runtime and is distinct from the private interactive Preview deployment.
+
+On 2 November the public homepage access banner and bilingual notebook were published through staging and an identical production archive, retaining runtime **5.2.0**. Staging passed 11 required checks plus 22 content checks; production passed 22 content checks and nine internal runtime checks. The independent security test remains external. The same private Preview was restored at 03:28 Europe/Rome: 12 restoration checks passed and full-row digests across 12 observed tables stayed unchanged. The existing report was exported in the browser: its 22,649-byte JSON file equals the saved API response. No new capture or daily window was counted. [Publication and restoration receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-public-access-rollout-2026-11-02.md).
 
 The hosted Preview passed **47 live checks**, including an actual private Apple comparison, three explicit missing-contract holds and unchanged official-state digests. [Deployment evidence](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-deployment-2026-11-01.md). The local checkpoint passed **1,565 tests, with 14 skipped**, and **22 checks against the actual generated standalone server**. Earlier candidate 2 passed **44 HTTP/worker checks**, including a real capture and process-crash recovery. These are separate executions. See [[Validation and Release Status]] for their scope.
 
