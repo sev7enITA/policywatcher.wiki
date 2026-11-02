@@ -17,13 +17,19 @@ Evidence checkpoint: **2 November 2026, public content deployed at 03:24 and pri
 | Hosted deployment | Second upload Completed / Current at 23:17 Europe/Rome; [private console](https://staging.policywatcher.online/admin/engine) online | Long-lived managed-process availability |
 | Hosted runtime verification | 47 checks passed; real Apple comparison completed, three missing-contract holds, official-state digests unchanged | Complete source coverage or 500-source capacity |
 | Hosted browser verification | Administrator login, hydrated selector and saved report verified; 22,649-byte JSON export verified on 2 November against the saved API report | The browser event observer timed out despite a completed verified file |
-| Current parser daily cohort | PR #39 candidate; 12 sources, zero live windows at initialization | At least 3 dates and 48 actual hours are still required |
+| Current parser daily cohort | Frozen PR #39 candidate; 12 sources, 1 accepted live date (2 November) | At least 3 dates and 48 actual hours are still required |
 | Previous parser daily cohort | Preserved: 12 sources, 2 accepted dates, minimum span 20.7712 hours | Incomplete; cannot qualify the changed parser |
 | Previous parser daily text comparison | All 12 extracted hashes unchanged; 10 payloads differ | Equivalence of legal meaning or complete extraction |
 | Real catalogue probe | 113 configured policies, 104 distinct HTTP addresses, 107 attempts | 500 distinct live sources |
 | Synthetic capacity | 500 records tested with persistence/recovery work | Real Internet or production-infrastructure throughput |
 | Source completeness | One bounded Codex-assisted hosted smoke contract; other source, structural and PDF-language cases remain held | Human-certified or universal completeness |
 | Earlier operational public check | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
+
+## 2 November daily observation: day 1 of 3
+
+At **21:03 Europe/Rome**, the frozen table-escaping candidate `050af19` completed its first accepted live window: **12/12 HTTP 200, 12 attempts, no retries, 35.287 seconds**. The manifest and implementation stayed unchanged. This is **one counted date and zero within-cohort span hours**, distinct from the earlier parser, main and the hosted Preview. AWS PDF language remains unverified, and HTTP success does not establish source completeness or origin freshness. Cache metadata is retained in the [dated execution receipt](https://github.com/sev7enITA/policywatcher/blob/d6e06a4/docs/reports/engine-v6-daily-2026-11-02.md).
+
+The next all-source 20-hour threshold is 3 November at 17:03:41 Europe/Rome. The third window must start after **4 November 21:03:43 Europe/Rome** to satisfy 48 actual hours; a 21:00 start would be premature. The daily automation now retains that timestamp guard. Independent completeness annotation and realistic 500-source capacity remain open; no new Gemini/GLM execution is claimed.
 
 ## PolicyWatcher 5.5 and Engine 6.0
 
@@ -56,7 +62,7 @@ The hosted candidate's 1,565-test full suite supersedes earlier local checkpoint
 
 The corpus and acquisition implementation identity are frozen. Count only completed live captures on distinct Europe/Rome dates, with at least 20 elapsed hours per source between accepted windows and at least 48 hours from first to last. Retries, replay and HTTP 304 do not supply additional days. The next invocation may legitimately leave the count unchanged.
 
-The previous parser's first two windows are 31 October at about 23:42 and 1 November at about 20:28 Europe/Rome. The PR #39 table-encoding correction changed the extraction identity, so its new frozen 12-source cohort starts from zero live windows. The first observation is scheduled for 2 November at 21:00 Europe/Rome, subject to local availability. The PDF language check for AWS remains unverified. Two days of unchanged text are a bounded observation, not a completeness certificate. Hosted smoke captures belong to a separate corpus and do not alter or advance this frozen daily cohort.
+The previous parser's first two windows are 31 October at about 23:42 and 1 November at about 20:28 Europe/Rome. The PR #39 table-encoding correction changed the extraction identity, so its new frozen 12-source cohort starts from zero live windows. The first observation completed on 2 November at 21:03 Europe/Rome, as recorded above. The PDF language check for AWS remains unverified. Two days of unchanged text are a bounded observation, not a completeness certificate. Hosted smoke captures belong to a separate corpus and do not alter or advance this frozen daily cohort.
 
 ## Reviews versus execution
 
