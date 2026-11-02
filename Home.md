@@ -2,6 +2,10 @@
 
 Updated 2 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 2 November after the public content promotion.
 
+## Latest evidence: daily window 1 of 3
+
+The 2 November live window recovered 12/12 sources in 35.287 seconds. Its [public diary](https://policywatcher.online/engine-6-preview#validation) was published at **22:32 Europe/Rome** from the stable 5.5 line, after staging. The exact private Preview was restored and verified at 22:25, with all 12 monitored table hashes unchanged. Completeness, 48 actual hours and real 500-source capacity remain unqualified. [Publication receipt](https://github.com/sev7enITA/policywatcher/blob/635940f/docs/reports/engine-v6-diary-publication-2026-11-02.md).
+
 ## PolicyWatcher 5.5 and Engine 6.0
 
 Published at **04:33 Europe/Rome on 2 November** after staging verification. The exact same archive passed 49 production release checks, all 595 sitemap destinations and 30 source-file hash comparisons. The previous private Preview was restored at **04:38**, passed 12 restoration checks, and preserved the full-row hashes of all 12 observed tables. No new live capture or daily window was counted.

@@ -31,6 +31,12 @@ At **21:03 Europe/Rome**, the frozen table-escaping candidate `050af19` complete
 
 The next all-source 20-hour threshold is 3 November at 17:03:41 Europe/Rome. The third window must start after **4 November 21:03:43 Europe/Rome** to satisfy 48 actual hours; a 21:00 start would be premature. The daily automation now retains that timestamp guard. Independent completeness annotation and realistic 500-source capacity remain open; no new Gemini/GLM execution is claimed.
 
+## 2 November diary delivery, 22:32 Europe/Rome
+
+The new day-1 evidence is now visible in the [bilingual public diary](https://policywatcher.online/engine-6-preview#validation). The same immutable archive passed staging before production: 18 EN/IT page checks and 30 source hashes matched in each environment. Public product **5.5.0** retains the established scanner, 35 application tables and 19 migrations. Nine internal runtime checks passed; the independent security check remains external, so overall readiness is still `attention`.
+
+The exact private Preview r2 was restored at **22:25 Europe/Rome**, with all 12 restoration checks passing and all 12 monitored table hashes unchanged. Its saved report remained completed and private. No hosted scan or extra daily date was added. Failed HTTP/upload attempts and a Vivaldi screenshot anomaly are retained; the public diary was visually confirmed in an independent browser. [Immutable publication and restoration receipt](https://github.com/sev7enITA/policywatcher/blob/635940f/docs/reports/engine-v6-diary-publication-2026-11-02.md).
+
 ## PolicyWatcher 5.5 and Engine 6.0
 
 Published at **04:33 Europe/Rome on 2 November** after staging verification. The exact same archive passed 49 production release checks, all 595 sitemap destinations and 30 source-file hash comparisons. The previous private Preview was restored at **04:38**, passed 12 restoration checks, and preserved the full-row hashes of all 12 observed tables. No new live capture or daily window was counted.
