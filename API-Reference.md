@@ -1,6 +1,6 @@
 # API Reference
 
-Updated 1 November 2026. The stable API inventory is published by [the public manifest](https://policywatcher.online/api/v1/manifest) and [developer documentation](https://policywatcher.online/developers).
+Updated 2 November 2026. The stable API inventory is published by [the public manifest](https://policywatcher.online/api/v1/manifest) and [developer documentation](https://policywatcher.online/developers).
 
 ## Public APIs
 
@@ -46,6 +46,6 @@ Newer operational endpoints should avoid exposing raw internal exception strings
 
 ## Engine 6 experimental APIs
 
-`/api/admin/engine` and channel extensions to `/api/admin/cron-status` are integrated into main through PR #37. The hosted implementation requires administrator authentication and a valid staging deployment guard. It allows only Preview or Compare, observation mode, silent notifications and at most 50 policies per request. Stable execution, scheduler entrypoints and unrelated legacy mutations are unavailable in the hosted trial. The stable public API inventory above describes the main 5.2.0 service.
+`/api/admin/engine` and channel extensions to `/api/admin/cron-status` are integrated into main through PR #37. The hosted implementation requires administrator authentication and a valid staging deployment guard. It allows only Preview or Compare, observation mode, silent notifications and at most 50 policies per request. Stable execution, scheduler entrypoints and unrelated legacy mutations are unavailable in the hosted trial. The stable public API inventory above describes the main 5.5.0 service.
 
 The APIs are available in the [authenticated private Preview](https://staging.policywatcher.online/admin/engine). The hosted runtime passed 47 checks covering private access, denied mutation paths, matching worker identity and an actual comparison. Local production-mode checks additionally verified privacy with the execution opt-in flag missing; that configuration was not removed from the live service. `/api/admin/engine` reports worker heartbeat and implementation identity as well as run state. Request acceptance is HTTP 202 and does not establish completion. Reports are private and returned without public caching. See [[Engine 6 Preview]].

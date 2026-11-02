@@ -1,6 +1,6 @@
 # Confidence Methodology
 
-Updated 1 November 2026. Evidence controls introduced in the historical 3.5 track continue through the stable 5.2 service and inform the experimental Engine 6 design.
+Updated 2 November 2026. Evidence controls introduced in the historical 3.5 track continue through the stable 5.5 service and inform the experimental Engine 6 design.
 
 Its purpose is to make the platform more inspectable, cautious and accountable. The key rule is simple:
 

@@ -4,7 +4,7 @@ Evidence checkpoint: **2 November 2026, public content deployed at 03:24 and pri
 
 | Surface or check | Observed result | What it does not establish |
 | --- | --- | --- |
-| Public service | Stable 5.2.0, previously verified Hostinger Completed / Current | Engine 6 is not activated there |
+| Public service | Stable product 5.5.0; see the 2 November release receipt | Engine 6 is not activated there |
 | Public notebook | Current homepage access banner and bilingual diary published on 2 November; six diagrams | A notebook is not an interactive preview |
 | Source integration | PR #37 merged to main | Online runtime availability |
 | PR #39 parser correction, not hosted | 1,569 local tests passed, 14 skipped; six GitHub checks passed on that candidate | Source completeness or a live campaign day |
@@ -25,9 +25,17 @@ Evidence checkpoint: **2 November 2026, public content deployed at 03:24 and pri
 | Source completeness | One bounded Codex-assisted hosted smoke contract; other source, structural and PDF-language cases remain held | Human-certified or universal completeness |
 | Earlier operational public check | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
 
+## PolicyWatcher 5.5 and Engine 6.0
+
+Published at **04:33 Europe/Rome on 2 November** after staging verification. The exact same archive passed 49 production release checks, all 595 sitemap destinations and 30 source-file hash comparisons. The previous private Preview was restored at **04:38**, passed 12 restoration checks, and preserved the full-row hashes of all 12 observed tables. No new live capture or daily window was counted.
+
+The [5.5 release announcement](https://policywatcher.online/press-kit/releases/engine-six-preview-5-5-0) links the private engine workspace, source-contract review, extraction comparison and JSON reports. Homepage, changelog, roadmap, both atlases, newsroom feeds and current EN/IT fact sheets identify product 5.5.0. Engine 6.0 is its experimental engine track, hosted separately with administrator authentication and private results.
+
+The public artifact uses the established scanner. The Engine 6 source distribution on `main` stays restricted to private staging independently of the product number; neither a release label nor a selector enables public policy changes or notifications. Historical package versions and dated receipts below remain unchanged. [Release validation and deployment receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/policywatcher-5.5.0-publication-2026-11-02.md).
+
 ## 2 November publication and restoration
 
-On 2 November the public homepage access banner and bilingual notebook were published through staging and an identical production archive, retaining runtime **5.2.0**. Staging passed 11 required checks plus 22 content checks; production passed 22 content checks and nine internal runtime checks. The independent security test remains external. The same private Preview was restored at 03:28 Europe/Rome: 12 restoration checks passed and full-row digests across 12 observed tables stayed unchanged. The existing report was exported in the browser: its 22,649-byte JSON file equals the saved API response. No new capture or daily window was counted. [Publication and restoration receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-public-access-rollout-2026-11-02.md).
+At the earlier 03:24 Europe/Rome checkpoint on 2 November, the public homepage access banner and bilingual notebook were published through staging and an identical production archive, retaining runtime **5.2.0**. Staging passed 11 required checks plus 22 content checks; production passed 22 content checks and nine internal runtime checks. The independent security test remains external. The same private Preview was restored at 03:28 Europe/Rome: 12 restoration checks passed and full-row digests across 12 observed tables stayed unchanged. The existing report was exported in the browser: its 22,649-byte JSON file equals the saved API response. No new capture or daily window was counted. [Publication and restoration receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-public-access-rollout-2026-11-02.md).
 
 ## Hosted evidence and retained failures
 

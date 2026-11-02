@@ -1,5 +1,15 @@
 # Release Notes
 
+## 2 November 2026: PolicyWatcher 5.5.0 with Engine 6.0 Preview
+
+Published at **04:33 Europe/Rome on 2 November** after staging verification. The exact same archive passed 49 production release checks, all 595 sitemap destinations and 30 source-file hash comparisons. The previous private Preview was restored at **04:38**, passed 12 restoration checks, and preserved the full-row hashes of all 12 observed tables. No new live capture or daily window was counted.
+
+The official product release is now 5.5.0. The homepage announcement, changelog, roadmap, Feature Atlas, Site Atlas, newsroom feeds, API metadata and bilingual fact sheets introduce the separate authenticated Engine 6 Preview. It provides private durable scans, source-contract review, extraction comparison and saved JSON reports. The public site retains its established scanner; Engine 6 publication and subscriber notifications remain disabled.
+
+[Release announcement](https://policywatcher.online/press-kit/releases/engine-six-preview-5-5-0) · [Publication receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/policywatcher-5.5.0-publication-2026-11-02.md)
+
+The earlier 03:24 publication below was a 5.2 content update and is retained as history. It is superseded for the current product identity.
+
 ## 2 November 2026: public Preview access and preserved private reports
 
 On 2 November the public homepage access banner and bilingual notebook were published through staging and an identical production archive, retaining runtime **5.2.0**. Staging passed 11 required checks plus 22 content checks; production passed 22 content checks and nine internal runtime checks. The independent security test remains external. The same private Preview was restored at 03:28 Europe/Rome: 12 restoration checks passed and full-row digests across 12 observed tables stayed unchanged. The existing report was exported in the browser: its 22,649-byte JSON file equals the saved API response. No new capture or daily window was counted. [Publication and restoration receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-public-access-rollout-2026-11-02.md).
@@ -8,7 +18,7 @@ The new parser candidate from [PR #39](https://github.com/sev7enITA/policywatche
 
 ## 1 November 2026: 6.0.0-preview.1 private Preview online
 
-[PR #37](https://github.com/sev7enITA/policywatcher/pull/37) integrated Engine 6 and the hosted private Preview into `main`, merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The public service remains **5.2.0**. The separate [private Preview](https://staging.policywatcher.online/admin/engine) reached Hostinger Completed / Current at 23:17 Europe/Rome and passed 47 live checks. Administrator authentication is required.
+[PR #37](https://github.com/sev7enITA/policywatcher/pull/37) integrated Engine 6 and the hosted private Preview into `main`, merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). At that 1 November checkpoint the public service was **5.2.0**. The separate [private Preview](https://staging.policywatcher.online/admin/engine) reached Hostinger Completed / Current at 23:17 Europe/Rome and passed 47 live checks. Administrator authentication is required.
 
 The actual hosted comparison completed with a direct HTTP 200 Apple capture, 28,124 Preview characters versus 2,089 stable-extractor characters and `confirmation_pending`. Three other sources remained held for missing contracts. No AI analysis, official-state change or notification occurred. [Deployment receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-hosted-deployment-2026-11-01.md).
 

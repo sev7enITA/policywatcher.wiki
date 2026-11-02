@@ -1,6 +1,6 @@
 # System Architecture
 
-Updated 1 November 2026. The public service remains **5.2.0**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
+Updated 2 November 2026. The public product release is **5.5.0**, including access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
 
 ## Stable service
 
@@ -25,7 +25,7 @@ The source on main adds durable tasks, source contracts, artifacts, reviews, cac
 
 ```mermaid
 flowchart LR
-  U[Administrator] --> S[Stable main site, 5.2.0 online]
+  U[Administrator] --> S[Stable main site, product 5.5.0 online]
   S --> P[(Production SQLite)]
   U -->|Online, private staging| A[Authenticated staging Preview]
   A --> Q[Preview or Compare, observe and silent, maximum 50]
