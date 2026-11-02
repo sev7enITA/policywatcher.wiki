@@ -7,6 +7,7 @@ Evidence checkpoint: **2 November 2026, public content deployed at 03:24 and pri
 | Public service | Stable 5.2.0, previously verified Hostinger Completed / Current | Engine 6 is not activated there |
 | Public notebook | Current homepage access banner and bilingual diary published on 2 November; six diagrams | A notebook is not an interactive preview |
 | Source integration | PR #37 merged to main | Online runtime availability |
+| PR #39 parser correction, not hosted | 1,569 local tests passed, 14 skipped; six GitHub checks passed on that candidate | Source completeness or a live campaign day |
 | Candidate 3 automated suite | 1,565 passed, 14 skipped | Live retrieval quality or complete coverage |
 | Candidate 3 generated standalone | 22 checks passed on the actual generated server; fresh isolated database | Successful managed-host deployment |
 | Candidate 2 HTTP/worker rehearsal | 44 checks passed; real Apple capture, private comparison and process-crash recovery | Candidate 3 rerun of those 44 checks, or interrupted-network-request recovery |
@@ -41,7 +42,7 @@ Candidate 2 retrieved the official Apple HTML response and applied two extractor
 
 Candidate 3 corrected a real Hostinger build failure: the provider's `next.config.ts` wrapper changed the implementation hash. The approved normalizer accepts only the exact observed wrapper and manifest-matching base, then restores approved bytes before preflight. The first failed deployment and failed harness attempts remain recorded. The successful 22-check generated-standalone run preserved the actual Next payload, including nine legitimately traced adaptive-acquisition auxiliary files, and confirmed that engine implementation sources were absent.
 
-The current full-suite total supersedes earlier local checkpoints of 1,469 and 1,536 passing tests; those historical receipts are retained. Test totals are not added together to imply independent coverage. Three local-tool filesystem races were repaired and tested; seven medium CodeQL data-flow findings have [separate triage](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-codeql-triage-2026-11-01.md). This checkpoint does not assert a fresh passing remote security gate.
+The hosted candidate's 1,565-test full suite supersedes earlier local checkpoints of 1,469 and 1,536 passing tests; those historical receipts are retained. Test totals are not added together to imply independent coverage. Three local-tool filesystem races were repaired and tested; seven medium CodeQL data-flow findings have [separate triage](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-codeql-triage-2026-11-01.md). This checkpoint does not assert a fresh passing remote security gate.
 
 ## Temporal protocol
 
