@@ -12,7 +12,7 @@ The public artifact uses the established scanner. The Engine 6 source distributi
 
 ## Start here
 
-Latest code follow-up: [PR #39](https://github.com/sev7enITA/policywatcher/pull/39) is integrated into main and corrects table-cell escaping. All six GitHub checks passed, including CodeQL with zero findings. Its corrected candidate passes 1,569 local tests with 14 skipped; offline replay preserves all 12 saved source text hashes. It is separate from the deployed Preview; see [[Engine 6 Preview]] for the initial CI failure and new daily cohort, initialized with zero live observations.
+Current frozen parser qualification follow-up: [PR #39](https://github.com/sev7enITA/policywatcher/pull/39) is integrated into main and corrects table-cell escaping. All six GitHub checks passed, including CodeQL with zero findings. Its corrected candidate passes 1,569 local tests with 14 skipped; offline replay preserves all 12 saved source text hashes. It is separate from the deployed Preview; see [[Engine 6 Preview]] for the initial CI failure and new daily cohort, initialized with zero live observations.
 
 | What you need | Where to go | Current availability |
 | --- | --- | --- |
