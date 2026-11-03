@@ -25,6 +25,15 @@ Evidence checkpoint: **2 November 2026, public content deployed at 03:24 and pri
 | Source completeness | One bounded Codex-assisted hosted smoke contract; other source, structural and PDF-language cases remain held | Human-certified or universal completeness |
 | Earlier operational public check | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
 
+## 3 November: failed window retained, still 1 valid date
+
+The frozen candidate attempted a second daily window at 21:35 Europe/Rome. **11/12 sources** returned HTTP 200; Meta timed out on both direct transport and HTTP/2 fallback. All 13 attempts are retained. The final campaign assessment rejected the window, so the count remains **1 accepted day of 3**. A zero process exit and 12 processed source rows are not proof of 12 successful captures.
+
+Ten comparable extracted-text hashes match the first window. AWS differs at its update date and section 83; the bounded snapshot comparison remains held, without completeness approval or a published policy-change notice. A third valid date cannot occur before **5 November**, subject to actual 20-hour and 48-hour checks. [Execution and failure receipt](https://github.com/sev7enITA/policywatcher/blob/82b99ef/docs/reports/engine-v6-daily-2026-11-03.md).
+
+The content-only website update is prepared and locally built on the stable 5.5 line. Its publication is pending staging and production verification; the online diary must not yet be described as updated.
+
+
 ## 2 November daily observation: day 1 of 3
 
 At **21:03 Europe/Rome**, the frozen table-escaping candidate `050af19` completed its first accepted live window: **12/12 HTTP 200, 12 attempts, no retries, 35.287 seconds**. The manifest and implementation stayed unchanged. This is **one counted date and zero within-cohort span hours**, distinct from the earlier parser, main and the hosted Preview. AWS PDF language remains unverified, and HTTP success does not establish source completeness or origin freshness. Cache metadata is retained in the [dated execution receipt](https://github.com/sev7enITA/policywatcher/blob/d6e06a4/docs/reports/engine-v6-daily-2026-11-02.md).

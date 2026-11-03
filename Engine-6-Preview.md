@@ -1,6 +1,15 @@
 # Engine 6 Preview
 
-Updated 2 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 2 November after the public content promotion.
+Updated 3 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 2 November after the public content promotion.
+
+## 3 November: failed window retained, still 1 valid date
+
+The frozen candidate attempted a second daily window at 21:35 Europe/Rome. **11/12 sources** returned HTTP 200; Meta timed out on both direct transport and HTTP/2 fallback. All 13 attempts are retained. The final campaign assessment rejected the window, so the count remains **1 accepted day of 3**. A zero process exit and 12 processed source rows are not proof of 12 successful captures.
+
+Ten comparable extracted-text hashes match the first window. AWS differs at its update date and section 83; the bounded snapshot comparison remains held, without completeness approval or a published policy-change notice. A third valid date cannot occur before **5 November**, subject to actual 20-hour and 48-hour checks. [Execution and failure receipt](https://github.com/sev7enITA/policywatcher/blob/82b99ef/docs/reports/engine-v6-daily-2026-11-03.md).
+
+The content-only website update is prepared and locally built on the stable 5.5 line. Its publication is pending staging and production verification; the online diary must not yet be described as updated.
+
 
 ## 2 November daily observation: day 1 of 3
 
