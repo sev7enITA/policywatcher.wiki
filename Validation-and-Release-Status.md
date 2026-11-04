@@ -1,6 +1,6 @@
 # Validation and Release Status
 
-Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact private Preview restored at 04:20 Europe/Rome**. The source distribution, frozen qualification candidate and hosted artifact remain separately identified. The current cohort still has one accepted date; the rejected 3 November window and all earlier results remain preserved.
+Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact private Preview restored at 04:20 Europe/Rome**. The source distribution, frozen qualification candidate and hosted artifact remain separately identified. The current cohort now has two accepted dates; the rejected 3 November window and all earlier results remain preserved.
 
 | Surface or check | Observed result | What it does not establish |
 | --- | --- | --- |
@@ -17,13 +17,21 @@ Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact
 | Original hosted deployment (1 November) | Second upload Completed / Current at 23:17 Europe/Rome; [private console](https://staging.policywatcher.online/admin/engine) online | Long-lived managed-process availability |
 | Hosted runtime verification | 47 checks passed; real Apple comparison completed, three missing-contract holds, official-state digests unchanged | Complete source coverage or 500-source capacity |
 | Hosted browser verification | Administrator login, hydrated selector and saved report verified; 22,649-byte JSON export verified on 2 November against the saved API report | The browser event observer timed out despite a completed verified file |
-| Current parser daily cohort | Frozen PR #39 candidate; 12 sources, 1 accepted live date (2 November) | At least 3 dates and 48 actual hours are still required |
+| Current parser daily cohort | 2 accepted dates, 2 and 4 November; minimum span 48.007058 hours; 3 November rejected | A third distinct date is required; source completeness and real capacity remain unqualified |
 | Previous parser daily cohort | Preserved: 12 sources, 2 accepted dates, minimum span 20.7712 hours | Incomplete; cannot qualify the changed parser |
 | Previous parser daily text comparison | All 12 extracted hashes unchanged; 10 payloads differ | Equivalence of legal meaning or complete extraction |
 | Real catalogue probe | 113 configured policies, 104 distinct HTTP addresses, 107 attempts | 500 distinct live sources |
 | Synthetic capacity | 500 records tested with persistence/recovery work | Real Internet or production-infrastructure throughput |
 | Source completeness | One bounded Codex-assisted hosted smoke contract; other source, structural and PDF-language cases remain held | Human-certified or universal completeness |
 | Current public operational check (4 November) | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
+
+## 4 November evening: second accepted live date
+
+At **21:04 Europe/Rome**, frozen candidate `050af19` completed **12/12 direct HTTP 200 captures in 46.168 seconds**, with no fallback, retry or 304. The cohort now has **2 valid dates of 3**, on 2 and 4 November, and a minimum per-source span of **48.007058 hours**. A third distinct date is still required; 48 hours alone does not pass the temporal gate. The failed 3 November window remains excluded and fully retained.
+
+Eleven text hashes match 2 November; AWS retains its 3 November change. All eleven available 3 November text hashes match today, and Meta matches its 2 November capture. Source completeness, AWS PDF language/origin freshness and real 500-source capacity remain unqualified. No new Gemini/GLM review, model inference or hosted scan was performed. Next capture is eligible on 5 November after **16:04:14.693 UTC**, subject to fresh status checks.
+
+The bilingual website update is **prepared, not yet deployed**. The public website's latest completed deployment remains the 04:27 delivery of the 3 November diary. [Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/f44b6ef/docs/reports/engine-v6-daily-2026-11-04.md).
 
 ## 3 November: failed window retained, still 1 valid date
 

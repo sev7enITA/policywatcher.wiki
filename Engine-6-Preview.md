@@ -2,6 +2,14 @@
 
 Updated 4 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 4 November after temporary validation of the stable diary update.
 
+## 4 November evening: second accepted live date
+
+At **21:04 Europe/Rome**, frozen candidate `050af19` completed **12/12 direct HTTP 200 captures in 46.168 seconds**, with no fallback, retry or 304. The cohort now has **2 valid dates of 3**, on 2 and 4 November, and a minimum per-source span of **48.007058 hours**. A third distinct date is still required; 48 hours alone does not pass the temporal gate. The failed 3 November window remains excluded and fully retained.
+
+Eleven text hashes match 2 November; AWS retains its 3 November change. All eleven available 3 November text hashes match today, and Meta matches its 2 November capture. Source completeness, AWS PDF language/origin freshness and real 500-source capacity remain unqualified. No new Gemini/GLM review, model inference or hosted scan was performed. Next capture is eligible on 5 November after **16:04:14.693 UTC**, subject to fresh status checks.
+
+The bilingual website update is **prepared, not yet deployed**. The public website's latest completed deployment remains the 04:27 delivery of the 3 November diary. [Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/f44b6ef/docs/reports/engine-v6-daily-2026-11-04.md).
+
 ## 3 November: failed window retained, still 1 valid date
 
 The frozen candidate attempted a second daily window at 21:35 Europe/Rome. **11/12 sources** returned HTTP 200; Meta timed out on both direct transport and HTTP/2 fallback. All 13 attempts are retained. The final campaign assessment rejected the window, so the count remains **1 accepted day of 3**. A zero process exit and 12 processed source rows are not proof of 12 successful captures.
