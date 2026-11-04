@@ -1,6 +1,6 @@
 # Engine 6 Preview
 
-Updated 3 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 2 November after the public content promotion.
+Updated 4 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 4 November after temporary validation of the stable diary update.
 
 ## 3 November: failed window retained, still 1 valid date
 
@@ -8,14 +8,18 @@ The frozen candidate attempted a second daily window at 21:35 Europe/Rome. **11/
 
 Ten comparable extracted-text hashes match the first window. AWS differs at its update date and section 83; the bounded snapshot comparison remains held, without completeness approval or a published policy-change notice. A third valid date cannot occur before **5 November**, subject to actual 20-hour and 48-hour checks. [Execution and failure receipt](https://github.com/sev7enITA/policywatcher/blob/82b99ef/docs/reports/engine-v6-daily-2026-11-03.md).
 
-The content-only website update is prepared and locally built on the stable 5.5 line. Its publication is pending staging and production verification; the online diary must not yet be described as updated.
+## 4 November: diary published and private Preview restored
+
+The [bilingual public diary](https://policywatcher.online/engine-6-preview#validation) was published at **04:27 Europe/Rome on 4 November**, using the immutable stable 5.5 archive verified in staging. All **20 EN/IT page checks** and **30 source hashes** passed in each hosted environment; staging also passed 11 operational checks. The public runtime retained the established scanner, 35 application tables and 19 migrations. Nine internal checks passed; the independent security check remains external, so overall readiness stays `attention`. No pentest is claimed.
+
+The exact private Preview r2 was restored at **04:20 Europe/Rome**, with **12 checks passed and all 12 monitored table hashes unchanged**. Its saved report remains completed, private and observe/silent. No hosted scan or extra accepted date was added. [Immutable publication and restoration receipt](https://github.com/sev7enITA/policywatcher/blob/806e5f6/docs/reports/engine-v6-diary-publication-2026-11-04.md).
 
 
 ## 2 November daily observation: day 1 of 3
 
 At **21:03 Europe/Rome**, the frozen table-escaping candidate `050af19` completed its first accepted live window: **12/12 HTTP 200, 12 attempts, no retries, 35.287 seconds**. The manifest and implementation stayed unchanged. This is **one counted date and zero within-cohort span hours**, distinct from the earlier parser, main and the hosted Preview. AWS PDF language remains unverified, and HTTP success does not establish source completeness or origin freshness. Cache metadata is retained in the [dated execution receipt](https://github.com/sev7enITA/policywatcher/blob/d6e06a4/docs/reports/engine-v6-daily-2026-11-02.md).
 
-The next all-source 20-hour threshold is 3 November at 17:03:41 Europe/Rome. The third window must start after **4 November 21:03:43 Europe/Rome** to satisfy 48 actual hours; a 21:00 start would be premature. The daily automation now retains that timestamp guard. Independent completeness annotation and realistic 500-source capacity remain open; no new Gemini/GLM execution is claimed.
+The schedule calculated after this first window was superseded by the rejected 3 November window. A successful 4 November capture would be only the second accepted date; the third valid date cannot occur before **5 November**, still requiring at least 20 hours per source and 48 actual hours overall. The automation conservatively also waits 20 hours after the failed attempt, until 4 November 17:38:18 Europe/Rome. Independent completeness annotation and realistic 500-source capacity remain open; no new Gemini/GLM execution is claimed.
 
 ## 2 November diary delivery, 22:32 Europe/Rome
 

@@ -1,11 +1,11 @@
 # Validation and Release Status
 
-Evidence checkpoint: **2 November 2026, public content deployed at 03:24 and private Preview restored at 03:28 Europe/Rome**. PR #37 is integrated into `main` at [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). Future runs and remaining qualification checks are not counted in advance.
+Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact private Preview restored at 04:20 Europe/Rome**. The source distribution, frozen qualification candidate and hosted artifact remain separately identified. The current cohort still has one accepted date; the rejected 3 November window and all earlier results remain preserved.
 
 | Surface or check | Observed result | What it does not establish |
 | --- | --- | --- |
-| Public service | Stable product 5.5.0; see the 2 November release receipt | Engine 6 is not activated there |
-| Public notebook | Current homepage access banner and bilingual diary published on 2 November; six diagrams | A notebook is not an interactive preview |
+| Public service | Stable product 5.5.0; see the 4 November diary delivery receipt | Engine 6 is not activated there |
+| Public notebook | Current bilingual diary includes the rejected 3 November window, published on 4 November; access banner and six diagrams retained | A notebook is not an interactive preview |
 | Source integration | PR #37 merged to main | Online runtime availability |
 | PR #39 parser correction, not hosted | 1,569 local tests passed, 14 skipped; six GitHub checks passed on that candidate | Source completeness or a live campaign day |
 | Candidate 3 automated suite | 1,565 passed, 14 skipped | Live retrieval quality or complete coverage |
@@ -14,7 +14,7 @@ Evidence checkpoint: **2 November 2026, public content deployed at 03:24 and pri
 | Earlier candidate 2 stripped-source rehearsal | 18 checks passed without src/scripts | The later generated-standalone test is a separate execution |
 | Original channel tests | 14 passed; 12 concurrent-start iterations | Universal concurrency or VPS capacity |
 | Original browser flow | Selector, private report, differences and JSON download verified with two synthetic policies | Real-source completeness |
-| Hosted deployment | Second upload Completed / Current at 23:17 Europe/Rome; [private console](https://staging.policywatcher.online/admin/engine) online | Long-lived managed-process availability |
+| Original hosted deployment (1 November) | Second upload Completed / Current at 23:17 Europe/Rome; [private console](https://staging.policywatcher.online/admin/engine) online | Long-lived managed-process availability |
 | Hosted runtime verification | 47 checks passed; real Apple comparison completed, three missing-contract holds, official-state digests unchanged | Complete source coverage or 500-source capacity |
 | Hosted browser verification | Administrator login, hydrated selector and saved report verified; 22,649-byte JSON export verified on 2 November against the saved API report | The browser event observer timed out despite a completed verified file |
 | Current parser daily cohort | Frozen PR #39 candidate; 12 sources, 1 accepted live date (2 November) | At least 3 dates and 48 actual hours are still required |
@@ -23,7 +23,7 @@ Evidence checkpoint: **2 November 2026, public content deployed at 03:24 and pri
 | Real catalogue probe | 113 configured policies, 104 distinct HTTP addresses, 107 attempts | 500 distinct live sources |
 | Synthetic capacity | 500 records tested with persistence/recovery work | Real Internet or production-infrastructure throughput |
 | Source completeness | One bounded Codex-assisted hosted smoke contract; other source, structural and PDF-language cases remain held | Human-certified or universal completeness |
-| Earlier operational public check | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
+| Current public operational check (4 November) | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
 
 ## 3 November: failed window retained, still 1 valid date
 
@@ -31,14 +31,18 @@ The frozen candidate attempted a second daily window at 21:35 Europe/Rome. **11/
 
 Ten comparable extracted-text hashes match the first window. AWS differs at its update date and section 83; the bounded snapshot comparison remains held, without completeness approval or a published policy-change notice. A third valid date cannot occur before **5 November**, subject to actual 20-hour and 48-hour checks. [Execution and failure receipt](https://github.com/sev7enITA/policywatcher/blob/82b99ef/docs/reports/engine-v6-daily-2026-11-03.md).
 
-The content-only website update is prepared and locally built on the stable 5.5 line. Its publication is pending staging and production verification; the online diary must not yet be described as updated.
+## 4 November: diary published and private Preview restored
+
+The [bilingual public diary](https://policywatcher.online/engine-6-preview#validation) was published at **04:27 Europe/Rome on 4 November**, using the immutable stable 5.5 archive verified in staging. All **20 EN/IT page checks** and **30 source hashes** passed in each hosted environment; staging also passed 11 operational checks. The public runtime retained the established scanner, 35 application tables and 19 migrations. Nine internal checks passed; the independent security check remains external, so overall readiness stays `attention`. No pentest is claimed.
+
+The exact private Preview r2 was restored at **04:20 Europe/Rome**, with **12 checks passed and all 12 monitored table hashes unchanged**. Its saved report remains completed, private and observe/silent. No hosted scan or extra accepted date was added. [Immutable publication and restoration receipt](https://github.com/sev7enITA/policywatcher/blob/806e5f6/docs/reports/engine-v6-diary-publication-2026-11-04.md).
 
 
 ## 2 November daily observation: day 1 of 3
 
 At **21:03 Europe/Rome**, the frozen table-escaping candidate `050af19` completed its first accepted live window: **12/12 HTTP 200, 12 attempts, no retries, 35.287 seconds**. The manifest and implementation stayed unchanged. This is **one counted date and zero within-cohort span hours**, distinct from the earlier parser, main and the hosted Preview. AWS PDF language remains unverified, and HTTP success does not establish source completeness or origin freshness. Cache metadata is retained in the [dated execution receipt](https://github.com/sev7enITA/policywatcher/blob/d6e06a4/docs/reports/engine-v6-daily-2026-11-02.md).
 
-The next all-source 20-hour threshold is 3 November at 17:03:41 Europe/Rome. The third window must start after **4 November 21:03:43 Europe/Rome** to satisfy 48 actual hours; a 21:00 start would be premature. The daily automation now retains that timestamp guard. Independent completeness annotation and realistic 500-source capacity remain open; no new Gemini/GLM execution is claimed.
+The schedule calculated after this first window was superseded by the rejected 3 November window. A successful 4 November capture would be only the second accepted date; the third valid date cannot occur before **5 November**, still requiring at least 20 hours per source and 48 actual hours overall. The automation conservatively also waits 20 hours after the failed attempt, until 4 November 17:38:18 Europe/Rome. Independent completeness annotation and realistic 500-source capacity remain open; no new Gemini/GLM execution is claimed.
 
 ## 2 November diary delivery, 22:32 Europe/Rome
 
