@@ -8,7 +8,7 @@ At **21:04 Europe/Rome**, frozen candidate `050af19` completed **12/12 direct HT
 
 Eleven text hashes match 2 November; AWS retains its 3 November change. All eleven available 3 November text hashes match today, and Meta matches its 2 November capture. Source completeness, AWS PDF language/origin freshness and real 500-source capacity remain unqualified. No new Gemini/GLM review, model inference or hosted scan was performed. Next capture is eligible on 5 November after **16:04:14.693 UTC**, subject to fresh status checks.
 
-The bilingual website update is **prepared, not yet deployed**. The public website's latest completed deployment remains the 04:27 delivery of the 3 November diary. [Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/f44b6ef/docs/reports/engine-v6-daily-2026-11-04.md).
+The evidence and bilingual diary source were integrated through [PR #46](https://github.com/sev7enITA/policywatcher/pull/46), squash `29bd0d7`, after six GitHub checks passed. The bilingual website update is **prepared, not yet deployed**: the Hostinger settings form remained blank, so no upload, configuration save or deployment was submitted. Twelve read-only Preview checks passed, with all twelve monitored table hashes and release metadata unchanged. The public website's latest completed deployment remains the 04:27 delivery of the 3 November diary. [Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/f44b6ef/docs/reports/engine-v6-daily-2026-11-04.md).
 
 ## 3 November: failed window retained, still 1 valid date
 
