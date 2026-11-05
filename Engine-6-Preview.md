@@ -8,7 +8,7 @@ The frozen candidate `050af19` completed its third accepted live date at **20:57
 
 Eleven text hashes match 4 November. The saved AWS text has a new date, AWS Quick naming and AWS assistant Free Tier references in sections 50.10 and 50.13, with a net increase of 52 characters. This comparison remains held; it is not completeness approval or a public policy-change notice. Source completeness, original PDF bytes and language, origin freshness, real 500-source capacity, retention and recovery remain open. No new Gemini/GLM review, model inference or hosted scan was performed.
 
-[Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/4f4de64eb37fdda27831abd95a680c0605f062e7/docs/reports/engine-v6-daily-2026-11-05.md). Source is pushed and [PR #47](https://github.com/sev7enITA/policywatcher/pull/47) is open. The cumulative bilingual website artifact is prepared and local validation passed; hosted delivery is pending. It supersedes the unpublished 4 November artifact. Earlier dated delivery states below remain historical records.
+[Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/4f4de64eb37fdda27831abd95a680c0605f062e7/docs/reports/engine-v6-daily-2026-11-05.md). [PR #47](https://github.com/sev7enITA/policywatcher/pull/47) is integrated into main as `986e826`, after six GitHub checks passed. The cumulative bilingual website artifact is prepared and local validation passed; hosted delivery is pending. It supersedes the unpublished 4 November artifact. Earlier dated delivery states below remain historical records.
 
 ## 4 November evening: second accepted live date
 
