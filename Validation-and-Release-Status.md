@@ -1,6 +1,6 @@
 # Validation and Release Status
 
-Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact private Preview restored at 04:20 Europe/Rome**. The source distribution, frozen qualification candidate and hosted artifact remain separately identified. The current cohort now has two accepted dates; the rejected 3 November window and all earlier results remain preserved.
+Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact private Preview restored at 04:20 Europe/Rome**. The source distribution, frozen qualification candidate and hosted artifact remain separately identified. The current cohort now has three accepted dates; the bounded temporal target is met, while hosted diary delivery is pending; the rejected 3 November window and all earlier results remain preserved.
 
 | Surface or check | Observed result | What it does not establish |
 | --- | --- | --- |
@@ -17,13 +17,21 @@ Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact
 | Original hosted deployment (1 November) | Second upload Completed / Current at 23:17 Europe/Rome; [private console](https://staging.policywatcher.online/admin/engine) online | Long-lived managed-process availability |
 | Hosted runtime verification | 47 checks passed; real Apple comparison completed, three missing-contract holds, official-state digests unchanged | Complete source coverage or 500-source capacity |
 | Hosted browser verification | Administrator login, hydrated selector and saved report verified; 22,649-byte JSON export verified on 2 November against the saved API report | The browser event observer timed out despite a completed verified file |
-| Current parser daily cohort | 2 accepted dates, 2 and 4 November; minimum span 48.007058 hours; 3 November rejected | A third distinct date is required; source completeness and real capacity remain unqualified |
+| Current parser daily cohort | 3 accepted dates, 2, 4 and 5 November; minimum span 71.894495 hours; 3 November rejected | Only the bounded temporal target is met; source completeness and real capacity remain unqualified |
 | Previous parser daily cohort | Preserved: 12 sources, 2 accepted dates, minimum span 20.7712 hours | Incomplete; cannot qualify the changed parser |
 | Previous parser daily text comparison | All 12 extracted hashes unchanged; 10 payloads differ | Equivalence of legal meaning or complete extraction |
 | Real catalogue probe | 113 configured policies, 104 distinct HTTP addresses, 107 attempts | 500 distinct live sources |
 | Synthetic capacity | 500 records tested with persistence/recovery work | Real Internet or production-infrastructure throughput |
 | Source completeness | One bounded Codex-assisted hosted smoke contract; other source, structural and PDF-language cases remain held | Human-certified or universal completeness |
 | Current public operational check (4 November) | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
+
+## 5 November: bounded temporal gate completed
+
+The frozen candidate `050af19` completed its third accepted live date at **20:57 Europe/Rome**: **12/12 direct HTTP 200 captures in 39.631 seconds**, 12 attempts and no retry, fallback or 304. Accepted dates are **2, 4 and 5 November**, with a minimum per-source span of **71.894495 hours**. The rejected 3 November window remains preserved and excluded. Daily captures for this bounded protocol stop here.
+
+Eleven text hashes match 4 November. The saved AWS text has a new date, AWS Quick naming and AWS assistant Free Tier references in sections 50.10 and 50.13, with a net increase of 52 characters. This comparison remains held; it is not completeness approval or a public policy-change notice. Source completeness, original PDF bytes and language, origin freshness, real 500-source capacity, retention and recovery remain open. No new Gemini/GLM review, model inference or hosted scan was performed.
+
+[Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/4f4de64eb37fdda27831abd95a680c0605f062e7/docs/reports/engine-v6-daily-2026-11-05.md). Source is pushed and [PR #47](https://github.com/sev7enITA/policywatcher/pull/47) is open. The cumulative bilingual website artifact is prepared and local validation passed; hosted delivery is pending. It supersedes the unpublished 4 November artifact. Earlier dated delivery states below remain historical records.
 
 ## 4 November evening: second accepted live date
 

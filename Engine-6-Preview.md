@@ -1,6 +1,14 @@
 # Engine 6 Preview
 
-Updated 4 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 4 November after temporary validation of the stable diary update.
+Updated 5 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 4 November after temporary validation of the stable diary update.
+
+## 5 November: bounded temporal gate completed
+
+The frozen candidate `050af19` completed its third accepted live date at **20:57 Europe/Rome**: **12/12 direct HTTP 200 captures in 39.631 seconds**, 12 attempts and no retry, fallback or 304. Accepted dates are **2, 4 and 5 November**, with a minimum per-source span of **71.894495 hours**. The rejected 3 November window remains preserved and excluded. Daily captures for this bounded protocol stop here.
+
+Eleven text hashes match 4 November. The saved AWS text has a new date, AWS Quick naming and AWS assistant Free Tier references in sections 50.10 and 50.13, with a net increase of 52 characters. This comparison remains held; it is not completeness approval or a public policy-change notice. Source completeness, original PDF bytes and language, origin freshness, real 500-source capacity, retention and recovery remain open. No new Gemini/GLM review, model inference or hosted scan was performed.
+
+[Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/4f4de64eb37fdda27831abd95a680c0605f062e7/docs/reports/engine-v6-daily-2026-11-05.md). Source is pushed and [PR #47](https://github.com/sev7enITA/policywatcher/pull/47) is open. The cumulative bilingual website artifact is prepared and local validation passed; hosted delivery is pending. It supersedes the unpublished 4 November artifact. Earlier dated delivery states below remain historical records.
 
 ## 4 November evening: second accepted live date
 
