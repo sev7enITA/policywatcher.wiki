@@ -1,11 +1,11 @@
 # Validation and Release Status
 
-Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact private Preview restored at 04:20 Europe/Rome**. The source distribution, frozen qualification candidate and hosted artifact remain separately identified. The current cohort now has three accepted dates; the bounded temporal target is met, while hosted diary delivery is pending; the rejected 3 November window and all earlier results remain preserved.
+Evidence checkpoint: **5 November 2026, cumulative public diary deployed at 21:20 and exact private Preview restored at 21:16 Europe/Rome**. The source distribution, frozen qualification candidate and hosted artifact remain separately identified. The current cohort now has three accepted dates; the bounded temporal target is met, and cumulative hosted diary delivery is complete; the rejected 3 November window and all earlier results remain preserved.
 
 | Surface or check | Observed result | What it does not establish |
 | --- | --- | --- |
-| Public service | Stable product 5.5.0; see the 4 November diary delivery receipt | Engine 6 is not activated there |
-| Public notebook | Current bilingual diary includes the rejected 3 November window, published on 4 November; access banner and six diagrams retained | A notebook is not an interactive preview |
+| Public service | Stable product 5.5.0; see the 5 November diary delivery receipt | Engine 6 is not activated there |
+| Public notebook | Current bilingual diary records three accepted dates and preserves the rejected 3 November window; published 5 November; access banner and six diagrams retained | A notebook is not an interactive preview |
 | Source integration | PR #37 merged to main | Online runtime availability |
 | PR #39 parser correction, not hosted | 1,569 local tests passed, 14 skipped; six GitHub checks passed on that candidate | Source completeness or a live campaign day |
 | Candidate 3 automated suite | 1,565 passed, 14 skipped | Live retrieval quality or complete coverage |
@@ -23,7 +23,15 @@ Evidence checkpoint: **4 November 2026, public diary deployed at 04:27 and exact
 | Real catalogue probe | 113 configured policies, 104 distinct HTTP addresses, 107 attempts | 500 distinct live sources |
 | Synthetic capacity | 500 records tested with persistence/recovery work | Real Internet or production-infrastructure throughput |
 | Source completeness | One bounded Codex-assisted hosted smoke contract; other source, structural and PDF-language cases remain held | Human-certified or universal completeness |
-| Current public operational check (4 November) | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
+| Current public operational check (5 November) | 9 passed, 1 external; health and integrity ok | Independent dynamic security audit remains external |
+
+## 5 November: cumulative diary published and private Preview restored
+
+The cumulative [public diary](https://policywatcher.online/engine-6-preview?lang=it#validation) was published at **21:20 Europe/Rome**, deployment `01a1ad5b-f1c8-70e8-a6a4-b2dca84bd744`, after the same stable 5.5 archive passed staging at **21:09**. Eleven staging operational checks, 24 EN/IT page checks per environment and 30 source hashes per environment passed. Nine internal production checks passed; the independent assessment remains external, so no pentest is claimed. The public runtime retains the established scanner, 35 tables and 19 migrations.
+
+The exact private Preview r2 was restored at **21:16 Europe/Rome**, deployment `01a1ad57-9cb6-726d-8892-a5724ba6b4f4`. Twelve checks passed, all twelve monitored table hashes and release metadata were unchanged, and the saved report remains completed, private and observe/silent. No new hosted scan was run. A premature API check while the restoration was still Building returned 404 and is retained separately from the final passed verification. Temporary maintenance does not establish uninterrupted availability.
+
+The three-date acquisition gate is complete. Its daily-capture automation has been removed; further temporal monitoring requires a new question and protocol. Completeness, original PDF bytes/language, origin freshness, realistic 500-source capacity, retention/recovery and independent security work remain open. [Immutable delivery receipt](https://github.com/sev7enITA/policywatcher/blob/d4ecc61/docs/reports/engine-v6-diary-publication-2026-11-05.md). The unpublished 4 November artifact and historical failures remain preserved.
 
 ## 5 November: bounded temporal gate completed
 
@@ -31,7 +39,7 @@ The frozen candidate `050af19` completed its third accepted live date at **20:57
 
 Eleven text hashes match 4 November. The saved AWS text has a new date, AWS Quick naming and AWS assistant Free Tier references in sections 50.10 and 50.13, with a net increase of 52 characters. This comparison remains held; it is not completeness approval or a public policy-change notice. Source completeness, original PDF bytes and language, origin freshness, real 500-source capacity, retention and recovery remain open. No new Gemini/GLM review, model inference or hosted scan was performed.
 
-[Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/4f4de64eb37fdda27831abd95a680c0605f062e7/docs/reports/engine-v6-daily-2026-11-05.md). [PR #47](https://github.com/sev7enITA/policywatcher/pull/47) is integrated into main as `986e826`, after six GitHub checks passed. The cumulative bilingual website artifact is prepared and local validation passed; hosted delivery is pending. It supersedes the unpublished 4 November artifact. Earlier dated delivery states below remain historical records.
+[Immutable execution receipt](https://github.com/sev7enITA/policywatcher/blob/4f4de64eb37fdda27831abd95a680c0605f062e7/docs/reports/engine-v6-daily-2026-11-05.md). [PR #47](https://github.com/sev7enITA/policywatcher/pull/47) is integrated into main as `986e826`, after six GitHub checks passed. The cumulative bilingual website artifact passed local and hosted checks and was published at 21:20 Europe/Rome; see the delivery receipt above. It supersedes the unpublished 4 November artifact. Earlier dated delivery states below remain historical records.
 
 ## 4 November evening: second accepted live date
 
