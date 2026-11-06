@@ -1,5 +1,20 @@
 # Validation and Release Status
 
+## 6 November: measured QA, completeness and real capacity still open
+
+[PR #49](https://github.com/sev7enITA/policywatcher/pull/49) is integrated into main as `6de0b2aee9a05f68595f3b9f031d4ae7596b0e14`, after all six GitHub checks passed. The [immutable QA report](https://github.com/sev7enITA/policywatcher/blob/47d89a8/docs/reports/engine-v6-qa-2026-11-06.md) separates measured results, external model reviews and remaining acceptance gates.
+
+- A fixed catalogue of **500 distinct HTTPS endpoints** produced 498 attempted endpoints, 383 transport-accepted responses and **342 text extractions in 584.979 seconds** on a local Mac. Two endpoints were held before a request. All failures remain in the denominator. This acquisition/extraction trial did not run models, rendering or reviewed source contracts and does not qualify 500 fully processed policies/day on the VPS.
+- An actual private administrative UI run selected four Apple policies: one capture/comparison and three missing-contract holds, completed in **7.802 seconds**. Twelve post-run checks passed. Eight official/configuration table hashes and release metadata were preserved; private run/task/artifact records grew as intended. No inference, public change or notification was produced.
+- An independent Apple browser reference with all twelve sections expanded matched **81/81 visible leaf paragraph/list occurrences** in Preview and **6/81** in the established extractor replay. The replay hash matched the hosted receipt. This is one inspected document, excluding linked policies and PDFs, with no universal completeness approval.
+- Four of six deliberately incomplete synthetic documents passed the existing boundary contract; the seventh case was a complete control. This reproduces a contract limitation, not a live public false alert. A separate GLM table-loss hypothesis did not reproduce in the tested case.
+- **120 engine tests** passed. A separate local synthetic recovery trial accounted for 500 expired leases without active leases or public outputs; this is not Internet throughput.
+- GLM 5.3 Max, Gemini 4 Argon High and explicitly free OpenRouter endpoints supplied advisory reviews. Their unsupported claims and proposed acceptance thresholds were rejected in the report. Failed and truncated requests remain retained. Confirmed OpenRouter generation costs were zero; no paid endpoint or purchase was used.
+
+The frozen temporal candidate remains unchanged with three valid dates (2, 4 and 5 November), minimum span **71.894495 hours**, and the rejected 3 November window preserved. Source completeness, PDF provenance, semantic accuracy and full 500/day capacity remain unqualified. The hosted r2 artifact remains unchanged; new admin wording in main has not been deployed there.
+
+**Delivery state:** Git/main and this wiki contain the new assessment. The content-only stable 5.5 diary archive is prepared; the 6 November website update has not been deployed. The latest completed public diary delivery remains 5 November at 21:20 Europe/Rome. Hostinger browser access currently requires the Mac to be unlocked. Historical dated delivery states below remain preserved.
+
 Evidence checkpoint: **5 November 2026, cumulative public diary deployed at 21:20 and exact private Preview restored at 21:16 Europe/Rome**. The source distribution, frozen qualification candidate and hosted artifact remain separately identified. The current cohort now has three accepted dates; the bounded temporal target is met, and cumulative hosted diary delivery is complete; the rejected 3 November window and all earlier results remain preserved.
 
 | Surface or check | Observed result | What it does not establish |

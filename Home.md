@@ -1,5 +1,20 @@
 # PolicyWatcher documentation
 
+## 6 November: measured QA, completeness and real capacity still open
+
+[PR #49](https://github.com/sev7enITA/policywatcher/pull/49) is integrated into main as `6de0b2aee9a05f68595f3b9f031d4ae7596b0e14`, after all six GitHub checks passed. The [immutable QA report](https://github.com/sev7enITA/policywatcher/blob/47d89a8/docs/reports/engine-v6-qa-2026-11-06.md) separates measured results, external model reviews and remaining acceptance gates.
+
+- A fixed catalogue of **500 distinct HTTPS endpoints** produced 498 attempted endpoints, 383 transport-accepted responses and **342 text extractions in 584.979 seconds** on a local Mac. Two endpoints were held before a request. All failures remain in the denominator. This acquisition/extraction trial did not run models, rendering or reviewed source contracts and does not qualify 500 fully processed policies/day on the VPS.
+- An actual private administrative UI run selected four Apple policies: one capture/comparison and three missing-contract holds, completed in **7.802 seconds**. Twelve post-run checks passed. Eight official/configuration table hashes and release metadata were preserved; private run/task/artifact records grew as intended. No inference, public change or notification was produced.
+- An independent Apple browser reference with all twelve sections expanded matched **81/81 visible leaf paragraph/list occurrences** in Preview and **6/81** in the established extractor replay. The replay hash matched the hosted receipt. This is one inspected document, excluding linked policies and PDFs, with no universal completeness approval.
+- Four of six deliberately incomplete synthetic documents passed the existing boundary contract; the seventh case was a complete control. This reproduces a contract limitation, not a live public false alert. A separate GLM table-loss hypothesis did not reproduce in the tested case.
+- **120 engine tests** passed. A separate local synthetic recovery trial accounted for 500 expired leases without active leases or public outputs; this is not Internet throughput.
+- GLM 5.3 Max, Gemini 4 Argon High and explicitly free OpenRouter endpoints supplied advisory reviews. Their unsupported claims and proposed acceptance thresholds were rejected in the report. Failed and truncated requests remain retained. Confirmed OpenRouter generation costs were zero; no paid endpoint or purchase was used.
+
+The frozen temporal candidate remains unchanged with three valid dates (2, 4 and 5 November), minimum span **71.894495 hours**, and the rejected 3 November window preserved. Source completeness, PDF provenance, semantic accuracy and full 500/day capacity remain unqualified. The hosted r2 artifact remains unchanged; new admin wording in main has not been deployed there.
+
+**Delivery state:** Git/main and this wiki contain the new assessment. The content-only stable 5.5 diary archive is prepared; the 6 November website update has not been deployed. The latest completed public diary delivery remains 5 November at 21:20 Europe/Rome. Hostinger browser access currently requires the Mac to be unlocked. Historical dated delivery states below remain preserved.
+
 Updated 4 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication. Its original 47 hosted checks passed on 1 November; the exact artifact was restored and verified on 4 November after temporary validation of the stable diary update.
 
 ## 3 November: failed window retained, still 1 valid date
@@ -29,7 +44,7 @@ The public artifact uses the established scanner. The Engine 6 source distributi
 
 ## Start here
 
-Current frozen parser qualification follow-up: [PR #39](https://github.com/sev7enITA/policywatcher/pull/39) is integrated into main and corrects table-cell escaping. All six GitHub checks passed, including CodeQL with zero findings. Its corrected candidate passes 1,569 local tests with 14 skipped; offline replay preserves all 12 saved source text hashes. It is separate from the deployed Preview; see [[Engine 6 Preview]] for the initial CI failure and new daily cohort. Its first completed window on 2 November at 21:03 Europe/Rome acquired all 12 sources with HTTP 200 in 35.287 seconds: **day 1 of 3**, completeness and 500-source capacity still unqualified. [Dated receipt](https://github.com/sev7enITA/policywatcher/blob/d6e06a4/docs/reports/engine-v6-daily-2026-11-02.md).
+Current qualification: the bounded three-date acquisition gate is complete, with its failed 3 November window retained. The 6 November assessment adds a 500-endpoint acquisition trial and one independently inspected Apple document. Completeness and end-to-end 500/day capacity remain open. See [[Engine 6 Preview]] and [[Validation and Release Status]] for candidate-specific results and delivery states.
 
 | What you need | Where to go | Current availability |
 | --- | --- | --- |
