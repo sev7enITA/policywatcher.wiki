@@ -23,6 +23,8 @@ Source intake starts with configured records. Public visibility depends on sourc
 
 ## Private Engine 6 controls
 
+**7 November, main only (not deployed):** the claim-evidence ledger stores each validated claim with its exact spans and verifier verdict. Approving a review in `/admin/engine` marks its claims `approved` with the role label `admin`; an `unsupported` claim cannot be approved. There is no ledger view in the console yet, so triage uses the review detail. The deployed Preview r2 does not contain the ledger. See the [operationalization model](https://github.com/sev7enITA/policywatcher/blob/98c5d5b/docs/architecture/engine-v6-operationalization.md).
+
 The implementation for the separate staging Preview exposes `/admin/engine` for runs, task outcomes, review holds, source contracts, evidence and worker status. Its scan manager permits **Preview** or **Compare extraction**, with at most **50 policies**, observation mode and silent notifications. Stable scans remain on the main site. [Open the private Preview](https://staging.policywatcher.online/admin/engine) with administrator authentication.
 
 1. Authenticate in the separate Preview environment and inspect worker status.

@@ -1,5 +1,16 @@
 # Engine 6 Preview
 
+## 7 November: claim-evidence ledger integrated, not deployed
+
+[PR #51](https://github.com/sev7enITA/policywatcher/pull/51) is integrated into main as `7347297` (squash, the only method the repository allows). Its tree is identical to the team-reviewed head `dad2655` (re-review verdict APPROVE, no unresolved P0/P1), so no conflict resolution or unreviewed change entered main. All six GitHub checks passed on that head, including PostgreSQL job [128025643335](https://github.com/sev7enITA/policywatcher/actions/runs/42256692323/job/128025643335) with the ledger contract smoke and rehearsal verdict `go`. The branch `codex/auto-ontology-assessment` keeps the reviewed commits.
+
+- Engine 6 now persists validated claims and their exact evidence spans in `EngineClaim` and `EngineClaimEvidence`. Evidence is `observed`, interpretation `inferred` until human approval, and invalid verifier output is stored as no verdict. Observe-mode runs record claims privately without any public write.
+- Database Readiness expects **47 tables and 22 SQLite migrations**. Any Hostinger build from main after `7347297`, including a stable release, adds the two (empty) tables after the automatic backup. New encrypted backups carry inventory `engine-v6-claim-ledger`; older `engine-v6` and unlabelled backups still restore.
+- New main implementation hash `84085328fffc7b22fac33cc2cbe150120c540b75deda59d3b207c32b768a9a00`: a new candidate, not deployed. Hosted Preview r2 (`d9d5dde4...`) and the frozen temporal candidate `050af19` are unchanged. `policywatcher.online` is unchanged.
+- NVIDIA Auto Ontology was assessed and **deferred**, without a measured comparison. No admin ledger view, historical backfill or personal reviewer identity yet.
+
+A proposed [operationalization model](https://github.com/sev7enITA/policywatcher/blob/98c5d5b/docs/architecture/engine-v6-operationalization.md) defines stages O0 (integrated, done) to O4 (gated publication) and the new operational workflows: reviewer triage, ledger metrics, migration, backup/restore, rollback, website content and team coordination. No stage beyond O0 is authorized. [Integration and impact receipt](https://github.com/sev7enITA/policywatcher/blob/98c5d5b/docs/reports/engine-v6-claim-ledger-integration-2026-11-07.md).
+
 ## 6 November: measured QA, completeness and real capacity still open
 
 [PR #49](https://github.com/sev7enITA/policywatcher/pull/49) is integrated into main as `6de0b2aee9a05f68595f3b9f031d4ae7596b0e14`, after all six GitHub checks passed. The [immutable QA report](https://github.com/sev7enITA/policywatcher/blob/47d89a8/docs/reports/engine-v6-qa-2026-11-06.md) separates measured results, external model reviews and remaining acceptance gates.

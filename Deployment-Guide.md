@@ -21,6 +21,8 @@ The public artifact uses the established scanner. The Engine 6 source distributi
 
 See the canonical [staging/promotion runbook](https://github.com/sev7enITA/policywatcher/blob/main/docs/hostinger-staging-promotion.md). **Never promote the 6.0 Preview archive to the main public domain.** Source on `main` is not the version currently deployed on that domain.
 
+**Since main `7347297` (7 November):** a build from main applies migration `20261106120000_engine_claim_ledger` after the automatic SQLite backup, on any target including production. Expect Database Readiness at 47 tables and 22 SQLite migrations, and encrypted exports labelled `engine-v6-claim-ledger`. The tables stay empty where Engine 6 does not run. State this in the release checklist, or build the stable release from a revision before `7347297`. Rolling back to an older archive leaves the additive tables in place; that path still needs a drill. [Integration and impact receipt](https://github.com/sev7enITA/policywatcher/blob/98c5d5b/docs/reports/engine-v6-claim-ledger-integration-2026-11-07.md).
+
 ## Runtime configuration
 
 Use the current committed `.env.example`, never copy historical variable names blindly. Admin and investor sessions use separate `ADMIN_SESSION_HMAC_SECRET` and `INVESTOR_SESSION_HMAC_SECRET`, with `ADMIN_SESSION_VERSION` controlling administrative-session revocation. `API_SECRET` protects operational routes and must remain distinct.
