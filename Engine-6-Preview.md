@@ -1,5 +1,16 @@
 # Engine 6 Preview
 
+## 7 November, O2: new assessment evidence, qualification still open
+
+The owner has authorized O2 using existing free access. [PR #55](https://github.com/sev7enITA/policywatcher/pull/55) retains the protocol, reproducible diagnostics and newly obtained Gemini 4 High / GLM-5.3 Max advisory reviews for exact r3 implementation `84085328...`. **120 baseline engine tests and five new observe/silent ledger controls passed.** These are local controls with injected model responses, not live semantic accuracy.
+
+Four of six incomplete synthetic documents still satisfy the boundary contract. Six deliberately false interpretations with exact quotations pass structural validation; the live verifier is unmeasured. An integral linked annex remains outside the acquired parent. GLM's predicted malformed-table text loss was not reproduced; table-span markers and hidden exception text are retained. Failed diagnostic expectations and reviewer disagreements remain visible in the [assessment](https://github.com/sev7enITA/policywatcher/blob/a6ae28a/docs/reports/engine-v6-o2-2026-11-07.md).
+
+Read-only hosted preflight at 20:58 UTC found 113 policies, one contract, zero claim/evidence rows and no configured Gemini API credential or analyst/verifier pair. Publication and notifications remain disabled. **General completeness, semantic accuracy and 500 fully processed policies/day remain unqualified.** The complete capacity run has not started because its prerequisites are unmet; the earlier Mac download trial does not replace it. No paid API, top-up, new engine deployment or production activation was performed for the assessment.
+
+Git evidence is pushed; PR #55 is open, not merged. The bilingual public-notebook update is prepared on stable 5.5, not yet published. The preceding completed public release remains the 18:06 r3 research update. Earlier entries below are dated history; statements that O2 had not started are superseded by this entry.
+
+
 ## 7 November, 18:06 Europe/Rome: public r3 research update published; private r3 restored
 
 The official site now exposes a separate **7 November experimental research update** above the **2 November stable 5.5.0 release** in its changelog. Homepage, EN/IT notebook, newsroom, roadmap, atlases, RSS, sitemap and optional AI-reader guide are aligned. [Read the new research article](https://policywatcher.online/press-kit/releases/engine-six-preview-r3-evidence-update). Gemini 4 Argon High and GLM-5.3 Max provided advisory reviews; no ranking or AI-citation gain is claimed.
