@@ -1,5 +1,13 @@
 # Engine 6 Preview
 
+## 7 November: r3 public discovery update verified in staging, restoration pending
+
+A separate dated research record now distinguishes private Preview r3 from stable product 5.5.0 without changing the stable release date. The candidate updates the homepage, changelog, EN/IT notebook, newsroom, roadmap, atlases, RSS, sitemap and optional AI-reader guide. Gemini 4 Argon High and GLM-5.3 Max provided advisory reviews; unsupported suggestions were rejected. No search-ranking or AI-citation gain is yet measured.
+
+**Not yet published on the official domain.** The stable content candidate passed eleven staging operational checks, 43 bilingual content assertions and 37 source hashes. Its first homepage HTTP 503 and initial content timeout are retained separately from subsequent passes. All six GitHub checks passed on content commit `f063a1b`. [PR #54](https://github.com/sev7enITA/policywatcher/pull/54) remains open.
+
+**Temporary maintenance is still active:** staging currently serves the stable content candidate. The Mac locked before the exact private r3 archive and original environment could be restored through hPanel. Restoration and verification of all three saved reports and the dedicated Preview database are required before production promotion. Production remains unchanged. No new scan or temporal day was added. [Checkpoint report](https://github.com/sev7enITA/policywatcher/blob/d171040/docs/reports/engine-v6-public-discovery-2026-11-07.md).
+
 ## 7 November, 16:00 Europe/Rome: r3 bounded run complete, O1 closed
 
 The remaining O1 administrative test was executed on the deployed private r3 candidate (`84085328...`), through **Cron Manager > Engine 6 Preview > Apple > maximum 4**, with comparison off. Run `6982c663-2b7b-4191-b8b6-e10bdd60f013` completed in **8.027 seconds**, observe/silent: one direct HTTP 200 acquisition held as `confirmation_pending`, and three `source_contract_missing` holds. The run and its private report were verified in the native interface and through authenticated read-only retrieval.
