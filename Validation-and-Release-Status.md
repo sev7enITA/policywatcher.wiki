@@ -1,5 +1,14 @@
 # Validation and Release Status
 
+## 7 November: why the ledger stays empty in observe mode (O2 blocker)
+
+After run `6982c663`, a reading of the r3 pipeline together with read-only rows from the Preview database shows that **no observe run on the current Preview data can reach analysis**, so none can write ledger rows. This was not tested by a further run.
+
+- The only contracted source, Apple privacy, is establishing a baseline (`sourceMigrationPending`). After confirmation it ends as `observed_baseline_ready`, and observe mode never writes that baseline.
+- `ExtractionBaseline` is empty, so every other policy is held before analysis.
+
+More runs of the same kind will not produce claims. Before O2, the owner needs to decide on a reviewed way to reach analysis without public writes, for example a Preview-only baseline, more reviewed contracts, or a controlled fixture. [Operationalization model](https://github.com/sev7enITA/policywatcher/blob/c8e9890/docs/architecture/engine-v6-operationalization.md#why-o2-is-blocked-after-o1)
+
 ## 7 November, 16:00 Europe/Rome: r3 bounded run complete, O1 closed
 
 The remaining O1 administrative test was executed on the deployed private r3 candidate (`84085328...`), through **Cron Manager > Engine 6 Preview > Apple > maximum 4**, with comparison off. Run `6982c663-2b7b-4191-b8b6-e10bdd60f013` completed in **8.027 seconds**, observe/silent: one direct HTTP 200 acquisition held as `confirmation_pending`, and three `source_contract_missing` holds. The run and its private report were verified in the native interface and through authenticated read-only retrieval.
