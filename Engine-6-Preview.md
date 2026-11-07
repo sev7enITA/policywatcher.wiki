@@ -1,5 +1,15 @@
 # Engine 6 Preview
 
+## 7 November, 18:06 Europe/Rome: public r3 research update published; private r3 restored
+
+The official site now exposes a separate **7 November experimental research update** above the **2 November stable 5.5.0 release** in its changelog. Homepage, EN/IT notebook, newsroom, roadmap, atlases, RSS, sitemap and optional AI-reader guide are aligned. [Read the new research article](https://policywatcher.online/press-kit/releases/engine-six-preview-r3-evidence-update). Gemini 4 Argon High and GLM-5.3 Max provided advisory reviews; no ranking or AI-citation gain is claimed.
+
+The same stable content archive (`e3ee594d...`, source `9b18f55`) passed staging at 17:03 and reached production as deployment `01a1b6f7-8380-73c9-a97d-3172e8eed730` at 18:06. **43 content assertions and 37 source hashes passed in each environment; the full live sitemap audit passed 665 URLs.** Nine internal production checks passed; independent security assessment remains external. Four canonical EN/IT notebook/research URLs received IndexNow HTTP 200, which is submission acknowledgement only. The Italian changelog and linked research article were visually verified.
+
+**Private Preview r3 was restored first, at 18:00**, deployment `01a1b6f1-e1bb-7397-bd0b-335912dd7b36`, exact original archive `e82ff8ff...` and implementation `84085328...`. Fourteen authenticated checks passed; 47 tables and 22 migrations are ready, all three saved observe/silent reports are retained, and 46/48 complete table hashes (including migration ledger) match the fresh pre-maintenance snapshot. Only access logs and worker-origin coordination changed. No tasks are active; publication and notifications stay disabled. No new scan, model inference or qualification day was added. Temporary staging maintenance is complete, not evidence of uninterrupted availability.
+
+[Immutable delivery receipt](https://github.com/sev7enITA/policywatcher/blob/6e7a80e/docs/reports/engine-v6-public-discovery-publication-2026-11-07.md) · [Maturity and demonstrated benefits](https://github.com/sev7enITA/policywatcher/blob/6e7a80e/docs/reports/engine-v6-maturity-2026-11-07.md) · [Open PR #54](https://github.com/sev7enITA/policywatcher/pull/54). O1 is complete; O2 qualification remains open. Earlier pending-delivery entries below are historical snapshots, superseded by this receipt.
+
 ## 7 November: r3 public discovery update verified in staging, restoration pending
 
 A separate dated research record now distinguishes private Preview r3 from stable product 5.5.0 without changing the stable release date. The candidate updates the homepage, changelog, EN/IT notebook, newsroom, roadmap, atlases, RSS, sitemap and optional AI-reader guide. Gemini 4 Argon High and GLM-5.3 Max provided advisory reviews; unsupported suggestions were rejected. No search-ranking or AI-citation gain is yet measured.
