@@ -1,5 +1,13 @@
 # Engine 6 Preview
 
+## 7 November, 16:00 Europe/Rome: r3 bounded run complete, O1 closed
+
+The remaining O1 administrative test was executed on the deployed private r3 candidate (`84085328...`), through **Cron Manager > Engine 6 Preview > Apple > maximum 4**, with comparison off. Run `6982c663-2b7b-4191-b8b6-e10bdd60f013` completed in **8.027 seconds**, observe/silent: one direct HTTP 200 acquisition held as `confirmation_pending`, and three `source_contract_missing` holds. The run and its private report were verified in the native interface and through authenticated read-only retrieval.
+
+**O1 is complete; O2 has not started.** This is an operational check, not source-completeness or semantic-accuracy qualification. Analysis and verifier stages were not reached; both ledger tables remain empty. Nine official/configuration table hashes remained unchanged from before deployment through after the run. Previous reports remain preserved, zero tasks are active, and publication/notifications remain disabled. No public-site update or frozen-cohort change was performed.
+
+The raw run provenance retains historical version labels (`5.2.0`, `pw-engine-6.0.0-alpha.1`); the immutable implementation hash and release manifest identify the deployed candidate. This limitation, the initial SSH timeout, and the hPanel network notification are retained in the [closeout receipt](https://github.com/sev7enITA/policywatcher/blob/6d21b2fc1adb1340726805d5018aab58b773b039/docs/reports/engine-v6-preview-r3-o1-closeout-2026-11-07.md). [PR #53](https://github.com/sev7enITA/policywatcher/pull/53) proposes integration of that receipt; it is not merged. Earlier pending-run and pre-deployment entries below are historical snapshots, superseded for current status by this entry.
+
 ## 7 November: private Preview r3 online with the claim-evidence ledger (stage O1)
 
 The owner authorized stage O1. The [private Preview](https://staging.policywatcher.online/admin/engine) now runs main `7347297`: archive `e82ff8ff3fe33275e62475054889cdaf97f1a12d7442bb0ca6d42ec30cf99341`, implementation `84085328fffc7b22fac33cc2cbe150120c540b75deda59d3b207c32b768a9a00`, Hostinger deployment `01a1b650-b2e9-716a-a69a-d3850b2e5c05`, **Completed / Current at 15:04 Europe/Rome**. Only the release checksum changed in configuration; publication and notifications remain `0`.
