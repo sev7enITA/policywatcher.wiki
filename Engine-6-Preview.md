@@ -1,5 +1,16 @@
 # Engine 6 Preview
 
+## 7 November: private Preview r3 online with the claim-evidence ledger (stage O1)
+
+The owner authorized stage O1. The [private Preview](https://staging.policywatcher.online/admin/engine) now runs main `7347297`: archive `e82ff8ff3fe33275e62475054889cdaf97f1a12d7442bb0ca6d42ec30cf99341`, implementation `84085328fffc7b22fac33cc2cbe150120c540b75deda59d3b207c32b768a9a00`, Hostinger deployment `01a1b650-b2e9-716a-a69a-d3850b2e5c05`, **Completed / Current at 15:04 Europe/Rome**. Only the release checksum changed in configuration; publication and notifications remain `0`.
+
+- Before the upload: read-only snapshot, off-host copy of `preview.db`, and three local rehearsals of the archive's database preparation, including on a copy of the real hosted database and a rollback with r2's initializer.
+- After: **47 tables and 22 migrations**, integrity `ok`. 43 of the 45 previous tables are identical. The other two changed as expected: one login row from the verification, and the internal worker-leadership rows, where r3's worker replaced r2's. Ledger tables are empty. Both saved observe/silent reports are intact, with no active task.
+- **13/13 authenticated read-only checks passed**: worker active with the r3 identity, private channels, publication disabled, readiness `ready` 47/47. Anonymous access is still redirected or refused, with `noindex` and `no-store`.
+- **Still open for O1:** a bounded observe run on r3. No ledger row exists on hosted data yet. `policywatcher.online` is unchanged. The r2 archive stays available for rollback, and `050af19` is unchanged.
+
+[Deployment receipt](https://github.com/sev7enITA/policywatcher/blob/ac0ebad/docs/reports/engine-v6-preview-r3-deployment-2026-11-07.md) · [Operationalization model](https://github.com/sev7enITA/policywatcher/blob/ac0ebad/docs/architecture/engine-v6-operationalization.md)
+
 ## 7 November: claim-evidence ledger integrated, not deployed
 
 [PR #51](https://github.com/sev7enITA/policywatcher/pull/51) is integrated into main as `7347297` (squash, the only method the repository allows). Its tree is identical to the team-reviewed head `dad2655` (re-review verdict APPROVE, no unresolved P0/P1), so no conflict resolution or unreviewed change entered main. All six GitHub checks passed on that head, including PostgreSQL job [128025643335](https://github.com/sev7enITA/policywatcher/actions/runs/42256692323/job/128025643335) with the ledger contract smoke and rehearsal verdict `go`. The branch `codex/auto-ontology-assessment` keeps the reviewed commits.

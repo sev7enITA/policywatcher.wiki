@@ -14,7 +14,7 @@ Updated 7 November 2026. Status is based on executed work, not version-number in
 | Daily observation | 2 accepted dates / 12 sources / 20.7712-hour minimum span | At least 3 dates, 20-hour spacing and 48-hour span |
 | Realistic capacity | Catalogue probe and separate synthetic 500-record tests | Measured distinct-source workload and infrastructure capacity |
 | Managed hosting and storage | Logical isolation implemented in the existing hosting account | Process survival without HTTP traffic, contention and retention observations |
-| Claim-evidence ledger | Integrated into main at 7347297 (tree of reviewed dad2655); CI 6/6 including PostgreSQL ledger smoke; not deployed | O1: owner-authorized Preview r3 with readiness 47/22, identity check and a bounded observe run |
+| Claim-evidence ledger | Main 7347297 deployed as private Preview r3 on 7 November: 47/22, 13/13 authenticated checks, prior data preserved; no hosted ledger rows yet | Bounded observe run on r3 (completes O1), then O2 measurements |
 | Ledger reviewer workflow | No HTTP route or UI for the ledger; approval records the role label `admin` | Read-only admin ledger view, personal reviewer identity |
 | NVIDIA Auto Ontology | Assessed and deferred; no measured comparison | Revisit only for a measured need SQL over the ledger cannot meet |
 | Engine 6 public policy publication | Disabled | Explicit release decision after evidence gates |
