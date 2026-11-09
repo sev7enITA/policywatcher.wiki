@@ -1,5 +1,13 @@
 # Dataset QA
 
+## 9 November: live O2 wave completed; qualification remains open
+
+The frozen r3 trial ran twelve authored synthetic cases through real SDK calls: **six analyst outputs, one table-context hold, and zero verifier verdicts from eleven attempts**. The verifier returned eight HTTP 504, two HTTP 503 and one AbortError. These failures are not correct rejections or evidence of semantic accuracy. The applicable-law control required review despite model impact 5. Consent-exception wording remains disputed between Codex and GLM advisory readings; no independent human adjudication is claimed.
+
+A separate isolated worker diagnostic used controlled HTML transport and an explicitly rewound lab confirmation timer. The analyst succeeded; another verifier HTTP 504 left the task queued at verification. Saved policy, snapshots and extraction baseline were identical; public changes/outbox and claim-ledger rows were zero. This demonstrates bounded preservation, not completed end-to-end processing or elapsed observation days. All failures and raw synthetic API evidence are retained in the [immutable wave report](https://github.com/sev7enITA/policywatcher/blob/c462524d20f5c9d03bac36f7673580f72f09cd74/docs/reports/engine-v6-o2-wave2-2026-11-09.md).
+
+Free-only access was used. The observed 20 verifier requests/day cannot support 500 changed documents requiring individual verification; checking 500 mostly unchanged policies is a distinct, still-unmeasured workload. General source completeness and full hosted capacity remain unqualified. The implementation hash is unchanged. [PR #55](https://github.com/sev7enITA/policywatcher/pull/55) contains the evidence and remains separate from deployment. **The bilingual 9 November diary is prepared but not yet published**; the latest completed site delivery remains 7 November. Hosted Preview and public runtime were not modified by these trials.
+
 ## 8 November: dedicated free API route verified locally
 
 At the owner's request, **PolicyWatcher O2 Free QA** was created in Google AI Studio and verified as Free tier. No billing setup was performed. A dedicated credential is stored outside Git with owner-only permissions. Two synthetic JSON probes through the installed Google SDK passed: Gemini 3.5 Flash Lite (967 ms, 37 tokens) and Gemini 3.8 Flash (26,232 ms, 176 tokens). Observed daily quotas were 500 and 20 requests respectively; Gemini 4 Argon showed zero free quota and was not called.
