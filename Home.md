@@ -8,7 +8,13 @@ The new **r4 candidate** passed **1,624 local tests (14 skipped)**, critical Typ
 
 R4 has not been deployed. Its qualification must use a fresh isolated database; reusing r3 state requires an upgrade test. Publish mode stays prohibited pending the first-capture status decision. Recurring quota demand, historical-review refresh invalidation, full source completeness, live semantic accuracy, restore and real 500-policy/day operation remain open. **O2 is not qualified.**
 
-PR #55 is now merged as `abd71fb846569c7ac2e85ef5cc83a0e284821e80`. PR #56 awaits exact-head GitHub CI; queued workflows are not passing checks. The cumulative 9/11 November stable-site diary has passed 71 local EN/IT checks and is undergoing staging deployment. It is **not yet published in production**. Stable 5.5 and the exact private r3 artifact remain separate from the r4 source candidate. Older entries below retain their dated delivery states.
+PR #55 is merged as `abd71fb846569c7ac2e85ef5cc83a0e284821e80`. **PR #56 is merged as `695201d1420af40600b4afaa8d0dd1636f96fb91` after all six GitHub checks passed.** Separate local PostgreSQL 16 testing also passed all eight migrations, schema drift, assessment write/read/rollback, fixture import (`go`) and canonical dual-write. Initial guard rejections and failures are retained.
+
+**The cumulative 9/11 November diary is now published and verified on the official site**, from stable source `e54a62e7364c878e60c56b75de1a70e460ff5299`, archive `74cc239b99fc7e28de722a2f1aa76f17b19565da444482b517e7f22bbe1eaa34`. It passed 71 EN/IT assertions locally, in staging and in production; 37 source hashes per hosted environment; 11 staging operational and nine internal production checks. Independent security remains external, not a pentest.
+
+Exact private r3 was restored first and passed 14 authenticated checks. All 14 core hashes captured before maintenance are unchanged; a separate full snapshot around restoration has 46/48 unchanged hashes, with only AdminAccessLog and EngineOrigin differing. Three private reports remain completed, zero tasks are active and publication/notifications are disabled. Two unsuccessful production attempts are retained: a stale staging receipt rejected by the gate, and Hostinger reusing the old successful source. The explicit final ZIP upload was verified afterward. [Final report and delivery receipt](https://github.com/sev7enITA/policywatcher/blob/d92286d5bb676082bce59f3590a53ae2c8dc5fc4/docs/reports/engine-v6-r4-closeout-2026-11-11.md).
+
+Stable 5.5 and hosted private r3 remain separate from the merged r4 candidate. Public-discovery source integration is in PR #54; merging it does not deploy main. Older entries below retain their dated delivery states.
 
 
 ## 9 November: live O2 wave completed; qualification remains open
