@@ -14,7 +14,7 @@ PR #55 is merged as `abd71fb846569c7ac2e85ef5cc83a0e284821e80`. **PR #56 is merg
 
 Exact private r3 was restored first and passed 14 authenticated checks. All 14 core hashes captured before maintenance are unchanged; a separate full snapshot around restoration has 46/48 unchanged hashes, with only AdminAccessLog and EngineOrigin differing. Three private reports remain completed, zero tasks are active and publication/notifications are disabled. Two unsuccessful production attempts are retained: a stale staging receipt rejected by the gate, and Hostinger reusing the old successful source. The explicit final ZIP upload was verified afterward. [Final report and delivery receipt](https://github.com/sev7enITA/policywatcher/blob/d92286d5bb676082bce59f3590a53ae2c8dc5fc4/docs/reports/engine-v6-r4-closeout-2026-11-11.md).
 
-Stable 5.5 and hosted private r3 remain separate from the merged r4 candidate. Public-discovery source integration is in PR #54; merging it does not deploy main. Older entries below retain their dated delivery states.
+Stable 5.5 and hosted private r3 remain separate from the merged r4 candidate. Public-discovery source and final receipts are also merged through [PR #54](https://github.com/sev7enITA/policywatcher/pull/54), commit `f74469b604b4dc830769f9236f66e0f58fd63711`, after six checks passed on `d92286d5bb676082bce59f3590a53ae2c8dc5fc4`. This source integration does not deploy main. Older entries below retain their dated delivery states.
 
 
 ## 9 November: live O2 wave completed; qualification remains open
