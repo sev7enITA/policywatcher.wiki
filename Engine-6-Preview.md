@@ -1,5 +1,16 @@
 # Engine 6 Preview
 
+## 11 November: audit fixes and independent static re-review
+
+The full Fable audit and its rejected first patch review are retained. Two reproduced blockers were corrected: the installed SDK rejected the token-count argument locally, and an intervening acquisition failure could hide the earlier semantic review. Assessment reuse is now bounded to two days; terminal review history, transport confirmation, backup consistency and administrative evidence reporting have additional controls.
+
+The new **r4 candidate** passed **1,624 local tests (14 skipped)**, critical TypeScript, scoped lint and an isolated build. Fable's final static re-review found no new source-merge blocker, with explicit residual restrictions. It did not independently execute the suite. [Reviewed source and evidence](https://github.com/sev7enITA/policywatcher/tree/3bd243567af718d270dc671648c8208730392df8/docs/reports/engine-v6-r4-remediation-2026-11-11) · [PR #56](https://github.com/sev7enITA/policywatcher/pull/56).
+
+R4 has not been deployed. Its qualification must use a fresh isolated database; reusing r3 state requires an upgrade test. Publish mode stays prohibited pending the first-capture status decision. Recurring quota demand, historical-review refresh invalidation, full source completeness, live semantic accuracy, restore and real 500-policy/day operation remain open. **O2 is not qualified.**
+
+PR #55 is now merged as `abd71fb846569c7ac2e85ef5cc83a0e284821e80`. PR #56 awaits exact-head GitHub CI; queued workflows are not passing checks. The cumulative 9/11 November stable-site diary has passed 71 local EN/IT checks and is undergoing staging deployment. It is **not yet published in production**. Stable 5.5 and the exact private r3 artifact remain separate from the r4 source candidate. Older entries below retain their dated delivery states.
+
+
 ## 9 November: live O2 wave completed; qualification remains open
 
 The frozen r3 trial ran twelve authored synthetic cases through real SDK calls: **six analyst outputs, one table-context hold, and zero verifier verdicts from eleven attempts**. The verifier returned eight HTTP 504, two HTTP 503 and one AbortError. These failures are not correct rejections or evidence of semantic accuracy. The applicable-law control required review despite model impact 5. Consent-exception wording remains disputed between Codex and GLM advisory readings; no independent human adjudication is claimed.
