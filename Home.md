@@ -2,6 +2,8 @@
 
 ## 16 November 2026
 
+The stable 16 November diary is online and the private r3 was restored. The [EN/IT comparison by path](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16/language-pairs.csv) provides an editorial action for each of 523 paths. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16-delivery.json).
+
 The public product runs stable 5.5.0. Administrators use the hosted r3 Preview. The r4 source candidate is under qualification. The 16 November inventory covers 716 sitemap destinations, 77 site and admin templates and the ten-source panel. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
 
 ## 11 November: audit fixes and independent static re-review

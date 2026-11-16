@@ -2,7 +2,9 @@
 
 ## 16 November 2026
 
-The stable release source produced a complete content archive. The archive comparison covers 1,047 regular files. Three site files and the release manifest differ from the preceding delivery. The delivery note for 11 November remains the last published receipt until a later staging and production receipt is appended. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
+The stable staging package passed all eleven checks. The same archive then reached production. All 516 inspected source files matched in each stable environment. The restored private r3 passed fourteen checks. Its 14 monitored evidence table hashes matched. Forty-seven of its 48 total table hashes matched. EngineOrigin retained three rows with a different digest. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16-delivery.json).
+
+The stable release source produced a complete content archive. The archive comparison covers 1,047 regular files. Three site files and the release manifest differ from the preceding delivery. The 16 November delivery supersedes the previous public diary. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
 
 Updated 2 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
 

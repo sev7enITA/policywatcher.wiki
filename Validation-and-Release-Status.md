@@ -2,6 +2,8 @@
 
 ## 16 November 2026
 
+The stable diary passed its staging and production content checks in EN/IT. The restored private r3 passed 14 checks. Completeness, semantic accuracy and real throughput remain under qualification. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16-delivery.json).
+
 The public stable product is 5.5.0 and private hosting runs r3. The 16 November report records the r4 extractor diagnostic and the live site reconciliation. Archive build results, website delivery and semantic qualification have independent receipts. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
 
 ## 7 November: why the ledger stays empty in observe mode (O2 blocker)

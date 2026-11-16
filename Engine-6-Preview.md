@@ -2,6 +2,8 @@
 
 ## 16 November 2026
 
+The diary is published in [English](https://policywatcher.online/engine-6-preview?lang=en#validation) and [Italian](https://policywatcher.online/engine-6-preview?lang=it#validation). The restored private r3 retained all three saved reports. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16-delivery.json).
+
 Eight of ten unresolved sources yielded extracted text. Two returned HTTP 403. On five populated browser references, all 812 sampled passages matched the corresponding extraction after normalization. Each source has an individual follow-up. Composite completeness, semantic accuracy and real 500-policy daily capacity remain open. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
 
 ## 11 November: audit fixes and independent static re-review
