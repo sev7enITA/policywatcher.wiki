@@ -1,5 +1,11 @@
 # Engine 6 Preview
 
+## Evidence control fixes, 16 November 2026
+
+The archived HTML replay found 1,046 of 1,060 reference passages in six populated scopes. Fourteen Google reference passages are missing. Two other scopes yielded no references and two requests had returned 403. The prior live 812/812 observation used a different reference. [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).
+
+From the homepage, the English and Italian diary links passed real clicks in two Chromium runs on production at both 390 and 1,366 pixels. Each dated receipt has a separate focusable link. [Italian diary](https://policywatcher.online/engine-6-preview?lang=it#validation) · [English diary](https://policywatcher.online/engine-6-preview#validation).
+
 ## 16 November 2026
 
 The diary is published in [English](https://policywatcher.online/engine-6-preview?lang=en#validation) and [Italian](https://policywatcher.online/engine-6-preview?lang=it#validation). The restored private r3 retained all three saved reports. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16-delivery.json).

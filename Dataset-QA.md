@@ -1,5 +1,11 @@
 # Dataset QA
 
+## Evidence control fixes, 16 November 2026
+
+The versioned token streams, reference sequences, DOM locators and offsets support an offline replay. Deleting an Amazon reference from the extracted stream identifies its missing digest. The EN/IT matrix now uses reciprocal sitemap alternates before same-path matching. The associations pair contains 82 headings per language. [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).
+
+Node and an independent Python implementation reproduced all 1,060 saved offsets with network access denied by the operating system. Four regression tests passed under the same restriction. [Offline receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16/offline-verification.json).
+
 ## 16 November 2026
 
 The sample came from ten of 79 historically unresolved scopes across nine publishers. The five reference comparisons count normalized visible units within each source. The appendix retains the two direct HTTP 403 responses, a browser 404, the unresolved Coca-Cola container and the Plaid heading-only fragment. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).

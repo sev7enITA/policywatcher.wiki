@@ -1,5 +1,9 @@
 # Validation and Release Status
 
+## Evidence control fixes, 16 November 2026
+
+The new staging gate follows the EN and IT links. Live UI verification checks all five receipt targets for 44-pixel minimum height, distinct boxes and visible keyboard focus. Completeness, semantic interpretation and 500 policies per day are still unqualified. [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).
+
 ## 16 November 2026
 
 The stable diary passed its staging and production content checks in EN/IT. The restored private r3 passed 14 checks. Completeness, semantic accuracy and real throughput remain under qualification. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16-delivery.json).

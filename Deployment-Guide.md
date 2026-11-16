@@ -1,5 +1,9 @@
 # Deployment Guide
 
+## Evidence control fixes, 16 November 2026
+
+Promotion now requires the bilingual diary navigation check. The Italian route fails when only the English link is present. The same stable ZIP passed staging and production. The separate private r3 instance passed 14 checks after restoration. Its three reports and all 14 monitored evidence tables matched the pre-deployment snapshot. Of 48 database tables, only the operational EngineOrigin digest changed. [Deployment and browser receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16/delivery.json). [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).
+
 ## 16 November 2026
 
 The stable staging package passed all eleven checks. The same archive then reached production. All 516 inspected source files matched in each stable environment. The restored private r3 passed fourteen checks. Its 14 monitored evidence table hashes matched. Forty-seven of its 48 total table hashes matched. EngineOrigin retained three rows with a different digest. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16-delivery.json).

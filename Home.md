@@ -1,5 +1,9 @@
 # PolicyWatcher documentation
 
+## Evidence control fixes, 16 November 2026
+
+The stable diary now publishes a replayable static comparison and separate, keyboard-focusable receipt links. [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).
+
 ## 16 November 2026
 
 The stable 16 November diary is online and the private r3 was restored. The [EN/IT comparison by path](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16/language-pairs.csv) provides an editorial action for each of 523 paths. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/34b0fc53aa0b6cf30ff27aa14ff71cee8a12b4e6/docs/reports/engine-v6-reconciliation-2026-11-16-delivery.json).
