@@ -1,5 +1,9 @@
 # Deployment Guide
 
+## 16 November 2026
+
+The stable release source produced a complete content archive. The archive comparison covers 1,047 regular files. Three site files and the release manifest differ from the preceding delivery. The delivery note for 11 November remains the last published receipt until a later staging and production receipt is appended. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
+
 Updated 2 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
 
 ## PolicyWatcher 5.5 and Engine 6.0

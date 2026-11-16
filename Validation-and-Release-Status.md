@@ -1,5 +1,9 @@
 # Validation and Release Status
 
+## 16 November 2026
+
+The public stable product is 5.5.0 and private hosting runs r3. The 16 November report records the r4 extractor diagnostic and the live site reconciliation. Archive build results, website delivery and semantic qualification have independent receipts. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
+
 ## 7 November: why the ledger stays empty in observe mode (O2 blocker)
 
 After run `6982c663`, a reading of the r3 pipeline together with read-only rows from the Preview database shows that **no observe run on the current Preview data can reach analysis**, so none can write ledger rows. This was not tested by a further run.

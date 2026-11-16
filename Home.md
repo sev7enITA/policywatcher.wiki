@@ -1,5 +1,9 @@
 # PolicyWatcher documentation
 
+## 16 November 2026
+
+The public product runs stable 5.5.0. Administrators use the hosted r3 Preview. The r4 source candidate is under qualification. The 16 November inventory covers 716 sitemap destinations, 77 site and admin templates and the ten-source panel. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
+
 ## 11 November: audit fixes and independent static re-review
 
 The full Fable audit and its rejected first patch review are retained. Two reproduced blockers were corrected: the installed SDK rejected the token-count argument locally, and an intervening acquisition failure could hide the earlier semantic review. Assessment reuse is now bounded to two days; terminal review history, transport confirmation, backup consistency and administrative evidence reporting have additional controls.
@@ -39,7 +43,7 @@ Four of six incomplete synthetic documents still satisfy the boundary contract. 
 
 Read-only hosted preflight at 20:58 UTC found 113 policies, one contract, zero claim/evidence rows and no configured Gemini API credential or analyst/verifier pair. Publication and notifications remain disabled. **General completeness, semantic accuracy and 500 fully processed policies/day remain unqualified.** The complete capacity run has not started because its prerequisites are unmet; the earlier Mac download trial does not replace it. No paid API, top-up, new engine deployment or production activation was performed for the assessment.
 
-Git evidence is pushed; PR #55 remains open and unmerged. **The bilingual O2 notebook was published and verified at 22:24 Europe/Rome on 7 November**, after staging and restoration of exact private r3. Staging and production each passed 51 content checks and 37 source-hash comparisons; production passed nine internal runtime checks (independent security remains external, not a pentest). Fourteen authenticated restoration checks passed; 46 of 48 table hashes are unchanged, with only admin access logging and worker-origin coordination changing. Three saved private reports remain completed. Stable production remains 5.5.0; Engine 6 publication/notifications remain disabled. [Immutable delivery receipt](https://github.com/sev7enITA/policywatcher/blob/e1e73fa/docs/reports/engine-v6-o2-publication-2026-11-07.md). This publication adds no qualification day or capacity result. Earlier entries below are dated history; statements that O2 had not started or delivery was pending are superseded by this entry.
+At that checkpoint PR #55 was open. [PR #55](https://github.com/sev7enITA/policywatcher/pull/55) merged on 11 November. **The bilingual O2 notebook was published and verified at 22:24 Europe/Rome on 7 November**, after staging and restoration of exact private r3. Staging and production each passed 51 content checks and 37 source-hash comparisons; production passed nine internal runtime checks (independent security remains external, not a pentest). Fourteen authenticated restoration checks passed; 46 of 48 table hashes are unchanged, with only admin access logging and worker-origin coordination changing. Three saved private reports remain completed. Stable production remains 5.5.0; Engine 6 publication/notifications remain disabled. [Immutable delivery receipt](https://github.com/sev7enITA/policywatcher/blob/e1e73fa/docs/reports/engine-v6-o2-publication-2026-11-07.md). This publication adds no qualification day or capacity result. Earlier entries below are dated history; statements that O2 had not started or delivery was pending are superseded by this entry.
 
 
 ## 7 November, 16:00 Europe/Rome: r3 bounded run complete, O1 closed

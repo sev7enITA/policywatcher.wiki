@@ -1,5 +1,9 @@
 # Admin Console
 
+## 16 November 2026
+
+The stable console and private r3 workspace were checked with authentication. Stable returned 40 successful HTTPS responses across the 21 routes with EN/IT parameters, plus the two expected 404s for its private-only engine path. In the hosted Preview the engine workspace displayed coverage, saved runs and evidence reviews in English for both requested languages. The matrix records other access responses and browser timeouts. [Report and evidence tables](https://github.com/sev7enITA/policywatcher/blob/3a94bd7c97d76c829834853c804cc987ea661e50/docs/reports/engine-v6-reconciliation-2026-11-16.md).
+
 Updated 2 November 2026. The public product release is **5.5.0**, with access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
 
 ## PolicyWatcher 5.5 and Engine 6.0
