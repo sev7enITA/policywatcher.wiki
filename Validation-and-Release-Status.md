@@ -1,5 +1,9 @@
 # Validation and Release Status
 
+## Assessment of 120 held scopes and target execution, 16 November 2026
+
+The original local wave extracted 380/500 scopes. The fixed local wave extracted 397/500 in 459.555 seconds. A private SSH QA process on the Hostinger account extracted 367/500 in 772.602 seconds, preserving 133 failures/holds. This measures acquisition/extraction outside the supervised deployed worker. It does not establish 500 successful daily completions or full-pipeline capacity. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).
+
 ## Google table recovery and live acquisition, 16 November 2026
 
 The real acquisition trial covered 500 distinct scopes, 495 endpoint records and 199 canonical origins. It finished in 463.390 seconds with 578 HTTP attempts, 413 accepted endpoint responses and 380 completed extractions. All 120 unsuccessful scopes are retained. Semantic validation, 500 successful daily completions and intended-VPS capacity remain open. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).

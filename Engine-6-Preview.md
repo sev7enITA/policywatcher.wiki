@@ -1,5 +1,9 @@
 # Engine 6 Preview
 
+## Assessment of 120 held scopes and target execution, 16 November 2026
+
+The case register assigns thirteen cases to the engine, thirty-two to access/backoff, twenty-three to static delivery or scope/reference review, five to missing source references and one to an interstitial. Responsibility remains undetermined in forty-six transport cases, whose complete direct/HTTP2 sequences are retained. Reviewed source contracts and semantic accuracy remain open. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).
+
 ## Google table recovery and live acquisition, 16 November 2026
 
 Adjacent table paragraphs previously joined words. The candidate now matches all 1,060 fixed archived reference passages. Two empty reference scopes and two earlier HTTP 403s retain their limits. Hosted private r3 and this new candidate have different implementation identities. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).

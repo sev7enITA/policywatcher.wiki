@@ -1,5 +1,9 @@
 # Dataset QA
 
+## Assessment of 120 held scopes and target execution, 16 November 2026
+
+Ten false CAPTCHA detections came from passive integrations. Short selector candidates and body-only clauses caused three further recoveries. Eight regression assertions fail on the parent and pass on the candidate. All 222 focused tests pass with network denied. The previous 1,060 reference passages remain matched with zero losses. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).
+
 ## Google table recovery and live acquisition, 16 November 2026
 
 The Google regression failed in both traversal modes before the fix. After the fix, 58 focused tests and independent Python replay passed with network denied. All fourteen recovered references preserve the original payload and passage hashes. The first CI build rejected stale profile metadata; profile and implementation identity were refreshed and the archived packet reproduced byte for byte. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).

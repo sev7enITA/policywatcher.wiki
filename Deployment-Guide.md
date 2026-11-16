@@ -1,5 +1,11 @@
 # Deployment Guide
 
+## Assessment of 120 held scopes and target execution, 16 November 2026
+
+The target-account trial used a pinned, checksummed candidate bundle, an isolated database URL and publication/notifications disabled. It exited with code zero. The old harness Mac label is preserved in the raw report and corrected in execution context. Future reports emit actual runtime fields. Public diary delivery uses the stable 5.5 line with separate exact-r3 restoration receipts. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).
+
+The new diary is published after 12 staging gates, 516 matched source hashes in both stable environments and actual EN/IT browser navigation at 390 and 1,366 pixels. Private r3 passed 14 checks with all three saved reports and 14 evidence table hashes preserved. Only operational EngineOrigin changed among the 48 compared tables. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16/delivery.json).
+
 ## Google table recovery and live acquisition, 16 November 2026
 
 The public diary update uses stable 5.5.0. Compared with its preceding archive, only the Engine 6 diary page and release-manifest.json differ. The Google extractor candidate is separately qualified. The exact hosted private r3 requires restoration and data-hash checks after stable staging. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).

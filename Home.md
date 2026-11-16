@@ -1,5 +1,9 @@
 # PolicyWatcher documentation
 
+## Assessment of 120 held scopes and target execution, 16 November 2026
+
+All 120 previous holds have a case-level attribution. Thirteen extraction failures were recovered from identical bodies. The fixed candidate completed 397 local extractions and 367 target-account extractions across the same 500-scope input. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).
+
 ## Google table recovery and live acquisition, 16 November 2026
 
 The new candidate recovers all fourteen Google table references. A real 500-scope acquisition trial completed 380 extractions, with 120 unsuccessful or held scopes. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).
