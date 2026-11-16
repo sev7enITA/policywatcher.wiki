@@ -1,5 +1,11 @@
 # Deployment Guide
 
+## Google table recovery and live acquisition, 16 November 2026
+
+The public diary update uses stable 5.5.0. Compared with its preceding archive, only the Engine 6 diary page and release-manifest.json differ. The Google extractor candidate is separately qualified. The exact hosted private r3 requires restoration and data-hash checks after stable staging. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).
+
+The diary is published after 12 staging checks, 516 matched source hashes per stable environment and EN/IT browser verification at 390 and 1,366 pixels. Private r3 passed 14 checks with three reports and fourteen evidence-table hashes preserved. Prisma lock/fallback events are retained. [Delivery receipt](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16/delivery.json).
+
 ## Evidence control fixes, 16 November 2026
 
 Promotion now requires the bilingual diary navigation check. The Italian route fails when only the English link is present. The same stable ZIP passed staging and production. The separate private r3 instance passed 14 checks after restoration. Its three reports and all 14 monitored evidence tables matched the pre-deployment snapshot. Of 48 database tables, only the operational EngineOrigin digest changed. [Deployment and browser receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16/delivery.json). [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).

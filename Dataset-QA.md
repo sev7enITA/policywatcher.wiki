@@ -1,5 +1,9 @@
 # Dataset QA
 
+## Google table recovery and live acquisition, 16 November 2026
+
+The Google regression failed in both traversal modes before the fix. After the fix, 58 focused tests and independent Python replay passed with network denied. All fourteen recovered references preserve the original payload and passage hashes. The first CI build rejected stale profile metadata; profile and implementation identity were refreshed and the archived packet reproduced byte for byte. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).
+
 ## Evidence control fixes, 16 November 2026
 
 The versioned token streams, reference sequences, DOM locators and offsets support an offline replay. Deleting an Amazon reference from the extracted stream identifies its missing digest. The EN/IT matrix now uses reciprocal sitemap alternates before same-path matching. The associations pair contains 82 headings per language. [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).

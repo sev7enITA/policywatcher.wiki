@@ -1,5 +1,9 @@
 # Validation and Release Status
 
+## Google table recovery and live acquisition, 16 November 2026
+
+The real acquisition trial covered 500 distinct scopes, 495 endpoint records and 199 canonical origins. It finished in 463.390 seconds with 578 HTTP attempts, 413 accepted endpoint responses and 380 completed extractions. All 120 unsuccessful scopes are retained. Semantic validation, 500 successful daily completions and intended-VPS capacity remain open. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).
+
 ## Evidence control fixes, 16 November 2026
 
 The new staging gate follows the EN and IT links. Live UI verification checks all five receipt targets for 44-pixel minimum height, distinct boxes and visible keyboard focus. Completeness, semantic interpretation and 500 policies per day are still unqualified. [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).

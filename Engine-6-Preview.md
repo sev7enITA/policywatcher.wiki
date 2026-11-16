@@ -1,5 +1,9 @@
 # Engine 6 Preview
 
+## Google table recovery and live acquisition, 16 November 2026
+
+Adjacent table paragraphs previously joined words. The candidate now matches all 1,060 fixed archived reference passages. Two empty reference scopes and two earlier HTTP 403s retain their limits. Hosted private r3 and this new candidate have different implementation identities. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).
+
 ## Evidence control fixes, 16 November 2026
 
 The archived HTML replay found 1,046 of 1,060 reference passages in six populated scopes. Fourteen Google reference passages are missing. Two other scopes yielded no references and two requests had returned 403. The prior live 812/812 observation used a different reference. [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).

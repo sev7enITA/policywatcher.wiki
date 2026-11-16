@@ -1,5 +1,9 @@
 # PolicyWatcher documentation
 
+## Google table recovery and live acquisition, 16 November 2026
+
+The new candidate recovers all fourteen Google table references. A real 500-scope acquisition trial completed 380 extractions, with 120 unsuccessful or held scopes. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-google-passages-2026-11-16.md).
+
 ## Evidence control fixes, 16 November 2026
 
 The stable diary now publishes a replayable static comparison and separate, keyboard-focusable receipt links. [Fixes and verification receipts](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-evidence-fixes-2026-11-16.md).
