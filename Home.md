@@ -1,5 +1,9 @@
 # PolicyWatcher documentation
 
+## Remote holds follow-up, 21 November 2026
+
+The fixed follow-up covered all 133 previously held target-account scopes. Four newly extracted and 129 remained held. These are a later subset observation and cannot be combined with an earlier wave as a 500-policy qualification. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-remote133-2026-11-21.md).
+
 ## Assessment of 120 held scopes and target execution, 16 November 2026
 
 All 120 previous holds have a case-level attribution. Thirteen extraction failures were recovered from identical bodies. The fixed candidate completed 397 local extractions and 367 target-account extractions across the same 500-scope input. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).

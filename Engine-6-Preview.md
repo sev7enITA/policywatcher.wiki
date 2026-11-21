@@ -1,5 +1,9 @@
 # Engine 6 Preview
 
+## Remote holds follow-up, 21 November 2026
+
+The follow-up retained every one of 133 original source addresses. It processed 133 endpoint records with 233 transport-chain attempts, 31 accepted endpoints and four completed extractions. 129 sources remain held. Two live observations cannot establish one contemporaneous 500-source success count. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-remote133-2026-11-21.md).
+
 ## Assessment of 120 held scopes and target execution, 16 November 2026
 
 The case register assigns thirteen cases to the engine, thirty-two to access/backoff, twenty-three to static delivery or scope/reference review, five to missing source references and one to an interstitial. Responsibility remains undetermined in forty-six transport cases, whose complete direct/HTTP2 sequences are retained. Reviewed source contracts and semantic accuracy remain open. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).

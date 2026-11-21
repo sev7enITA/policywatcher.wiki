@@ -1,5 +1,9 @@
 # Dataset QA
 
+## Remote holds follow-up, 21 November 2026
+
+All 172 archived attempt-body hashes were verified. The new redirect suite fails on the parent. Eighty-one focused tests pass offline, including DNS rebinding, hop limits, one chain deadline, rate-limit preservation and caller-visible scope drift. The candidate also destroys completed HTTP2 sessions. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-remote133-2026-11-21.md).
+
 ## Assessment of 120 held scopes and target execution, 16 November 2026
 
 Ten false CAPTCHA detections came from passive integrations. Short selector candidates and body-only clauses caused three further recoveries. Eight regression assertions fail on the parent and pass on the candidate. All 222 focused tests pass with network denied. The previous 1,060 reference passages remain matched with zero losses. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).

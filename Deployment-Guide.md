@@ -1,5 +1,9 @@
 # Deployment Guide
 
+## Remote holds follow-up, 21 November 2026
+
+The 21 November stable diary source and artifact are prepared. The website update is not published. The browser integration points to an obsolete Browser service path and failed to reconnect after reinitialization. No public deployment or hosted private-engine update was attempted. Existing stable and private-r3 release receipts remain historical evidence. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-remote133-2026-11-21.md).
+
 ## Assessment of 120 held scopes and target execution, 16 November 2026
 
 The target-account trial used a pinned, checksummed candidate bundle, an isolated database URL and publication/notifications disabled. It exited with code zero. The old harness Mac label is preserved in the raw report and corrected in execution context. Future reports emit actual runtime fields. Public diary delivery uses the stable 5.5 line with separate exact-r3 restoration receipts. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).

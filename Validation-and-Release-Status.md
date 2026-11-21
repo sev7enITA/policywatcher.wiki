@@ -1,5 +1,9 @@
 # Validation and Release Status
 
+## Remote holds follow-up, 21 November 2026
+
+The 133-scope target follow-up took 261.515 seconds for acquisition/extraction. Its process required SIGTERM after the report was saved because HTTP2 sessions remained open. A separate final-candidate cleanup probe received HTTP 200 and exited naturally with code 0 in 0.358 seconds. The full 133 results remain attributed to the earlier candidate. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-remote133-2026-11-21.md).
+
 ## Assessment of 120 held scopes and target execution, 16 November 2026
 
 The original local wave extracted 380/500 scopes. The fixed local wave extracted 397/500 in 459.555 seconds. A private SSH QA process on the Hostinger account extracted 367/500 in 772.602 seconds, preserving 133 failures/holds. This measures acquisition/extraction outside the supervised deployed worker. It does not establish 500 successful daily completions or full-pipeline capacity. [Evidence and limitations](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-failed120-2026-11-16.md).
