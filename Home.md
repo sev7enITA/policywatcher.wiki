@@ -2,6 +2,10 @@
 
 ## PolicyAsCode MVP: local verification, 22 November 2026
 
+**Final implementation checkpoint:** `e9bf90809b0114ac87a0e234726de72b1488fdf1` has all six GitHub checks green (CodeQL analysis/status, Sonar, build/dataset, PostgreSQL portability and critical coverage). The complete local application suite passed offline: **1,776 passed,14skipped**. Initial punctuation and tampering-test race findings were corrected with controls retained. Native GLM review remains outstanding, so PR#81 stays a draft.
+
+**Stable diary package prepared and source pushed:** stable5.5 commit `f70799d7a717e484af6e899e29f38d29d85ca47c`, ZIP SHA256 `45fa72229977f7f92bbe2b452be65689bbab87b24d7e81289beeab2fd1e88192`. Only the diary page and release manifest differ across1,071 entries;120 inspected runtime entries are unchanged. This content-only package contains no MVP endpoint/importer. No staging or production deployment was performed; the desktop-control failure still blocks Hostinger. Prior private Preview maintenance state was not changed or reverified.
+
 A versioned public InsightIR export and an offline draft importer are implemented in [draft PR #81](https://github.com/sev7enITA/policywatcher/pull/81), source `50954e4dc410beee59a7096a9b7c301bc6b174da`. **20 contract/storage tests and 48 relevant application tests passed with OS-denied networking**, alongside two intentionally failing mutation controls. The Next16.4.6 build passed; 15 additional compiled-route/database checks used a disposable synthetic SQLite database. The private-distribution HTTP front door still requires authentication.
 
 The generic adapter is installed locally as a separate PolicyAsCode sidecar. One synthetic draft was imported and re-imported idempotently; all **79 protected authoritative/generated/runtime files** retained identical hashes. This is a local draft store, not a live corporate database or UI connector. Private Preview records, private predecessor text/hashes and reviewer metadata are excluded from export. Every interpretation stays inferred, unapproved and non-executable.
