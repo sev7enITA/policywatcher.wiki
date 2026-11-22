@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Workflow Consistency Audit]]
+- [[Workflow Atlas Publication]]
 - [[Engine 6 Preview]]
 - [[Source Completeness Controls]]
 - [[Independent Expected Content Inventory]]
