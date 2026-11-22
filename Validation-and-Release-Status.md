@@ -1,5 +1,15 @@
 # Validation and Release Status
 
+## Source completeness and responsible AI, 22 November 2026
+
+[PR #83](https://github.com/sev7enITA/policywatcher/pull/83) adds a separate reviewed-reference inventory and ordered occurrence checks. Missing middle clauses, repeated occurrences, table rows, empty sections and reordered blocks are held. Legacy contracts remain observable privately with coverage unknown; they cannot qualify an Engine6 publication or a manual approval. A match means agreement with the declared reference: `referenceOriginVerified=false` and `sourceCompletenessQualified=false` remain explicit. A self-derived incomplete reference is retained as a counterexample to universal certification.
+
+The combined candidate after main's concurrent5.6.0 release passed **1,802 application tests offline,14skipped**. Included scopes are18reference checks,25transport checks,7isolatedDB/worker hard-gate tests,4admin refusal/audit tests,3locale tests and156engine regressions; do not add these again to the full total. Both the original feature build and the reconciled5.6build passed. Local ChromeBeta verified admin contract loading, malformed JSON blocked before any POST and390px mobile without horizontal overflow. The local worker was not enabled; no hosted health or capacity result is implied.
+
+Four actual local proposal reviews (QwenUncensored,Qwen,Ornith,GLM-4) and a selected-source Ornith review were adjudicated. The native GLM-4 API400 is retained; its compatible retry succeeded. Unsupported confidence/certification suggestions were rejected. No GLM5.3MAX answer or model-executed test is claimed.
+
+**Git and website are separate delivery states.** Main advanced to5.6.0 via PR#82 during preparation; PR83 merged that source and regenerated its manifest. Earlier5.5content archives are **SUPERSEDED/HOLD: DO NOT DEPLOY**. A coherent5.6public-content artifact is being prepared; no staging/production deployment, engine activation, Preview restoration or hosted DB update occurred. Desktop control remains unavailable. Source completeness, reference authenticity, non-text/attachments and500successful daily full-pipeline completions remain unqualified. [[Source Completeness Controls]] provides the method and receipts.
+
 ## PolicyAsCode MVP: local verification, 22 November 2026
 
 **Final implementation checkpoint:** `e9bf90809b0114ac87a0e234726de72b1488fdf1` has all six GitHub checks green (CodeQL analysis/status, Sonar, build/dataset, PostgreSQL portability and critical coverage). The complete local application suite passed offline: **1,776 passed,14skipped**. Initial punctuation and tampering-test race findings were corrected with controls retained. Native GLM review remains outstanding, so PR#81 stays a draft.
