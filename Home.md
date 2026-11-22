@@ -1,5 +1,15 @@
 # PolicyWatcher documentation
 
+## Demo-readiness audit, 22 November 2026
+
+The new audit is reviewable in [PR #77](https://github.com/sev7enITA/policywatcher/pull/77), not yet merged at this update. It retains215 offline back-office tests and83 frontend integration tests (overlapping suites are not summed), read-only production/hosting observations, independent iOS reviews and native GLM/Gemini-Orchestrator/Opus/LMStudio advisory challenges with explicit corrections.
+
+The source-contract limitation reported earlier was reproduced on the current candidate: four of six synthetic incomplete documents still satisfy the contract. This is not a parser accuracy percentage. Independent source completeness, semantic accuracy and500 successful daily policies remain unqualified. Hosted private r3 remains original and publication/notifications remain0.
+
+Safari iOS0.1.0(1) now has unsigned simulator/device builds, a rendered-container observation, native/packaged-worker tests and an EN/IT Apple review kit. Real Safari/device/minimum-iOS/accessibility testing, signing and Apple review are still open. No App Store/TestFlight availability is claimed.
+
+The21November133-follow-up diary was published during the22November session. A later date correction passed staging, followed by exact r3 restoration. The broader EN/IT Atlas/roadmap/diary reconciliation is prepared but the final content/UI package has not yet been delivered to production; browser coordination is pending. A prepared archive or Git PR is not publication.
+
 ## Remote holds follow-up, 21 November 2026
 
 The fixed follow-up covered all 133 previously held target-account scopes. Four newly extracted and 129 remained held. These are a later subset observation and cannot be combined with an earlier wave as a 500-policy qualification. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-remote133-2026-11-21.md).
