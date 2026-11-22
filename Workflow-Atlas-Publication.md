@@ -17,4 +17,3 @@ The cumulative site package reconciles Preview, methodology, Atlas, Feature Atla
 **Residual maintenance:** exact historical r3 dependency installation reports four npm advisories (one moderate, three high). They are retained for a separate dependency/security update and new identity/qualification. This public documentation delivery does not remediate them or prove exploitation. The public 5.6 build uses locked Next 16.4.6 and its staging install reported zero npm advisories.
 
 Earlier entries below are dated historical states and do not override this delivery receipt.
-
