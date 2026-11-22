@@ -1,5 +1,13 @@
 # Engine 6 Preview
 
+## PolicyAsCode MVP: local verification, 22 November 2026
+
+A versioned public InsightIR export and an offline draft importer are implemented in [draft PR #81](https://github.com/sev7enITA/policywatcher/pull/81), source `50954e4dc410beee59a7096a9b7c301bc6b174da`. **20 contract/storage tests and 48 relevant application tests passed with OS-denied networking**, alongside two intentionally failing mutation controls. The Next16.4.6 build passed; 15 additional compiled-route/database checks used a disposable synthetic SQLite database. The private-distribution HTTP front door still requires authentication.
+
+The generic adapter is installed locally as a separate PolicyAsCode sidecar. One synthetic draft was imported and re-imported idempotently; all **79 protected authoritative/generated/runtime files** retained identical hashes. This is a local draft store, not a live corporate database or UI connector. Private Preview records, private predecessor text/hashes and reviewer metadata are excluded from export. Every interpretation stays inferred, unapproved and non-executable.
+
+**Delivery:** code pushed; PR remains a draft and the EN/IT website notebook is prepared, not published. Native GLM5.3MAX challenge is pending because the app-control service reports `Trusted RPC service is not configured: sky`; no response is claimed. GitHub CI results are a separate checkpoint. This adds no source-completeness or 500-policy/day qualification. [[PolicyAsCode MVP]] contains contract and trust boundaries.
+
 ## Held129 follow-up and selective rendering, 22 November 2026
 
 The exact 129 remaining URLs were processed on the isolated Hostinger account: 228 direct/HTTP2 attempts in 250.760 seconds, 27 accepted responses and zero new static extractions. 161/161 response-body hashes match. The prior 21 November archive was recovered separately with 165/165 matching hashes; the four-body difference is exactly the four previously extracted scopes excluded from this wave. No captures are joined by filename across epochs.

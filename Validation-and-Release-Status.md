@@ -1,5 +1,13 @@
 # Validation and Release Status
 
+## PolicyAsCode MVP: local verification, 22 November 2026
+
+A versioned public InsightIR export and an offline draft importer are implemented in [draft PR #81](https://github.com/sev7enITA/policywatcher/pull/81), source `50954e4dc410beee59a7096a9b7c301bc6b174da`. **20 contract/storage tests and 48 relevant application tests passed with OS-denied networking**, alongside two intentionally failing mutation controls. The Next16.4.6 build passed; 15 additional compiled-route/database checks used a disposable synthetic SQLite database. The private-distribution HTTP front door still requires authentication.
+
+The generic adapter is installed locally as a separate PolicyAsCode sidecar. One synthetic draft was imported and re-imported idempotently; all **79 protected authoritative/generated/runtime files** retained identical hashes. This is a local draft store, not a live corporate database or UI connector. Private Preview records, private predecessor text/hashes and reviewer metadata are excluded from export. Every interpretation stays inferred, unapproved and non-executable.
+
+**Delivery:** code pushed; PR remains a draft and the EN/IT website notebook is prepared, not published. Native GLM5.3MAX challenge is pending because the app-control service reports `Trusted RPC service is not configured: sky`; no response is claimed. GitHub CI results are a separate checkpoint. This adds no source-completeness or 500-policy/day qualification. [[PolicyAsCode MVP]] contains contract and trust boundaries.
+
 ## Remote holds follow-up, 21 November 2026
 
 The 133-scope target follow-up took 261.515 seconds for acquisition/extraction. Its process required SIGTERM after the report was saved because HTTP2 sessions remained open. A separate final-candidate cleanup probe received HTTP 200 and exited naturally with code 0 in 0.358 seconds. The full 133 results remain attributed to the earlier candidate. [Evidence and limits](https://github.com/sev7enITA/policywatcher/blob/main/docs/reports/engine-v6-remote133-2026-11-21.md).
