@@ -1,6 +1,7 @@
 # PolicyWatcher
 
 - [[Home]]
+- [[Workflow Consistency Audit]]
 - [[Engine 6 Preview]]
 - [[Source Completeness Controls]]
 - [[Independent Expected Content Inventory]]

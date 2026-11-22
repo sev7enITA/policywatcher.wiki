@@ -1,5 +1,17 @@
 # Engine 6 Preview
 
+## Workflow consistency audit and interactive atlas, 22 November 2026
+
+The latest cumulative [PR #84](https://github.com/sev7enITA/policywatcher/pull/84) contains five reproduced workflow fixes (one P1, four P2), reviewed separately by code/evidence agents. Code checkpoint: `3eabf9d8b420efb13debfcd8b6e378e81a2c4c61`; atlas/report commit: `caffc1a`. This section supersedes the earlier candidate totals below without erasing their history.
+
+**Executed:** 1,865 application tests passed with TCP/IP denied, 14 skipped; five deliberate regression mutations each failed before source restoration. Clean build, critical types, lint and generated identities passed. Separate focused reruns passed; their counts overlap the main suite. All six GitHub checks passed on the code checkpoint and final documentation head `caffc1a81d33b02360ddc4434e64956997b9275b`: CodeQL analysis/status, lint/build/dataset assurance, PostgreSQL schema/runtime portability, Sonar and critical coverage.
+
+The [audit report](https://github.com/sev7enITA/policywatcher/blob/caffc1a/docs/reports/workflow-consistency-2026-11-22/README.md) and [atlas files](https://github.com/sev7enITA/policywatcher/tree/caffc1a/docs/architecture/engine-workflow-atlas) include seven diagrams, an interactive overview, 109 source references, 28 gates and separate declared-FK/application-reference views. Download the atlas directory and open `index.html` offline. It was tested on desktop/mobile without external page resources; it performs no scan, approval or publication. [[Workflow Consistency Audit]] describes the corrections and trust limits.
+
+Free Nemotron/Particle model advice and partial local Qwen advice were adjudicated against the code; four cloud generations cost 0 USD. No Gemini or GLM 5.3 MAX response, model-executed test, pentest or external certification is claimed for this audit.
+
+**Delivery boundary:** Git/atlas are prepared and pushed; PR #84 is open and unmerged. No hosting change, live capture or qualification day. Stable public ZIP SHA256 `c41b194f9900e3c4c6f5b537a0fc5cc4b812e205872e158a92f05138c9762088` remains separate and unchanged. The atlas is not yet on the product website. Independent completeness and 500 full-pipeline successful policies/day remain unqualified. A new candidate identity does not inherit frozen/hosted observations.
+
 ## Independent expected-content inventory and publication handoff, 22 November 2026
 
 The cumulative [PR #84](https://github.com/sev7enITA/policywatcher/pull/84), source `946fc9d526dc60cc6ca2af8422db09d361180155`, adds version 2 inventories from separately retained references: section, clause-block and table-row occurrences, a declared document-link census and attachment byte/extraction evidence. Version 1 remains private observation only. Changed links, missing occurrences, ambiguous capture identity and incomplete attachments hold publication and manual approval. Reference independence remains reviewer-attested; origin and overall source-completeness qualification remain false.
