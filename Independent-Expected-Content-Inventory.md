@@ -1,0 +1,29 @@
+# Independent Expected Content Inventory
+
+## Independent expected-content inventory and publication handoff, 22 November 2026
+
+The cumulative [PR #84](https://github.com/sev7enITA/policywatcher/pull/84), source `42548402313b65880757b5c5e04954a1f7bc5d11`, adds version 2 inventories from separately retained references: section, clause-block and table-row occurrences, a declared document-link census and attachment byte/extraction evidence. Version 1 remains private observation only. Changed links, missing occurrences, ambiguous capture identity and incomplete attachments hold publication and manual approval. Reference independence remains reviewer-attested; origin and overall source-completeness qualification remain false.
+
+**Executed locally:** 1,844 application tests passed offline, 14 skipped; full clean package build, lint and critical-test types passed. Deliberate publication-gate and link-census bypasses made their selected tests fail; original source was restored. CodeQL found two offline authoring file races on the prior checkpoint. The fix uses one bounded no-follow descriptor with before/after metadata and rejects symlinks/oversized files; negative tests passed. Final remote revalidation is pending at this wiki checkpoint. Local Qwen and GLM-4 advice was adjudicated; no GLM 5.3 MAX or Gemini response is claimed for this follow-up.
+
+**Public package ready for staging, not published:** stable source `9d60d30a119c1f88d494ae07da73f9156badec06`, ZIP SHA256 `c41b194f9900e3c4c6f5b537a0fc5cc4b812e205872e158a92f05138c9762088`. Full npm build including prebuild passed; 56 release/source tests and 28 compiled HTTP controls passed. A separate pristine rehearsal applied 19 migrations and confirmed 35 stable tables. All 1,070 source files match the clean stable branch; the generated release manifest is separately checked. No new private engine/admin runtime is in the ZIP. The stable extraction profile metadata was regenerated for the 5.6 root lockfile version only: all seven extraction-source digests match, flags and baselines unchanged. Earlier 5.5 and superseded 5.6 packages are held; their preparation notes below are historical.
+
+No hosted upload, deployment, fresh hosted snapshot or Preview restoration was performed. Desktop app control was unavailable; existing hosted/maintenance state was not reverified. Delivery still requires a fresh Preview snapshot, staging checks, exact private r3 restoration and protected-data verification, then production delivery of the same public ZIP. Cross-origin/large/unsupported attachments, independent real-source completeness and 500 successful daily full-pipeline completions remain unqualified. [[Independent Expected Content Inventory]] records the method and limits.
+
+## Operator and evidence boundaries
+
+Use the offline `scripts/prepare-independent-inventory.ts` with separately retained references and the tracked synthetic example. It verifies actual file bytes, writes a new draft without overwriting an earlier draft and performs no network operation or approval. Human review must check source scope, segmentation, link classification, attachment completeness and the actual retained reference before saving the contract through the authenticated admin interface. Renaming the candidate file is not independent acquisition.
+
+Version 2 binds every granular element to one base block group and its exact count, and retains the full multiset and ordered-sequence checks. A clause unit is a reviewed paragraph/list block; a table-row unit is a structured table block, including retained header/formatting rows. These are structural denominators, not measured legal-semantic recall. Structure is recomputed from frozen text. Exact HTTP(S), mailto and tel link destinations/counts are checked within the document or unique fragment scope.
+
+Expected attachments need an exact declared link count, one fresh HTTP 200 origin capture, exact final URL/media type, complete framing, original decoded entity-byte hash, no unresolved extraction issues and matching separately reviewed text inventory. PDF bytes are preserved separately from derived inert HTML. At most four same-origin files are acquired serially, with 1 MB per file, 2 MB total and 1 million extracted characters. Cross-origin attachments require dedicated future acquisition/lease support; redirects are refused before contacting the target. Repeated parent fallbacks reuse each attachment request promise. Parent 304 reuse is disabled when attachments are expected.
+
+The private administrator sees section/clause/row deficits, link deficits/surpluses and per-attachment outcomes. Failed approval and audit-storage failures remain explicit; neither a confidence score nor manual approval can waive missing evidence. Private bytes and reviewer metadata stay outside public reports.
+
+## Source and receipts
+
+- [Method and reproducible example](https://github.com/sev7enITA/policywatcher/blob/codex/independent-inventory-20261122/docs/architecture/source-completeness-methodology.md)
+- [Implementation and executed evidence](https://github.com/sev7enITA/policywatcher/blob/codex/independent-inventory-20261122/docs/reports/independent-content-inventory-2026-11-22.md)
+- [Prepared public delivery receipt](https://github.com/sev7enITA/policywatcher/blob/codex/independent-inventory-20261122/docs/operations/publication-2026-11-22/independent-inventory-publication.json)
+
+The latest independent inventory is a different implementation from frozen `050af19`, hosted r3 and older research waves. Earlier observations do not qualify it. NIST/OECD guidance informs transparency, traceability and human oversight; it is not certification or legal compliance. Reference omissions, non-text/unloaded content and reviewer error remain possible even when the declared inventory matches.
