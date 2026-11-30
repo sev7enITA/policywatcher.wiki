@@ -1,5 +1,13 @@
 # Engine 6 Preview
 
+## Individual staging qualification, 30 November 2026
+
+The Engine 6 candidate confirmed **50 of 50 reviewed policies and five of five required PDF annexes** after two live observations on the same code and reviewed contracts. A read-only verifier checked every response, document hash and acquisition profile. The PDF checks covered 51 physical pages. Atlassian's form fields and seven disputed Salesforce pages also passed independent checks on visible positions.
+
+The second observation resumed from the persisted queue after a worker interruption and preserved all 44 completed fetches. Publication, public snapshots, outbox entries and model calls stayed at zero. The stable 5.6.0 service remains public. Qualification for 500 successful full-pipeline policies per day is open.
+
+[All 50 policy results](https://github.com/sev7enITA/policywatcher/blob/056328d1421fdfe457358831b9c1beb948449c7a/docs/reports/engine-v6-cutover-2026-11-30/individual-gates/CASES.md) · [Independent receipts and constraints](https://github.com/sev7enITA/policywatcher/tree/056328d1421fdfe457358831b9c1beb948449c7a/docs/reports/engine-v6-cutover-2026-11-30/individual-gates) · [PR #92](https://github.com/sev7enITA/policywatcher/pull/92)
+
 ## Production-default qualification, 30 November 2026
 
 **The public default remains Stable.** The Engine 6 candidate processed 500 distinct real-catalogue scopes in a private host-level staging rehearsal. All 500 went to review with `source_contract_missing` before a provider request. There were zero captures, model calls, public changes or notifications. After an editor fix to preserve independent inventories across concurrent changes, the final code candidate (61a3b39) repeated the same 500 outcomes in 192.613 seconds. Both durations measure queue processing and review recording. Verified daily throughput for the full pipeline remains open.
