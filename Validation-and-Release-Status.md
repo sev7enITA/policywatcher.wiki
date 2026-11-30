@@ -1,5 +1,13 @@
 # Validation and Release Status
 
+## Native PDF links and independent staging confirmations, 30 November 2026
+
+The separate PDF candidate preserves the exact native URI annotation occurrences and fails the coverage gate when their reviewed inventory is missing. The live canary matched all **five PDF annexes and 33 annotations**. Four separately reviewed HTML documents from a 24-source follow-up passed a distinct live canary. Both groups await their second observations on this candidate.
+
+The prior 500-scope staging implementation confirmed all **46** admitted policies on a second live observation. The two Bluesky policies confirmed separately on their original implementation. The verifier rehashed the captured entities and checked scope, contract, extraction and genuine elapsed time. The original **454** contract holds are preserved. The observations were on the same date and add zero qualified dates to the 500-policy daily campaign. The staging runs had no public changes or delivery.
+
+[PDF correction and measured receipts](https://github.com/sev7enITA/policywatcher/tree/d7b15e4b4975b92c9fa8c4d63a084c3be2e189fd/docs/reports/engine-v6-pdf-links-2026-11-30) · [24 policy outcomes](https://github.com/sev7enITA/policywatcher/tree/d7b15e4b4975b92c9fa8c4d63a084c3be2e189fd/docs/reports/engine-v6-pdf-links-2026-11-30/priority-24.md) · [Composite candidate PR #93](https://github.com/sev7enITA/policywatcher/pull/93).
+
 ## 500-policy staging rehearsal, 30 November 2026
 
 The managed worker processed all 500 frozen scopes and 1,000 durable tasks in **311.453 seconds**. All **46** contract-admitted policies passed byte and inventory checks, including **three required PDF annexes**, and await independent confirmation on this candidate. **454** remain held before retrieval for missing contracts. Launcher replay reused the stored run. Backup and restore preserved all 48 database table fingerprints.
