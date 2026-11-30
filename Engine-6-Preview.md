@@ -2,7 +2,7 @@
 
 ## Production-default qualification, 30 November 2026
 
-**The public default remains Stable.** The Engine 6 candidate processed 500 distinct real-catalogue scopes in a private host-level staging rehearsal. All 500 went to review with `source_contract_missing` before a provider request. There were zero captures, model calls, public changes or notifications. The 165.270 seconds measure queue processing and review recording. Verified daily throughput for the full pipeline remains open.
+**The public default remains Stable.** The Engine 6 candidate processed 500 distinct real-catalogue scopes in a private host-level staging rehearsal. All 500 went to review with `source_contract_missing` before a provider request. There were zero captures, model calls, public changes or notifications. After an editor fix to preserve independent inventories across concurrent changes, the final code candidate (61a3b39) repeated the same 500 outcomes in 192.613 seconds. Both durations measure queue processing and review recording. Verified daily throughput for the full pipeline remains open.
 
 The candidate aligns cron, the admin panel, worker and launcher. Replaying the launcher returned the same persisted run. The managed migration preserved the contents of all 37 original tables on a production clone. All 49 tables retained their contents across rollback, including writes made after migration. An authenticated operational rollback separately released a task reservation, retained its checkpoint and allowed Stable to start again. The project is preparing reviewed contracts and independent inventories for another run on the same catalogue.
 
