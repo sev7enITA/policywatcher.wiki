@@ -1,5 +1,13 @@
 # Engine 6 Preview
 
+## 500-policy staging rehearsal, 30 November 2026
+
+The managed worker processed all 500 frozen scopes and 1,000 durable tasks in **311.453 seconds**. All **46** contract-admitted policies passed byte and inventory checks, including **three required PDF annexes**, and await independent confirmation on this candidate. **454** remain held before retrieval for missing contracts. Launcher replay reused the stored run. Backup and restore preserved all 48 database table fingerprints.
+
+The separate transport diagnostic verified HTTP 200 entities for **389 of 500** scopes. Extraction returned text for 362 scopes, with structural holds on 245. Three Coca-Cola shells and three locale-dependent Stripe redirects show why byte integrity alone is insufficient. Two additional Bluesky inventories passed a separate live canary. The full daily gate remains open. No public changes, snapshots, AI calls or notifications were created.
+
+[Measured results, per-scope evidence and the next review batch](https://github.com/sev7enITA/policywatcher/tree/8e5b3a51f2ab18b7197470134f0a86269e7e5cd2/docs/reports/engine-v6-daily500-2026-11-30).
+
 ## Individual staging qualification, 30 November 2026
 
 The Engine 6 candidate confirmed **50 of 50 reviewed policies and five of five required PDF annexes** after two live observations on the same code and reviewed contracts. A read-only verifier checked every response, document hash and acquisition profile. The PDF checks covered 51 physical pages. Atlassian's form fields and seven disputed Salesforce pages also passed independent checks on visible positions.

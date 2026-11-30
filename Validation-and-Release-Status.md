@@ -1,5 +1,13 @@
 # Validation and Release Status
 
+## 500-policy staging rehearsal, 30 November 2026
+
+The managed worker processed all 500 frozen scopes and 1,000 durable tasks in **311.453 seconds**. All **46** contract-admitted policies passed byte and inventory checks, including **three required PDF annexes**, and await independent confirmation on this candidate. **454** remain held before retrieval for missing contracts. Launcher replay reused the stored run. Backup and restore preserved all 48 database table fingerprints.
+
+The separate transport diagnostic verified HTTP 200 entities for **389 of 500** scopes. Extraction returned text for 362 scopes, with structural holds on 245. Three Coca-Cola shells and three locale-dependent Stripe redirects show why byte integrity alone is insufficient. Two additional Bluesky inventories passed a separate live canary. The full daily gate remains open. No public changes, snapshots, AI calls or notifications were created.
+
+[Measured results, per-scope evidence and the next review batch](https://github.com/sev7enITA/policywatcher/tree/8e5b3a51f2ab18b7197470134f0a86269e7e5cd2/docs/reports/engine-v6-daily500-2026-11-30).
+
 ## Public workflow atlas delivered, 23 November 2026
 
 **Online and verified:** the public site now runs PolicyWatcher **5.6.0**, retaining the stable scanner. The package was cut on 22 November and deployed on 23 November at 00:15 Europe/Rome. [Italian atlas](https://policywatcher.online/research/engine-workflow-20261122/index-it.html), [English atlas](https://policywatcher.online/research/engine-workflow-20261122/index.html), [original interactive Italian atlas](https://policywatcher.online/engine-6-preview/workflow?lang=it). The technical diagrams retain reviewed English labels; the overview and original interactive UI are explicitly Italian.
