@@ -1,5 +1,13 @@
 # Engine 6 Preview
 
+## Production-default qualification, 30 November 2026
+
+**The public default remains Stable.** The Engine 6 candidate processed 500 distinct real-catalogue scopes in a private host-level staging rehearsal. All 500 went to review with `source_contract_missing` before a provider request. There were zero captures, model calls, public changes or notifications. The 165.270 seconds measure queue processing and review recording. Verified daily throughput for the full pipeline remains open.
+
+The candidate aligns cron, the admin panel, worker and launcher. Replaying the launcher returned the same persisted run. The managed migration preserved the contents of all 37 original tables on a production clone. All 49 tables retained their contents across rollback, including writes made after migration. An authenticated operational rollback separately released a task reservation, retained its checkpoint and allowed Stable to start again. The project is preparing reviewed contracts and independent inventories for another run on the same catalogue.
+
+[Candidate and qualification evidence, PR #92](https://github.com/sev7enITA/policywatcher/pull/92)
+
 ## Public workflow atlas delivered, 23 November 2026
 
 **Online and verified:** the public site now runs PolicyWatcher **5.6.0**, retaining the stable scanner. The package was cut on 22 November and deployed on 23 November at 00:15 Europe/Rome. [Italian atlas](https://policywatcher.online/research/engine-workflow-20261122/index-it.html), [English atlas](https://policywatcher.online/research/engine-workflow-20261122/index.html), [original interactive Italian atlas](https://policywatcher.online/engine-6-preview/workflow?lang=it). The technical diagrams retain reviewed English labels; the overview and original interactive UI are explicitly Italian.
