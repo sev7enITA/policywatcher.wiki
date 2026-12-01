@@ -1,5 +1,7 @@
 # PolicyWatcher documentation
 
+[Watch the Engine 6 walkthrough](https://youtu.be/KOdZn7LG2aU) or open the [chapter index](Engine-6-Preview#video-walkthrough-1-december-2026).
+
 ## Public workflow atlas delivered, 23 November 2026
 
 **Online and verified:** the public site now runs PolicyWatcher **5.6.0**, retaining the stable scanner. The package was cut on 22 November and deployed on 23 November at 00:15 Europe/Rome. [Italian atlas](https://policywatcher.online/research/engine-workflow-20261122/index-it.html), [English atlas](https://policywatcher.online/research/engine-workflow-20261122/index.html), [original interactive Italian atlas](https://policywatcher.online/engine-6-preview/workflow?lang=it). The technical diagrams retain reviewed English labels; the overview and original interactive UI are explicitly Italian.

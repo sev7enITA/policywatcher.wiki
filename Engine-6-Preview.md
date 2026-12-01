@@ -1,5 +1,22 @@
 # Engine 6 Preview
 
+## Video walkthrough, 1 December 2026
+
+[Watch from the beginning](https://youtu.be/KOdZn7LG2aU). This English walkthrough introduces the current Stable service, the capture and extraction checks in Engine 6 Preview, and OntoGraph. The analyst workspace shown near the end is a product concept. Engine 6 remains experimental in private staging.
+
+| Time | Chapter |
+| --- | --- |
+| [0:00](https://youtu.be/KOdZn7LG2aU) | Why the details matter |
+| [0:11](https://youtu.be/KOdZn7LG2aU?t=11) | What Stable does today |
+| [0:25](https://youtu.be/KOdZn7LG2aU?t=25) | Capture the source and verify the bytes |
+| [0:35](https://youtu.be/KOdZn7LG2aU?t=35) | Check clauses, tables, links and attachments |
+| [0:48](https://youtu.be/KOdZn7LG2aU?t=48) | Confirm the change and review the evidence |
+| [1:00](https://youtu.be/KOdZn7LG2aU?t=60) | How OntoGraph connects the evidence |
+| [1:12](https://youtu.be/KOdZn7LG2aU?t=72) | The planned analyst workspace |
+| [1:25](https://youtu.be/KOdZn7LG2aU?t=85) | Where to follow the research |
+
+[Public research notebook](https://policywatcher.online/engine-6-preview) · [Evidence methodology](https://policywatcher.online/methodology/confidence) · [PolicyWatcher source](https://github.com/sev7enITA/policywatcher) · [OntoGraph](https://github.com/sev7enITA/OntoGraph)
+
 ## Native PDF links and independent staging confirmations, 30 November 2026
 
 The separate PDF candidate preserves the exact native URI annotation occurrences and fails the coverage gate when their reviewed inventory is missing. The live canary matched all **five PDF annexes and 33 annotations**. Four separately reviewed HTML documents from a 24-source follow-up passed a distinct live canary. Both groups await their second observations on this candidate.
