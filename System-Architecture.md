@@ -1,6 +1,8 @@
 # System Architecture
 
-Updated 2 November 2026. The public product release is **5.5.0**, including access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
+The stable scanner powers the public dashboard and API. Engine 6 uses a separate private runtime. Follow the diagrams below to see where each process runs, which database it owns and how records relate.
+
+[Stable service](#stable-service) · [Engine 6 private runtime](#engine-6-private-runtime) · [Entity relationships](#entity-relationships) · [Runtime contracts in the repository](https://github.com/sev7enITA/policywatcher/blob/main/docs/runtime-boundaries.md)
 
 ## Stable service
 
@@ -55,3 +57,7 @@ erDiagram
 `EngineAttempt`, `EngineArtifact`, `EngineReview`, per-mode `EnginePolicyState`, source contracts and outbox records carry logical references described in the [full entity diagram](https://policywatcher.online/engine-6-preview/entities-en.svg). The diagram is conceptual and its dashed references are explicitly distinguished from foreign keys.
 
 See [[Policy Ingestion Pipeline]], [[Security Model]] and the [source design](https://github.com/sev7enITA/policywatcher/blob/main/docs/architecture/engine-major-design-2026-10-31.md).
+
+## Release checkpoint of 2 November 2026
+
+Updated 2 November 2026. The public product release is **5.5.0**, including access to the separate experimental **Engine 6.0 Preview**. Engine **6.0.0-preview.1** is integrated into `main` through [PR #37](https://github.com/sev7enITA/policywatcher/pull/37), merge commit [`d2525bf`](https://github.com/sev7enITA/policywatcher/commit/d2525bf). The separate [private Preview](https://staging.policywatcher.online/admin/engine) is online behind administrator authentication: Hostinger Completed / Current at 23:17 Europe/Rome, with 47 live checks passed.
